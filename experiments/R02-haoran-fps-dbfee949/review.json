@@ -1,0 +1,4832 @@
+{
+  "schema": "fps-own-export-review-v1",
+  "match_id": "dbfee949-77ff-4458-978a-03f60c45fba1",
+  "map_id": "nevaio-r3-v54",
+  "rules_version": "rsi-fps-5.5",
+  "source_commit": "596c5387f21d8fbb6ee42a34b36a318652db9f40",
+  "zip_sha256": "e839b6f6efc8615bbd9a10ad5b71e6bd82e3621ef32b0432825a8d9d1394217e",
+  "frozen_version_id": "b738ee2d-0649-4714-aff7-de6af9c15400",
+  "own_seat_zero_based": 7,
+  "own_team_zero_based": 1,
+  "integrity": {
+    "rows": 35401,
+    "raw_bytes": 102136030,
+    "sha256": "c20e4508d8907402102d7376f3547877f0a90c8eda0098adfd36c96cffafe8e3",
+    "faults": 0,
+    "reproduced_requested_actions": 35401
+  },
+  "outcome": {
+    "type": "outcome",
+    "winner": 0,
+    "reason": "round_wins",
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "teams": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "round_wins": [
+      13,
+      5
+    ]
+  },
+  "rounds": {
+    "0": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 2300,
+        "alive_live_calls": 204,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 1,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 197,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 6,
+        "combat_after_not_visible": 1,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 1,
+        "combat_calls": 7,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 1,
+        "combat_moving_calls": 6,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 1,
+        "own_hit_events": 1
+      },
+      "visible_targets": {
+        "0": 7
+      },
+      "weapon_combat": {
+        "pistol": 7
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 204
+      },
+      "ammo_spent": 1,
+      "damage_taken": 88.13682315636761,
+      "position_start": [
+        19.1,
+        110,
+        0
+      ],
+      "position_last": [
+        16.592946164009806,
+        61.97508314219136,
+        -0.001890000094994848
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 951,
+      "first_combat_frame_trace": [
+        {
+          "tick": 951,
+          "visible": true,
+          "yaw": 0.3328706413028719,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": 1.0,
+            "pitch_rate": -0.06988288231376699,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 954,
+          "visible": true,
+          "yaw": 0.4828706413028719,
+          "pitch": -0.006988288231376699,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.03123799691326873,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 957,
+          "visible": true,
+          "yaw": 0.632870641302872,
+          "pitch": -0.003864488540049826,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": 0.9799767608407824,
+            "pitch_rate": -0.00012436670585817995,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 960,
+          "visible": true,
+          "yaw": 0.7798671554289891,
+          "pitch": -0.0038769252106356446,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.0005162266979160298,
+            "pitch_rate": 0.07568507681405263,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 963,
+          "visible": true,
+          "yaw": 0.7797897214243018,
+          "pitch": 0.003691582470769619,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": 0.002571004306422727,
+            "pitch_rate": -0.16198611582460762,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 966,
+          "visible": true,
+          "yaw": 0.7801753720702651,
+          "pitch": -0.012507029111691144,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.0013687461152252687,
+            "pitch_rate": 0.094544134491183,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 969,
+          "visible": true,
+          "yaw": 0.7799700601529813,
+          "pitch": -0.003052615662572845,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.000729510192556404,
+            "pitch_rate": -0.06097249432440059,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "death_tick": 972,
+      "death_position": [
+        16.592946164009806,
+        61.97508314219136,
+        -0.001890000094994955
+      ],
+      "own_damage": 6.385746660080365,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:61",
+          "match_tick": 970,
+          "round_index": 0,
+          "target": 7,
+          "killer": 0,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:453",
+          "match_tick": 7260,
+          "round_index": 0,
+          "round_winner": 0,
+          "reason": "timeout",
+          "round_wins": [
+            1,
+            0
+          ],
+          "post_end_tick": 7560,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "1": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 2182,
+        "alive_live_calls": 511,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 500,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 0,
+        "combat_after_not_visible": 0,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {},
+      "weapon_combat": {},
+      "uses": {},
+      "bomb_states": {
+        "held": 511
+      },
+      "ammo_spent": 0,
+      "damage_taken": 89.03259840154118,
+      "position_start": [
+        21.8,
+        110,
+        0
+      ],
+      "position_last": [
+        112.26264051660426,
+        89.97957515459393,
+        2.400110095367432
+      ],
+      "slow_navigation_windows": [],
+      "death_tick": 9453,
+      "death_position": [
+        112.26264051660426,
+        89.97957515459393,
+        2.400110095367432
+      ],
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:568",
+          "match_tick": 9451,
+          "round_index": 1,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:660",
+          "match_tick": 12066,
+          "round_index": 1,
+          "player": 5,
+          "item_id": "r1:bomb",
+          "site": "A",
+          "position": [
+            110.19829521094202,
+            90.05787485115972,
+            2.400110095367432
+          ],
+          "views": {
+            "5": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:660",
+              "match_tick": 12066,
+              "round_index": 1,
+              "player": 5,
+              "item_id": "r1:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "bomb_explode",
+          "event_id": "1847514511:679",
+          "match_tick": 14466,
+          "round_index": 1,
+          "item_id": "r1:bomb",
+          "fuse_end_tick": 14466,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:692",
+          "match_tick": 14466,
+          "round_index": 1,
+          "round_winner": 1,
+          "reason": "bomb_explode",
+          "round_wins": [
+            1,
+            1
+          ],
+          "post_end_tick": 14766,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "2": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 971,
+        "alive_live_calls": 971,
+        "hidden_aim_hold_calls": 13,
+        "blind_calls": 0,
+        "fire_requested": 15,
+        "reload_requested": 0,
+        "plant_carrier_calls": 13,
+        "navigation_calls": 936,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 19,
+        "combat_after_not_visible": 3,
+        "visibility_lost_after_combat": 3,
+        "pose_switches_live": 4,
+        "combat_calls": 22,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 15,
+        "combat_moving_calls": 6,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 8,
+        "own_hit_events": 3
+      },
+      "visible_targets": {
+        "3": 1,
+        "1": 21
+      },
+      "weapon_combat": {
+        "ak47": 22
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 433,
+        "world": 538
+      },
+      "ammo_spent": 8,
+      "damage_taken": 80.30144394921415,
+      "position_start": [
+        18.2,
+        110,
+        0
+      ],
+      "position_last": [
+        27.880786202290796,
+        34.788542085582435,
+        -0.001890000094994952
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 16317,
+      "first_combat_frame_trace": [
+        {
+          "tick": 16317,
+          "visible": true,
+          "yaw": 0.8173377513648519,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.2809694484897114,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16320,
+          "visible": false,
+          "yaw": 0.6673377513648516,
+          "pitch": 0.028096944848971142,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.09589556404313318,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16323,
+          "visible": false,
+          "yaw": 0.5173377513648515,
+          "pitch": 0.03768650125328446,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 1.7904337268684345e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16326,
+          "visible": false,
+          "yaw": 0.36733775136485153,
+          "pitch": 0.03768829168701132,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 1.2065917264075798e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16329,
+          "visible": false,
+          "yaw": 0.21733775136485162,
+          "pitch": 0.03768949827873773,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 8.104602751413115e-06,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16332,
+          "visible": false,
+          "yaw": 0.06733775136485162,
+          "pitch": 0.03769030873901287,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.8573957032921461,
+            "pitch_rate": 4.980687932365502e-06,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16335,
+          "visible": false,
+          "yaw": -0.06127160412897028,
+          "pitch": 0.0376908068078061,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.0031457017639950164,
+            "pitch_rate": 2.3614165894220163e-06,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 16338,
+          "visible": false,
+          "yaw": -0.06174345939356954,
+          "pitch": 0.037691042949465035,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": -0.12600114237210253,
+            "move_right": -0.9920300963785953,
+            "yaw_rate": 1.0,
+            "pitch_rate": -0.3769104294946503,
+            "walk": false
+          }
+        },
+        {
+          "tick": 16341,
+          "visible": false,
+          "yaw": 0.08825654060643047,
+          "pitch": 6.938893903907228e-18,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.025786349150546277,
+            "move_right": -0.9996674768129081,
+            "yaw_rate": 1.0,
+            "pitch_rate": -6.938893903907228e-17,
+            "walk": false
+          }
+        },
+        {
+          "tick": 16344,
+          "visible": false,
+          "yaw": 0.23825654060643048,
+          "pitch": 7.703719777548943e-34,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.17993373067193258,
+            "move_right": -0.9836787344283094,
+            "yaw_rate": 1.0,
+            "pitch_rate": -7.703719777548943e-33,
+            "walk": false
+          }
+        },
+        {
+          "tick": 16347,
+          "visible": false,
+          "yaw": 0.3882565406064304,
+          "pitch": 8.552847072295026e-50,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.3331855081460012,
+            "move_right": -0.942861292641442,
+            "yaw_rate": 1.0,
+            "pitch_rate": -8.552847072295026e-49,
+            "walk": false
+          }
+        },
+        {
+          "tick": 16350,
+          "visible": false,
+          "yaw": 0.5382565406064304,
+          "pitch": 9.495567745759799e-66,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.48230113080372783,
+            "move_right": -0.8760054904082768,
+            "yaw_rate": 0.1354607453647964,
+            "pitch_rate": -9.495567745759799e-65,
+            "walk": false
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 18039,
+      "death_position": [
+        27.882018142901888,
+        34.697533756622136,
+        -0.001890000094994948
+      ],
+      "own_damage": 85.71316222351987,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:932",
+          "match_tick": 17902,
+          "round_index": 2,
+          "target": 1,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:942",
+          "match_tick": 18037,
+          "round_index": 2,
+          "target": 7,
+          "killer": 2,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:965",
+          "match_tick": 18037,
+          "round_index": 2,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            2,
+            1
+          ],
+          "post_end_tick": 18337,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "3": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1715,
+        "alive_live_calls": 729,
+        "hidden_aim_hold_calls": 74,
+        "blind_calls": 0,
+        "fire_requested": 40,
+        "reload_requested": 25,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 516,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 74,
+        "combat_after_not_visible": 65,
+        "visibility_lost_after_combat": 64,
+        "pose_switches_live": 5,
+        "combat_calls": 139,
+        "combat_empty_calls": 12,
+        "combat_reload_calls": 25,
+        "combat_fire_calls": 40,
+        "combat_moving_calls": 15,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 40,
+        "own_hit_events": 3
+      },
+      "visible_targets": {
+        "0": 84,
+        "2": 97,
+        "1": 7
+      },
+      "weapon_combat": {
+        "ak47": 139
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 729
+      },
+      "ammo_spent": 39,
+      "damage_taken": 67.13628409146109,
+      "position_start": [
+        18.2,
+        110.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        96.04704967523728,
+        92.9742823108034,
+        2.400110095367432
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 19707,
+      "first_combat_frame_trace": [
+        {
+          "tick": 19707,
+          "visible": true,
+          "yaw": 1.5658589103489853,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.016568916476612836,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19710,
+          "visible": false,
+          "yaw": 1.4158589103489851,
+          "pitch": -0.0016568916476612837,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.11121769277266674,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19713,
+          "visible": false,
+          "yaw": 1.265858910348985,
+          "pitch": 0.00946487762960539,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.0001590022848921291,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19716,
+          "visible": false,
+          "yaw": 1.1158589103489849,
+          "pitch": 0.009480777858094602,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.0001211452177920895,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19719,
+          "visible": false,
+          "yaw": 0.9658589103489847,
+          "pitch": 0.009492892379873809,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 9.022897965643706e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19722,
+          "visible": false,
+          "yaw": 0.8158589103489846,
+          "pitch": 0.00950191527783945,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 6.005559622216522e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19725,
+          "visible": false,
+          "yaw": 0.6658589103489846,
+          "pitch": 0.009507920837461667,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.3817972159631585,
+            "pitch_rate": 2.9882303266056537e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 19728,
+          "visible": false,
+          "yaw": 0.608589327954511,
+          "pitch": 0.009510909067788273,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.575738029812275,
+            "move_right": -0.8176342220258885,
+            "yaw_rate": -0.599384843054119,
+            "pitch_rate": -0.09510909067788273,
+            "walk": false
+          }
+        },
+        {
+          "tick": 19731,
+          "visible": false,
+          "yaw": 0.5186816014963933,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.49952559419955356,
+            "move_right": -0.8662991289038579,
+            "yaw_rate": 0.003651400413220429,
+            "pitch_rate": -0.0,
+            "walk": false
+          }
+        },
+        {
+          "tick": 19734,
+          "visible": false,
+          "yaw": 0.5192293115583764,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.4994327731359111,
+            "move_right": -0.8663526447802729,
+            "yaw_rate": 0.004365689458204851,
+            "pitch_rate": -0.0,
+            "walk": false
+          }
+        },
+        {
+          "tick": 19737,
+          "visible": false,
+          "yaw": 0.5198841649771072,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.4995967779539492,
+            "move_right": -0.8662580790145812,
+            "yaw_rate": 0.0031035877808853014,
+            "pitch_rate": -0.0,
+            "walk": false
+          }
+        },
+        {
+          "tick": 19740,
+          "visible": true,
+          "yaw": 0.5203497031442401,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.004112099900043613,
+            "pitch_rate": 0.02654308251362942,
+            "crouch": true,
+            "fire": true
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 20886,
+      "death_position": [
+        96.0471161288545,
+        92.97041045825257,
+        2.4001100953674315
+      ],
+      "own_damage": 126.78805409390006,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:1226",
+          "match_tick": 20317,
+          "round_index": 3,
+          "target": 2,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:1249",
+          "match_tick": 20884,
+          "round_index": 3,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:1273",
+          "match_tick": 21504,
+          "round_index": 3,
+          "player": 9,
+          "item_id": "r3:bomb",
+          "site": "A",
+          "position": [
+            110.19371355687336,
+            90.05759778078038,
+            2.400110095367432
+          ],
+          "views": {
+            "9": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:1273",
+              "match_tick": 21504,
+              "round_index": 3,
+              "player": 9,
+              "item_id": "r3:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "defuse_complete",
+          "event_id": "1847514511:1355",
+          "match_tick": 23844,
+          "round_index": 3,
+          "item_id": "r3:bomb",
+          "fuse_end_tick": 23904,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:1374",
+          "match_tick": 23844,
+          "round_index": 3,
+          "round_winner": 0,
+          "reason": "defuse",
+          "round_wins": [
+            3,
+            1
+          ],
+          "post_end_tick": 24144,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "4": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1763,
+        "alive_live_calls": 384,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 380,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 3,
+        "combat_after_not_visible": 1,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 1,
+        "combat_calls": 4,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 0,
+        "combat_moving_calls": 4,
+        "combat_airborne_calls": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {
+        "0": 4
+      },
+      "weapon_combat": {
+        "ak47": 4
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 384
+      },
+      "ammo_spent": 0,
+      "damage_taken": 97.15442910324936,
+      "position_start": [
+        19.1,
+        110,
+        0
+      ],
+      "position_last": [
+        28.094239161249376,
+        28.050339316930373,
+        -0.0018900000949948496
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 25644,
+      "first_combat_frame_trace": [
+        {
+          "tick": 25644,
+          "visible": true,
+          "yaw": 0.8177833492030029,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.05247573497578739,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 25647,
+          "visible": true,
+          "yaw": 0.6677833492030028,
+          "pitch": -0.005247573497578739,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.023542844498605733,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 25650,
+          "visible": true,
+          "yaw": 0.5177833492030026,
+          "pitch": -0.0028932890477181656,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.05645942972610908,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 25653,
+          "visible": true,
+          "yaw": 0.36778334920300265,
+          "pitch": 0.002752653924892742,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.05650050404621834,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "death_tick": 25656,
+      "death_position": [
+        28.096975527281433,
+        28.01377868563405,
+        -0.0018900000949949567
+      ],
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:1533",
+          "match_tick": 25654,
+          "round_index": 4,
+          "target": 7,
+          "killer": 0,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:1624",
+          "match_tick": 27612,
+          "round_index": 4,
+          "player": 5,
+          "item_id": "r4:bomb",
+          "site": "B",
+          "position": [
+            50.155043799446254,
+            25.97941380537228,
+            -0.001890000094994952
+          ],
+          "views": {
+            "5": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:1624",
+              "match_tick": 27612,
+              "round_index": 4,
+              "player": 5,
+              "item_id": "r4:bomb",
+              "site": "B"
+            }
+          }
+        },
+        {
+          "type": "defuse_complete",
+          "event_id": "1847514511:1668",
+          "match_tick": 29793,
+          "round_index": 4,
+          "item_id": "r4:bomb",
+          "fuse_end_tick": 30012,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:1687",
+          "match_tick": 29793,
+          "round_index": 4,
+          "round_winner": 0,
+          "reason": "defuse",
+          "round_wins": [
+            4,
+            1
+          ],
+          "post_end_tick": 30093,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "5": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 2554,
+        "alive_live_calls": 511,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 58,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 510,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 0,
+        "combat_after_not_visible": 1,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 0,
+        "combat_calls": 1,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 0,
+        "combat_moving_calls": 1,
+        "combat_airborne_calls": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {
+        "0": 1
+      },
+      "weapon_combat": {
+        "ak47": 1
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 511
+      },
+      "ammo_spent": 0,
+      "damage_taken": 68.6145824952379,
+      "position_start": [
+        19.1,
+        110,
+        0
+      ],
+      "position_last": [
+        98.83270742911465,
+        90.07161239059145,
+        2.400110095367432
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 31983,
+      "first_combat_frame_trace": [
+        {
+          "tick": 31983,
+          "visible": true,
+          "yaw": 0.0060572026772743445,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": -0.7357924861957666,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "death_tick": 31986,
+      "death_position": [
+        98.91582259654095,
+        90.0688553571446,
+        2.4001100953674315
+      ],
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:1820",
+          "match_tick": 31984,
+          "round_index": 5,
+          "target": 7,
+          "killer": 0,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:1935",
+          "match_tick": 35715,
+          "round_index": 5,
+          "player": 9,
+          "item_id": "r5:bomb",
+          "site": "A",
+          "position": [
+            110.16744535123411,
+            90.02902039809479,
+            2.400110095367432
+          ],
+          "views": {
+            "9": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:1935",
+              "match_tick": 35715,
+              "round_index": 5,
+              "player": 9,
+              "item_id": "r5:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "bomb_explode",
+          "event_id": "1847514511:1995",
+          "match_tick": 38115,
+          "round_index": 5,
+          "item_id": "r5:bomb",
+          "fuse_end_tick": 38115,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:2008",
+          "match_tick": 38115,
+          "round_index": 5,
+          "round_winner": 1,
+          "reason": "bomb_explode",
+          "round_wins": [
+            4,
+            2
+          ],
+          "post_end_tick": 38415,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "6": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 2645,
+        "alive_live_calls": 345,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 345,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 0,
+        "combat_after_not_visible": 0,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {},
+      "weapon_combat": {},
+      "uses": {},
+      "bomb_states": {
+        "held": 345
+      },
+      "ammo_spent": 0,
+      "damage_taken": 87.80978582758682,
+      "position_start": [
+        20.0,
+        110,
+        0
+      ],
+      "position_last": [
+        27.96397808731795,
+        37.86944193778368,
+        -0.0018900000949948622
+      ],
+      "slow_navigation_windows": [],
+      "death_tick": 39810,
+      "death_position": [
+        27.964254307495306,
+        37.778425690258715,
+        -0.0018900000949948583
+      ],
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:2132",
+          "match_tick": 39808,
+          "round_index": 6,
+          "target": 7,
+          "killer": 0,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:2288",
+          "match_tick": 45108,
+          "round_index": 6,
+          "player": 8,
+          "item_id": "r6:bomb",
+          "site": "B",
+          "position": [
+            49.000006946485875,
+            25.14205572026401,
+            -0.0018900000949949169
+          ],
+          "views": {
+            "8": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:2288",
+              "match_tick": 45108,
+              "round_index": 6,
+              "player": 8,
+              "item_id": "r6:bomb",
+              "site": "B"
+            }
+          }
+        },
+        {
+          "type": "defuse_complete",
+          "event_id": "1847514511:2318",
+          "match_tick": 46710,
+          "round_index": 6,
+          "item_id": "r6:bomb",
+          "fuse_end_tick": 47508,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:2337",
+          "match_tick": 46710,
+          "round_index": 6,
+          "round_winner": 0,
+          "reason": "defuse",
+          "round_wins": [
+            5,
+            2
+          ],
+          "post_end_tick": 47010,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "7": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 2094,
+        "alive_live_calls": 353,
+        "hidden_aim_hold_calls": 6,
+        "blind_calls": 0,
+        "fire_requested": 3,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 340,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 6,
+        "combat_after_not_visible": 1,
+        "visibility_lost_after_combat": 1,
+        "pose_switches_live": 2,
+        "combat_calls": 7,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 3,
+        "combat_moving_calls": 6,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 2,
+        "own_hit_events": 1
+      },
+      "visible_targets": {
+        "4": 7
+      },
+      "weapon_combat": {
+        "ak47": 7
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 353
+      },
+      "ammo_spent": 2,
+      "damage_taken": 62.85762850071405,
+      "position_start": [
+        21.8,
+        110,
+        0
+      ],
+      "position_last": [
+        27.898980902085043,
+        40.24558903265663,
+        -0.0018900000949948796
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 48216,
+      "first_combat_frame_trace": [
+        {
+          "tick": 48216,
+          "visible": true,
+          "yaw": 1.567702190268599,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.09429322942849011,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48219,
+          "visible": true,
+          "yaw": 1.417702190268599,
+          "pitch": -0.009429322942849011,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.1439008698098064,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48222,
+          "visible": true,
+          "yaw": 1.2677021902685988,
+          "pitch": 0.004960764038131629,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.00019488574420408605,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48225,
+          "visible": true,
+          "yaw": 1.1177021902685986,
+          "pitch": 0.004980252612552039,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.00012204169348150988,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48228,
+          "visible": true,
+          "yaw": 0.9677021902685985,
+          "pitch": 0.00499245678190019,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.22590938759532148,
+            "pitch_rate": 8.645526514506306e-05,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 48231,
+          "visible": true,
+          "yaw": 0.9338157821293002,
+          "pitch": 0.005001102308414697,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.02987722038731988,
+            "pitch_rate": -0.20578745516713112,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 48234,
+          "visible": true,
+          "yaw": 0.9382973651873981,
+          "pitch": -0.015577643208298415,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.011952856657302391,
+            "pitch_rate": 0.026498090401439467,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 48237,
+          "visible": false,
+          "yaw": 0.9365044366888028,
+          "pitch": -0.012927834168154469,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.012816571657762548,
+            "pitch_rate": -0.15000820154609285,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48240,
+          "visible": false,
+          "yaw": 0.9345819509401382,
+          "pitch": -0.02792865432276375,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0026259458347451434,
+            "pitch_rate": -0.042894407392413715,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48243,
+          "visible": false,
+          "yaw": 0.9349758428153498,
+          "pitch": -0.032218095062005125,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.0030609365438808806,
+            "pitch_rate": 0.04999991141418924,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48246,
+          "visible": false,
+          "yaw": 0.9345167023337677,
+          "pitch": -0.0272181039205862,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.00590158211860962,
+            "pitch_rate": 0.09640140489803811,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 48249,
+          "visible": false,
+          "yaw": 0.9336314650159762,
+          "pitch": -0.017577963430782394,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.0036327630971833003,
+            "pitch_rate": 0.05934060717824001,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 48429,
+      "death_position": [
+        27.899626302010844,
+        40.154574654286805,
+        -0.0018900000949948757
+      ],
+      "own_damage": 100.0,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:2472",
+          "match_tick": 48235,
+          "round_index": 7,
+          "target": 4,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:2482",
+          "match_tick": 48427,
+          "round_index": 7,
+          "target": 7,
+          "killer": 2,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:2589",
+          "match_tick": 51252,
+          "round_index": 7,
+          "player": 8,
+          "item_id": "r7:bomb",
+          "site": "A",
+          "position": [
+            109.96718608396866,
+            92.57408873005673,
+            2.400110095367432
+          ],
+          "views": {
+            "8": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:2589",
+              "match_tick": 51252,
+              "round_index": 7,
+              "player": 8,
+              "item_id": "r7:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "bomb_explode",
+          "event_id": "1847514511:2677",
+          "match_tick": 53652,
+          "round_index": 7,
+          "item_id": "r7:bomb",
+          "fuse_end_tick": 53652,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:2690",
+          "match_tick": 53652,
+          "round_index": 7,
+          "round_winner": 1,
+          "reason": "bomb_explode",
+          "round_wins": [
+            5,
+            3
+          ],
+          "post_end_tick": 53952,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "8": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1661,
+        "alive_live_calls": 565,
+        "hidden_aim_hold_calls": 6,
+        "blind_calls": 0,
+        "fire_requested": 18,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 534,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 23,
+        "combat_after_not_visible": 2,
+        "visibility_lost_after_combat": 1,
+        "pose_switches_live": 3,
+        "combat_calls": 25,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 18,
+        "combat_moving_calls": 12,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 10,
+        "own_hit_events": 6
+      },
+      "visible_targets": {
+        "4": 19,
+        "1": 6
+      },
+      "weapon_combat": {
+        "ak47": 25
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 565
+      },
+      "ammo_spent": 9,
+      "damage_taken": 65.31641828717625,
+      "position_start": [
+        18.2,
+        110,
+        0
+      ],
+      "position_last": [
+        28.1414604494578,
+        27.34250788991788,
+        -0.0018900000949948561
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 55251,
+      "first_combat_frame_trace": [
+        {
+          "tick": 55251,
+          "visible": true,
+          "yaw": 1.568206148590024,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.06341836859966153,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 55254,
+          "visible": true,
+          "yaw": 1.418206148590024,
+          "pitch": -0.006341836859966154,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.0967189015087008,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 55257,
+          "visible": true,
+          "yaw": 1.2682061485900238,
+          "pitch": 0.003330053290903926,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 9.219559147469625e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 55260,
+          "visible": true,
+          "yaw": 1.1182061485900237,
+          "pitch": 0.0033392728500513955,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.7526660273574434,
+            "pitch_rate": 5.848551877610589e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 55263,
+          "visible": true,
+          "yaw": 1.005306244486407,
+          "pitch": 0.0033451214019290056,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.005115318774618535,
+            "pitch_rate": 4.066683269752028e-05,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55266,
+          "visible": true,
+          "yaw": 1.004538946670214,
+          "pitch": 0.0033491880851987577,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.032108831644164226,
+            "pitch_rate": -0.1030683999294268,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55269,
+          "visible": true,
+          "yaw": 1.0093552714168386,
+          "pitch": -0.006957651907743922,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.010839657959049731,
+            "pitch_rate": 0.02654182174855337,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55272,
+          "visible": true,
+          "yaw": 1.007729322722981,
+          "pitch": -0.004303469732888584,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.01269517623001389,
+            "pitch_rate": -0.1500034349766891,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55275,
+          "visible": true,
+          "yaw": 1.0058250462884788,
+          "pitch": -0.019303813230557493,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0026259458347451434,
+            "pitch_rate": -0.042894407392413715,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55278,
+          "visible": true,
+          "yaw": 1.0062189381636908,
+          "pitch": -0.023593253969798864,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.011992663219165442,
+            "pitch_rate": -0.16879867190508005,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55281,
+          "visible": true,
+          "yaw": 1.0080178376465658,
+          "pitch": -0.040473121160306866,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0059295951926359915,
+            "pitch_rate": -0.08628802325082961,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 55284,
+          "visible": true,
+          "yaw": 1.0089072769254614,
+          "pitch": -0.04910192348538983,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.005059261052400288,
+            "pitch_rate": -0.196347755974556,
+            "crouch": true,
+            "fire": true
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 56007,
+      "death_position": [
+        28.142463433528754,
+        27.327970462929756,
+        -0.0018900000949948522
+      ],
+      "own_damage": 150.83306096875964,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:2846",
+          "match_tick": 55306,
+          "round_index": 8,
+          "target": 4,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:2912",
+          "match_tick": 56005,
+          "round_index": 8,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:3000",
+          "match_tick": 59019,
+          "round_index": 8,
+          "player": 8,
+          "item_id": "r8:bomb",
+          "site": "A",
+          "position": [
+            110.00638689901899,
+            92.16479475870322,
+            2.400110095367432
+          ],
+          "views": {
+            "8": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:3000",
+              "match_tick": 59019,
+              "round_index": 8,
+              "player": 8,
+              "item_id": "r8:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:3024",
+          "match_tick": 59293,
+          "round_index": 8,
+          "round_winner": 1,
+          "reason": "elimination",
+          "round_wins": [
+            5,
+            4
+          ],
+          "post_end_tick": 59593,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "9": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 2300,
+        "alive_live_calls": 2300,
+        "hidden_aim_hold_calls": 100,
+        "blind_calls": 31,
+        "fire_requested": 37,
+        "reload_requested": 25,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 521,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 36,
+        "combat_after_not_visible": 48,
+        "visibility_lost_after_combat": 48,
+        "pose_switches_live": 18,
+        "combat_calls": 84,
+        "combat_empty_calls": 12,
+        "combat_reload_calls": 34,
+        "combat_fire_calls": 37,
+        "combat_moving_calls": 14,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 31,
+        "own_hit_events": 9
+      },
+      "visible_targets": {
+        "3": 12,
+        "0": 8,
+        "1": 64
+      },
+      "weapon_combat": {
+        "ak47": 84
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 2300
+      },
+      "ammo_spent": 31,
+      "damage_taken": 62.662759205487475,
+      "position_start": [
+        20.9,
+        110.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        112.06818536550477,
+        90.02024046818842,
+        2.400110095367432
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 61068,
+      "first_combat_frame_trace": [
+        {
+          "tick": 61068,
+          "visible": true,
+          "yaw": -0.0027039088282437254,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.2799868933300059,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 61071,
+          "visible": true,
+          "yaw": 0.1472960911717563,
+          "pitch": 0.027998689333000593,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.24979492335102008,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 61074,
+          "visible": true,
+          "yaw": 0.2972960911717563,
+          "pitch": 0.05297818166810261,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.0025411861242238126,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 61077,
+          "visible": true,
+          "yaw": 0.4472960911717563,
+          "pitch": 0.05323230028052498,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.0019456613195321243,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 61080,
+          "visible": true,
+          "yaw": 0.5972960911717563,
+          "pitch": 0.05342686641247819,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.9597472050030683,
+            "pitch_rate": 0.0014544715052345475,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 61083,
+          "visible": true,
+          "yaw": 0.7412581719222164,
+          "pitch": 0.05357231356300164,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.011146773425071052,
+            "pitch_rate": 0.0009706105349161637,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 61086,
+          "visible": true,
+          "yaw": 0.742930187935977,
+          "pitch": 0.053669374616493265,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.041081944099007714,
+            "pitch_rate": -0.10261180519495122,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 61089,
+          "visible": true,
+          "yaw": 0.7490924795508282,
+          "pitch": 0.04340819409699815,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.008533518132107787,
+            "pitch_rate": 0.02658104815488442,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 61092,
+          "visible": true,
+          "yaw": 0.7478124518310121,
+          "pitch": 0.0460662989124866,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.012509921750029445,
+            "pitch_rate": -0.1500049066676816,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 61095,
+          "visible": true,
+          "yaw": 0.7459359635685076,
+          "pitch": 0.031065808245718435,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0026259458347421827,
+            "pitch_rate": -0.04289440739241368,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 61098,
+          "visible": true,
+          "yaw": 0.746329855443719,
+          "pitch": 0.026776367506477064,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.011992663219168403,
+            "pitch_rate": -0.1687986719050799,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 61101,
+          "visible": true,
+          "yaw": 0.7481287549265944,
+          "pitch": 0.009896500315969076,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0059295951926359915,
+            "pitch_rate": -0.08628802325082965,
+            "crouch": true,
+            "fire": true
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "own_damage": 300.0,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:3153",
+          "match_tick": 61102,
+          "round_index": 9,
+          "target": 3,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:3196",
+          "match_tick": 61345,
+          "round_index": 9,
+          "target": 0,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:3245",
+          "match_tick": 61936,
+          "round_index": 9,
+          "target": 1,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:3286",
+          "match_tick": 66853,
+          "round_index": 9,
+          "round_winner": 0,
+          "reason": "timeout",
+          "round_wins": [
+            6,
+            4
+          ],
+          "post_end_tick": 67153,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "10": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1889,
+        "alive_live_calls": 315,
+        "hidden_aim_hold_calls": 6,
+        "blind_calls": 0,
+        "fire_requested": 14,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 288,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 19,
+        "combat_after_not_visible": 2,
+        "visibility_lost_after_combat": 1,
+        "pose_switches_live": 3,
+        "combat_calls": 21,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 14,
+        "combat_moving_calls": 9,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 8,
+        "own_hit_events": 5
+      },
+      "visible_targets": {
+        "4": 8,
+        "3": 13
+      },
+      "weapon_combat": {
+        "ak47": 21
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 315
+      },
+      "ammo_spent": 7,
+      "damage_taken": 84.73308605176918,
+      "position_start": [
+        21.8,
+        110.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        27.900528593454297,
+        53.27773810212989,
+        -0.0018900000949948726
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 68373,
+      "first_combat_frame_trace": [
+        {
+          "tick": 68373,
+          "visible": true,
+          "yaw": 1.5680409497467342,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.10643768554554596,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68376,
+          "visible": true,
+          "yaw": 1.4180409497467341,
+          "pitch": -0.010643768554554596,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.16247668628032716,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68379,
+          "visible": true,
+          "yaw": 1.268040949746734,
+          "pitch": 0.0056039000734781205,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.00024379591068270437,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68382,
+          "visible": true,
+          "yaw": 1.1180409497467338,
+          "pitch": 0.005628279664546392,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.0001511602107921728,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68385,
+          "visible": true,
+          "yaw": 0.9680409497467337,
+          "pitch": 0.005643395685625609,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.5226163612146273,
+            "pitch_rate": 0.0001067369412016423,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68388,
+          "visible": true,
+          "yaw": 0.8896484955645396,
+          "pitch": 0.005654069379745774,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.006766015594464511,
+            "pitch_rate": 7.119460414155461e-05,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 68391,
+          "visible": true,
+          "yaw": 0.88863359322537,
+          "pitch": 0.005661188840159929,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.03214746486594737,
+            "pitch_rate": -0.10306004130687013,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 68394,
+          "visible": true,
+          "yaw": 0.8934557129552623,
+          "pitch": -0.004644815290527085,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.00950778714469062,
+            "pitch_rate": 0.026532184812980808,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 68397,
+          "visible": false,
+          "yaw": 0.8920295448835586,
+          "pitch": -0.0019915968092290045,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.012509921750026484,
+            "pitch_rate": -0.15000490666768151,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68400,
+          "visible": false,
+          "yaw": 0.8901530566210547,
+          "pitch": -0.016992087475997154,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0026259458347421827,
+            "pitch_rate": -0.042894407392413694,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68403,
+          "visible": false,
+          "yaw": 0.8905469484962661,
+          "pitch": -0.021281528215238526,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.003060936543883841,
+            "pitch_rate": 0.04999991141418922,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 68406,
+          "visible": false,
+          "yaw": 0.8900878080146836,
+          "pitch": -0.016281537073819602,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.00590158211860666,
+            "pitch_rate": 0.0964014048980381,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 68460,
+      "death_position": [
+        27.900528593454297,
+        53.27773810212989,
+        -0.0018900000949948687
+      ],
+      "own_damage": 200.0,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:3368",
+          "match_tick": 68395,
+          "round_index": 10,
+          "target": 4,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:3391",
+          "match_tick": 68458,
+          "round_index": 10,
+          "target": 3,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:3392",
+          "match_tick": 68458,
+          "round_index": 10,
+          "target": 7,
+          "killer": 3,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:3622",
+          "match_tick": 73180,
+          "round_index": 10,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            7,
+            4
+          ],
+          "post_end_tick": 73480,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "11": {
+      "side": "attack",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1505,
+        "alive_live_calls": 687,
+        "hidden_aim_hold_calls": 84,
+        "blind_calls": 22,
+        "fire_requested": 36,
+        "reload_requested": 25,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 529,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 25,
+        "combat_after_not_visible": 49,
+        "visibility_lost_after_combat": 48,
+        "pose_switches_live": 15,
+        "combat_calls": 74,
+        "combat_empty_calls": 12,
+        "combat_reload_calls": 28,
+        "combat_fire_calls": 36,
+        "combat_moving_calls": 13,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 30,
+        "own_hit_events": 4
+      },
+      "visible_targets": {
+        "3": 17,
+        "1": 57
+      },
+      "weapon_combat": {
+        "ak47": 74
+      },
+      "uses": {},
+      "bomb_states": {
+        "held": 687
+      },
+      "ammo_spent": 30,
+      "damage_taken": 89.71268431724852,
+      "position_start": [
+        19.1,
+        110.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        103.4814247902754,
+        90.06250256314561,
+        2.4001100953674315
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 74496,
+      "first_combat_frame_trace": [
+        {
+          "tick": 74496,
+          "visible": true,
+          "yaw": -0.0003915983835951618,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.1981749288833585,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74499,
+          "visible": false,
+          "yaw": 0.14960840161640485,
+          "pitch": 0.01981749288833585,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.0845751356304926,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74502,
+          "visible": false,
+          "yaw": 0.2996084016164049,
+          "pitch": 0.028275006451385108,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.00052218744533164,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74505,
+          "visible": false,
+          "yaw": 0.44960840161640486,
+          "pitch": 0.028327225195918276,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.7842687616635107,
+            "pitch_rate": 0.00039887823647680176,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74508,
+          "visible": false,
+          "yaw": 0.5672487158659315,
+          "pitch": 0.028367113019565956,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.004463997957193655,
+            "pitch_rate": 0.0002976635669812641,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74511,
+          "visible": false,
+          "yaw": 0.5679183155595106,
+          "pitch": 0.028396879376264082,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0029764034551741743,
+            "pitch_rate": 0.00019839839072003512,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74514,
+          "visible": false,
+          "yaw": 0.5683647760777868,
+          "pitch": 0.02841671921533609,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0014825494467718414,
+            "pitch_rate": 9.880122779103162e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 74517,
+          "visible": false,
+          "yaw": 0.5685871584948025,
+          "pitch": 0.028426599338115192,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.842451631559425,
+            "move_right": 0.5387719819022355,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.2842659933811519,
+            "walk": false
+          }
+        },
+        {
+          "tick": 74520,
+          "visible": false,
+          "yaw": 0.41858715849480244,
+          "pitch": 6.938893903907228e-18,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.9136016460603343,
+            "move_right": 0.4066104183562536,
+            "yaw_rate": -1.0,
+            "pitch_rate": -6.938893903907228e-17,
+            "walk": false
+          }
+        },
+        {
+          "tick": 74523,
+          "visible": false,
+          "yaw": 0.26858715849480247,
+          "pitch": 7.703719777548943e-34,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.964250356292239,
+            "move_right": 0.26499292517025835,
+            "yaw_rate": -1.0,
+            "pitch_rate": -7.703719777548943e-33,
+            "walk": false
+          }
+        },
+        {
+          "tick": 74526,
+          "visible": false,
+          "yaw": 0.11858715849480249,
+          "pitch": 8.552847072295026e-50,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.9931221154933919,
+            "move_right": 0.1170831487359732,
+            "yaw_rate": -0.7823487835427272,
+            "pitch_rate": -8.552847072295026e-49,
+            "walk": false
+          }
+        },
+        {
+          "tick": 74529,
+          "visible": false,
+          "yaw": 0.0012348409633934285,
+          "pitch": 9.495567745759799e-66,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.99999942622962,
+            "move_right": -0.0010712331356218584,
+            "yaw_rate": 0.007141555603350133,
+            "pitch_rate": -9.495567745759799e-65,
+            "walk": false
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 75903,
+      "death_position": [
+        103.4814247902754,
+        90.06250256314561,
+        2.400110095367432
+      ],
+      "own_damage": 100.0,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:3775",
+          "match_tick": 74644,
+          "round_index": 11,
+          "target": 3,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:3829",
+          "match_tick": 75901,
+          "round_index": 11,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:3976",
+          "match_tick": 78355,
+          "round_index": 11,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            8,
+            4
+          ],
+          "post_end_tick": 78655,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "12": {
+      "side": "defend",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1230,
+        "alive_live_calls": 598,
+        "hidden_aim_hold_calls": 18,
+        "blind_calls": 0,
+        "fire_requested": 16,
+        "reload_requested": 21,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 468,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 108,
+        "combat_after_not_visible": 4,
+        "visibility_lost_after_combat": 3,
+        "pose_switches_live": 7,
+        "combat_calls": 112,
+        "combat_empty_calls": 21,
+        "combat_reload_calls": 44,
+        "combat_fire_calls": 16,
+        "combat_moving_calls": 12,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 16,
+        "own_hit_events": 11
+      },
+      "visible_targets": {
+        "4": 29,
+        "2": 83
+      },
+      "weapon_combat": {
+        "usp": 112
+      },
+      "uses": {},
+      "bomb_states": {
+        "unknown": 515,
+        "held": 83
+      },
+      "ammo_spent": 15,
+      "damage_taken": 99.24936512221427,
+      "position_start": [
+        117.1,
+        18.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        79.72907917767395,
+        21.50931328634658,
+        -0.001890000094994897
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 80328,
+      "first_combat_frame_trace": [
+        {
+          "tick": 80328,
+          "visible": true,
+          "yaw": -3.126186025379754,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": 1.0,
+            "pitch_rate": -0.0773967698858024,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80331,
+          "visible": true,
+          "yaw": -2.9761860253797545,
+          "pitch": -0.007739676988580239,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": 0.48666279560254233,
+            "pitch_rate": 0.11795992042429997,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80334,
+          "visible": true,
+          "yaw": -2.9031866060393736,
+          "pitch": 0.004056315053849756,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.03376187201391841,
+            "pitch_rate": 8.155138121008695e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80337,
+          "visible": true,
+          "yaw": -2.908250886841461,
+          "pitch": 0.004064470191970764,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.03471997131486049,
+            "pitch_rate": 5.756836315453512e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80340,
+          "visible": true,
+          "yaw": -2.91345888253869,
+          "pitch": 0.004070227028286217,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.03517805578953907,
+            "pitch_rate": 4.615168743954921e-05,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 80343,
+          "visible": true,
+          "yaw": -2.9187355909071213,
+          "pitch": 0.004074842197030172,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.035256938685318914,
+            "pitch_rate": -0.12101967497623603,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80346,
+          "visible": true,
+          "yaw": -2.9240241317099196,
+          "pitch": -0.008027125300593432,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.03533410848911641,
+            "pitch_rate": 0.032860151122793745,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80349,
+          "visible": true,
+          "yaw": -2.9293242479832866,
+          "pitch": -0.004741110188314058,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.035409540352959,
+            "pitch_rate": 0.019142406448898648,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80352,
+          "visible": true,
+          "yaw": -2.934635679036231,
+          "pitch": -0.002826869543424193,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.03548320982603492,
+            "pitch_rate": 0.015293121266276057,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 80355,
+          "visible": true,
+          "yaw": -2.939958160510136,
+          "pitch": -0.0012975574167965868,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.035555092873413116,
+            "pitch_rate": -0.16092051212389666,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80358,
+          "visible": true,
+          "yaw": -2.9452914244411486,
+          "pitch": -0.017389608629186253,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.035625165894505414,
+            "pitch_rate": -0.03246559636132265,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 80361,
+          "visible": true,
+          "yaw": -2.950635199325325,
+          "pitch": -0.02063616826531852,
+          "action": {
+            "weapon_slot": 1,
+            "yaw_rate": -0.03569340574145485,
+            "pitch_rate": 0.05436299729711995,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 80811,
+      "death_position": [
+        79.72907917767395,
+        21.50931328634658,
+        -0.001890000094994893
+      ],
+      "own_damage": 135.97792427940328,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:4136",
+          "match_tick": 80449,
+          "round_index": 12,
+          "target": 4,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:4206",
+          "match_tick": 80809,
+          "round_index": 12,
+          "target": 7,
+          "killer": 2,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:4223",
+          "match_tick": 81426,
+          "round_index": 12,
+          "player": 2,
+          "item_id": "r12:bomb",
+          "site": "B",
+          "position": [
+            49.019798555494056,
+            26.038032561068793,
+            -0.0018900000949948535
+          ],
+          "views": {
+            "2": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:4223",
+              "match_tick": 81426,
+              "round_index": 12,
+              "player": 2,
+              "item_id": "r12:bomb",
+              "site": "B"
+            }
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:4274",
+          "match_tick": 82705,
+          "round_index": 12,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            9,
+            4
+          ],
+          "post_end_tick": 83005,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "13": {
+      "side": "defend",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1647,
+        "alive_live_calls": 516,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 516,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 0,
+        "combat_after_not_visible": 0,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {},
+      "weapon_combat": {},
+      "uses": {},
+      "bomb_states": {
+        "unknown": 516
+      },
+      "ammo_spent": 0,
+      "damage_taken": 76.76189172973483,
+      "position_start": [
+        116.2,
+        18.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        117.9704183911949,
+        56.25053825224247,
+        -0.0018900000949949303
+      ],
+      "slow_navigation_windows": [],
+      "death_tick": 84915,
+      "death_position": [
+        117.97052243270234,
+        56.28482809440258,
+        -0.0018900000949949264
+      ],
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:4399",
+          "match_tick": 84913,
+          "round_index": 13,
+          "target": 7,
+          "killer": 0,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:4451",
+          "match_tick": 87573,
+          "round_index": 13,
+          "player": 4,
+          "item_id": "r13:bomb",
+          "site": "B",
+          "position": [
+            55.003481984417796,
+            26.600092021508114,
+            -0.0018900000949948817
+          ],
+          "views": {
+            "4": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:4451",
+              "match_tick": 87573,
+              "round_index": 13,
+              "player": 4,
+              "item_id": "r13:bomb",
+              "site": "B"
+            }
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:4485",
+          "match_tick": 88306,
+          "round_index": 13,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            10,
+            4
+          ],
+          "post_end_tick": 88606,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "14": {
+      "side": "defend",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1706,
+        "alive_live_calls": 814,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 7,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 805,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 8,
+        "combat_after_not_visible": 1,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 1,
+        "combat_calls": 9,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 7,
+        "combat_moving_calls": 0,
+        "combat_airborne_calls": 0,
+        "post_calls": 100,
+        "own_actual_fire_events": 4,
+        "own_hit_events": 4
+      },
+      "visible_targets": {
+        "1": 9
+      },
+      "weapon_combat": {
+        "m4a1": 9
+      },
+      "uses": {},
+      "bomb_states": {
+        "unknown": 814
+      },
+      "ammo_spent": 3,
+      "damage_taken": 67.87950134275579,
+      "position_start": [
+        118.9,
+        18.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        52.02823611852293,
+        25.95768523651074,
+        -0.0018900000949948878
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 91383,
+      "first_combat_frame_trace": [
+        {
+          "tick": 91383,
+          "visible": true,
+          "yaw": -2.5647446114343215,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 1.0,
+            "pitch_rate": -0.24344058444544855,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 91386,
+          "visible": true,
+          "yaw": -2.414744611434322,
+          "pitch": -0.024344058444544858,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.8199209121438826,
+            "pitch_rate": 0.17878008488366975,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 91389,
+          "visible": true,
+          "yaw": -2.2917564746127392,
+          "pitch": -0.006466049956177885,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.0007321167524754202,
+            "pitch_rate": -8.48377908389819e-06,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 91392,
+          "visible": true,
+          "yaw": -2.2918662921256105,
+          "pitch": -0.006466898334086276,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.00988715183582419,
+            "pitch_rate": -0.07326106353744849,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 91395,
+          "visible": true,
+          "yaw": -2.2933493649009837,
+          "pitch": -0.013793004687831126,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0021665324286187135,
+            "pitch_rate": 0.016053406738848447,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 91398,
+          "visible": true,
+          "yaw": -2.2930243850366914,
+          "pitch": -0.012187664013946282,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.002104383808401167,
+            "pitch_rate": -0.07998400984616776,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 91401,
+          "visible": true,
+          "yaw": -2.2933400426079515,
+          "pitch": -0.02018606499856306,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.002253575492886147,
+            "pitch_rate": 0.03146785512374332,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 91404,
+          "visible": true,
+          "yaw": -2.293002006284019,
+          "pitch": -0.017039279486188726,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.016238264984516824,
+            "pitch_rate": -0.09130762498493823,
+            "crouch": true,
+            "fire": true
+          }
+        },
+        {
+          "tick": 91407,
+          "visible": true,
+          "yaw": -2.290566266536342,
+          "pitch": -0.026170041984682545,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0007894153287146821,
+            "pitch_rate": -0.017946527841459198,
+            "crouch": true,
+            "fire": true
+          }
+        }
+      ],
+      "death_tick": 91410,
+      "death_position": [
+        52.02823611852293,
+        25.95768523651074,
+        -0.0018900000949948839
+      ],
+      "own_damage": 90.41180072181632,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:4658",
+          "match_tick": 91408,
+          "round_index": 14,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:4708",
+          "match_tick": 92064,
+          "round_index": 14,
+          "player": 0,
+          "item_id": "r14:bomb",
+          "site": "A",
+          "position": [
+            109.84417977385348,
+            86.8216389325064,
+            2.400110095367432
+          ],
+          "views": {
+            "0": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:4708",
+              "match_tick": 92064,
+              "round_index": 14,
+              "player": 0,
+              "item_id": "r14:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:4754",
+          "match_tick": 94084,
+          "round_index": 14,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            11,
+            4
+          ],
+          "post_end_tick": 94384,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "15": {
+      "side": "defend",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1314,
+        "alive_live_calls": 867,
+        "hidden_aim_hold_calls": 6,
+        "blind_calls": 0,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 860,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 0,
+        "combat_after_not_visible": 1,
+        "visibility_lost_after_combat": 1,
+        "pose_switches_live": 2,
+        "combat_calls": 1,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 0,
+        "combat_moving_calls": 1,
+        "combat_airborne_calls": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {
+        "1": 1
+      },
+      "weapon_combat": {
+        "m4a1": 1
+      },
+      "uses": {},
+      "bomb_states": {
+        "unknown": 867
+      },
+      "ammo_spent": 0,
+      "damage_taken": 98.52558658370899,
+      "position_start": [
+        119.8,
+        18.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        118.0351266849318,
+        83.13021555356697,
+        2.0401099618530276
+      ],
+      "slow_navigation_windows": [],
+      "first_combat_tick": 97188,
+      "first_combat_frame_trace": [
+        {
+          "tick": 97188,
+          "visible": true,
+          "yaw": -1.5682536965963512,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -0.1460439883472194,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97191,
+          "visible": false,
+          "yaw": -1.7182536965963513,
+          "pitch": -0.014604398834721942,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.10406415981220624,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97194,
+          "visible": false,
+          "yaw": -1.8682536965963514,
+          "pitch": -0.004197982853501319,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -1.5735319830664785e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97197,
+          "visible": false,
+          "yaw": -2.0182536965963513,
+          "pitch": -0.004199556385484386,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -3.51911874209819e-06,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97200,
+          "visible": false,
+          "yaw": -2.168253696596351,
+          "pitch": -0.004199908297358595,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -8.673617379884035e-18,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97203,
+          "visible": false,
+          "yaw": -2.3182536965963503,
+          "pitch": -0.004199908297358595,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -8.673617379884035e-18,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97206,
+          "visible": false,
+          "yaw": -2.4682536965963497,
+          "pitch": -0.004199908297358595,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.33328355527637876,
+            "pitch_rate": -8.673617379884035e-18,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 97209,
+          "visible": false,
+          "yaw": -2.518246229887806,
+          "pitch": -0.004199908297358595,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.4362668722381269,
+            "move_right": -0.6100583711314532,
+            "yaw_rate": 1.0,
+            "pitch_rate": 0.04199908297358595,
+            "walk": true
+          }
+        },
+        {
+          "tick": 97212,
+          "visible": false,
+          "yaw": -2.3682462298878066,
+          "pitch": 4.336808689942018e-19,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.5227129441082853,
+            "move_right": -0.5378393608333706,
+            "yaw_rate": 1.0,
+            "pitch_rate": -4.336808689942018e-18,
+            "walk": true
+          }
+        },
+        {
+          "tick": 97215,
+          "visible": false,
+          "yaw": -2.218246229887807,
+          "pitch": 4.81482486096809e-35,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.597556419545577,
+            "move_right": -0.45323981010042613,
+            "yaw_rate": 1.0,
+            "pitch_rate": -4.81482486096809e-34,
+            "walk": true
+          }
+        },
+        {
+          "tick": 97218,
+          "visible": false,
+          "yaw": -2.0682462298878077,
+          "pitch": 5.345529420184391e-51,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.65889962577156,
+            "move_right": -0.35826147317022283,
+            "yaw_rate": 1.0,
+            "pitch_rate": -5.345529420184391e-50,
+            "walk": true
+          }
+        },
+        {
+          "tick": 97221,
+          "visible": false,
+          "yaw": -1.9182462298878078,
+          "pitch": 5.934729841099874e-67,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.7052706162541785,
+            "move_right": -0.255133999789231,
+            "yaw_rate": 1.0,
+            "pitch_rate": -5.934729841099874e-66,
+            "walk": true
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 97347,
+      "death_position": [
+        118.03496231659155,
+        83.16236200835306,
+        2.0401099618530276
+      ],
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:4928",
+          "match_tick": 97345,
+          "round_index": 15,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "plant_complete_detail",
+          "event_id": "1847514511:4998",
+          "match_tick": 98427,
+          "round_index": 15,
+          "player": 1,
+          "item_id": "r15:bomb",
+          "site": "A",
+          "position": [
+            110.19839697056564,
+            90.05028080914813,
+            2.400110095367432
+          ],
+          "views": {
+            "1": {
+              "type": "plant_complete_detail",
+              "event_id": "1847514511:4998",
+              "match_tick": 98427,
+              "round_index": 15,
+              "player": 1,
+              "item_id": "r15:bomb",
+              "site": "A"
+            }
+          }
+        },
+        {
+          "type": "round_end",
+          "event_id": "1847514511:5024",
+          "match_tick": 98686,
+          "round_index": 15,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            12,
+            4
+          ],
+          "post_end_tick": 98986,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "16": {
+      "side": "defend",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 998,
+        "alive_live_calls": 998,
+        "hidden_aim_hold_calls": 0,
+        "blind_calls": 0,
+        "fire_requested": 0,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 998,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 0,
+        "combat_after_not_visible": 0,
+        "visibility_lost_after_combat": 0,
+        "pose_switches_live": 0,
+        "post_calls": 100
+      },
+      "visible_targets": {},
+      "weapon_combat": {},
+      "uses": {},
+      "bomb_states": {
+        "unknown": 998
+      },
+      "ammo_spent": 0,
+      "damage_taken": 0,
+      "position_start": [
+        116.2,
+        18.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        52.51766955766636,
+        23.268085386346367,
+        -0.0018900000949948956
+      ],
+      "slow_navigation_windows": [
+        {
+          "start_tick": 99348,
+          "end_tick": 100029,
+          "position": [
+            116.7316230515027,
+            18.13538469931672,
+            -0.0018900000949948752
+          ]
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:5316",
+          "match_tick": 102340,
+          "round_index": 16,
+          "round_winner": 1,
+          "reason": "elimination",
+          "round_wins": [
+            12,
+            5
+          ],
+          "post_end_tick": 102640,
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    },
+    "17": {
+      "side": "defend",
+      "counts": {
+        "buy_calls": 120,
+        "live_calls": 1067,
+        "alive_live_calls": 1006,
+        "hidden_aim_hold_calls": 102,
+        "blind_calls": 0,
+        "fire_requested": 11,
+        "reload_requested": 0,
+        "plant_carrier_calls": 0,
+        "navigation_calls": 876,
+        "retake_unknown_calls": 0,
+        "retake_known_calls": 0,
+        "combat_after_combat": 11,
+        "combat_after_not_visible": 17,
+        "visibility_lost_after_combat": 17,
+        "pose_switches_live": 34,
+        "combat_calls": 28,
+        "combat_empty_calls": 0,
+        "combat_reload_calls": 0,
+        "combat_fire_calls": 11,
+        "combat_moving_calls": 17,
+        "combat_airborne_calls": 0,
+        "own_actual_fire_events": 6,
+        "own_hit_events": 5
+      },
+      "visible_targets": {
+        "3": 24,
+        "1": 12
+      },
+      "weapon_combat": {
+        "m4a1": 28
+      },
+      "uses": {},
+      "bomb_states": {
+        "unknown": 961,
+        "held": 12,
+        "world": 33
+      },
+      "ammo_spent": 6,
+      "damage_taken": 76.25417178529378,
+      "position_start": [
+        116.2,
+        18.0,
+        -0.0018900000949948856
+      ],
+      "position_last": [
+        118.15422586583227,
+        79.77332393308842,
+        1.560109942779541
+      ],
+      "slow_navigation_windows": [
+        {
+          "start_tick": 103002,
+          "end_tick": 103614,
+          "position": [
+            117.04836508295843,
+            17.907022208377217,
+            -0.0018900000949948687
+          ]
+        }
+      ],
+      "first_combat_tick": 105480,
+      "first_combat_frame_trace": [
+        {
+          "tick": 105480,
+          "visible": true,
+          "yaw": -1.57017861109286,
+          "pitch": 0.0,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.4864765464100604,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105483,
+          "visible": false,
+          "yaw": -1.72017861109286,
+          "pitch": 0.04864765464100604,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.22381162695032597,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105486,
+          "visible": false,
+          "yaw": -1.8701786110928602,
+          "pitch": 0.07102881733603864,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.0006661129869962867,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105489,
+          "visible": false,
+          "yaw": -2.0201786110928603,
+          "pitch": 0.07109542863473828,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.0001490416116917137,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105492,
+          "visible": false,
+          "yaw": -2.17017861109286,
+          "pitch": 0.07111033279590746,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": -4.163336342344337e-16,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105495,
+          "visible": false,
+          "yaw": -2.3201786110928593,
+          "pitch": 0.07111033279590742,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.4946840436504196,
+            "pitch_rate": 2.7755575615628914e-16,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105498,
+          "visible": false,
+          "yaw": -2.394381217640422,
+          "pitch": 0.07111033279590746,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 0.0,
+            "pitch_rate": -4.163336342344337e-16,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105501,
+          "visible": false,
+          "yaw": -2.394381217640422,
+          "pitch": 0.07111033279590742,
+          "action": {
+            "weapon_slot": 0,
+            "move_forward": 0.5093568550712004,
+            "move_right": -0.5505048539222667,
+            "yaw_rate": 1.0,
+            "pitch_rate": -0.7111033279590742,
+            "walk": true
+          }
+        },
+        {
+          "tick": 105504,
+          "visible": true,
+          "yaw": -2.2443812176404228,
+          "pitch": 6.938893903907228e-18,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -1.0,
+            "pitch_rate": 0.3809163683561744,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105507,
+          "visible": false,
+          "yaw": -2.394381217640422,
+          "pitch": 0.03809163683561745,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.13735028376432368,
+            "pitch_rate": 0.22782302174677574,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105510,
+          "visible": false,
+          "yaw": -2.4149837602050708,
+          "pitch": 0.06087393901029503,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": -0.0008658634325057573,
+            "pitch_rate": 5.543276897446159e-05,
+            "crouch": true,
+            "fire": false
+          }
+        },
+        {
+          "tick": 105513,
+          "visible": false,
+          "yaw": -2.415113639719947,
+          "pitch": 0.06087948228719247,
+          "action": {
+            "weapon_slot": 0,
+            "yaw_rate": 2.960594732333751e-15,
+            "pitch_rate": 6.938893903907228e-17,
+            "crouch": true,
+            "fire": false
+          }
+        }
+      ],
+      "max_aim_hold_age_ticks": 18,
+      "death_tick": 106020,
+      "death_position": [
+        118.15374135246861,
+        79.80546715662184,
+        1.560109942779541
+      ],
+      "own_damage": 99.99999999999999,
+      "own_kill_events": [
+        {
+          "type": "kill",
+          "event_id": "1847514511:5527",
+          "match_tick": 105802,
+          "round_index": 17,
+          "target": 3,
+          "killer": 7,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        },
+        {
+          "type": "kill",
+          "event_id": "1847514511:5541",
+          "match_tick": 106018,
+          "round_index": 17,
+          "target": 7,
+          "killer": 1,
+          "assists": [],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ],
+      "objective_events": [
+        {
+          "type": "round_end",
+          "event_id": "1847514511:5569",
+          "match_tick": 106201,
+          "round_index": 17,
+          "round_winner": 0,
+          "reason": "elimination",
+          "round_wins": [
+            13,
+            5
+          ],
+          "views": {
+            "0": true,
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true,
+            "6": true,
+            "7": true,
+            "8": true,
+            "9": true
+          }
+        }
+      ]
+    }
+  },
+  "note": "Real logged match only. Full action reproduction uses legal own observations; public replay is read afterwards. No candidate or counterfactual result.",
+  "public_replay": {
+    "event_counts": {
+      "item_create": 460,
+      "cash": 1050,
+      "economy_round_start": 18,
+      "buy": 358,
+      "round_start": 18,
+      "draw": 209,
+      "fire": 1463,
+      "hit": 611,
+      "kill": 134,
+      "drop": 446,
+      "kill_reward": 134,
+      "reload_start": 38,
+      "reload_commit": 33,
+      "reload_finish": 28,
+      "pickup": 13,
+      "round_economy": 18,
+      "round_end": 18,
+      "item_destroy": 415,
+      "plant_start": 13,
+      "plant_cancel": 2,
+      "plant_complete": 11,
+      "plant_complete_detail": 11,
+      "bomb_explode": 3,
+      "bomb_explode_detail": 3,
+      "throw": 10,
+      "consume": 10,
+      "detonate": 10,
+      "flash": 12,
+      "defuse_start": 4,
+      "defuse_cancel": 1,
+      "defuse_complete": 3,
+      "defuse_complete_detail": 3,
+      "bounce": 8,
+      "side_swap": 1,
+      "match_end": 1
+    },
+    "event_samples": {
+      "fire": {
+        "type": "fire",
+        "event_id": "1847514511:55",
+        "match_tick": 955,
+        "round_index": 0,
+        "player": 0,
+        "weapon": "usp",
+        "pellet": 0,
+        "materials": [],
+        "from": [
+          60.884091708660144,
+          18.24682367923632,
+          0.9481099999050051
+        ],
+        "to": [
+          5.999999999999993,
+          72.48133160122251,
+          0.9209537841655488
+        ],
+        "views": {
+          "0": true,
+          "1": {
+            "type": "fire",
+            "event_id": "1847514511:55",
+            "match_tick": 955,
+            "round_index": 0,
+            "player": 0,
+            "weapon": "usp",
+            "pellet": 0,
+            "from": [
+              60.884091708660144,
+              18.24682367923632,
+              0.9481099999050051
+            ]
+          },
+          "4": {
+            "type": "fire",
+            "event_id": "1847514511:55",
+            "match_tick": 955,
+            "round_index": 0,
+            "player": 0,
+            "weapon": "usp",
+            "pellet": 0,
+            "from": [
+              60.884091708660144,
+              18.24682367923632,
+              0.9481099999050051
+            ]
+          },
+          "5": {
+            "type": "fire",
+            "event_id": "1847514511:55",
+            "match_tick": 955,
+            "round_index": 0,
+            "pellet": 0,
+            "to": [
+              5.999999999999993,
+              72.48133160122251,
+              0.9209537841655488
+            ]
+          },
+          "6": {
+            "type": "fire",
+            "event_id": "1847514511:55",
+            "match_tick": 955,
+            "round_index": 0,
+            "pellet": 0,
+            "to": [
+              5.999999999999993,
+              72.48133160122251,
+              0.9209537841655488
+            ]
+          },
+          "7": {
+            "type": "fire",
+            "event_id": "1847514511:55",
+            "match_tick": 955,
+            "round_index": 0,
+            "player": 0,
+            "weapon": "usp",
+            "pellet": 0,
+            "from": [
+              60.884091708660144,
+              18.24682367923632,
+              0.9481099999050051
+            ]
+          },
+          "9": {
+            "type": "fire",
+            "event_id": "1847514511:55",
+            "match_tick": 955,
+            "round_index": 0,
+            "pellet": 0,
+            "to": [
+              5.999999999999993,
+              72.48133160122251,
+              0.9209537841655488
+            ]
+          }
+        }
+      },
+      "hit": {
+        "type": "hit",
+        "event_id": "1847514511:56",
+        "match_tick": 955,
+        "round_index": 0,
+        "player": 0,
+        "target": 7,
+        "part": "head",
+        "kind": "bullet",
+        "amount": 88.13682315636761,
+        "hp_damage": 88.13682315636761,
+        "armor_absorbed": 0.0,
+        "views": {
+          "0": {
+            "type": "hit",
+            "event_id": "1847514511:56",
+            "match_tick": 955,
+            "round_index": 0,
+            "player": 0,
+            "target": 7,
+            "part": "head",
+            "kind": "bullet"
+          },
+          "1": {
+            "type": "hit",
+            "event_id": "1847514511:56",
+            "match_tick": 955,
+            "round_index": 0,
+            "player": 0,
+            "kind": "bullet"
+          },
+          "4": {
+            "type": "hit",
+            "event_id": "1847514511:56",
+            "match_tick": 955,
+            "round_index": 0,
+            "player": 0,
+            "kind": "bullet"
+          },
+          "5": {
+            "type": "hit",
+            "event_id": "1847514511:56",
+            "match_tick": 955,
+            "round_index": 0,
+            "target": 7,
+            "part": "head",
+            "kind": "bullet"
+          },
+          "6": {
+            "type": "hit",
+            "event_id": "1847514511:56",
+            "match_tick": 955,
+            "round_index": 0,
+            "target": 7,
+            "part": "head",
+            "kind": "bullet"
+          },
+          "7": true,
+          "9": {
+            "type": "hit",
+            "event_id": "1847514511:56",
+            "match_tick": 955,
+            "round_index": 0,
+            "target": 7,
+            "part": "head",
+            "kind": "bullet"
+          }
+        }
+      },
+      "kill": {
+        "type": "kill",
+        "event_id": "1847514511:61",
+        "match_tick": 970,
+        "round_index": 0,
+        "target": 7,
+        "killer": 0,
+        "assists": [],
+        "views": {
+          "0": true,
+          "1": true,
+          "2": true,
+          "3": true,
+          "4": true,
+          "5": true,
+          "6": true,
+          "7": true,
+          "8": true,
+          "9": true
+        }
+      },
+      "round_end": {
+        "type": "round_end",
+        "event_id": "1847514511:453",
+        "match_tick": 7260,
+        "round_index": 0,
+        "round_winner": 0,
+        "reason": "timeout",
+        "round_wins": [
+          1,
+          0
+        ],
+        "post_end_tick": 7560,
+        "views": {
+          "0": true,
+          "1": true,
+          "2": true,
+          "3": true,
+          "4": true,
+          "5": true,
+          "6": true,
+          "7": true,
+          "8": true,
+          "9": true
+        }
+      },
+      "plant_complete_detail": {
+        "type": "plant_complete_detail",
+        "event_id": "1847514511:660",
+        "match_tick": 12066,
+        "round_index": 1,
+        "player": 5,
+        "item_id": "r1:bomb",
+        "site": "A",
+        "position": [
+          110.19829521094202,
+          90.05787485115972,
+          2.400110095367432
+        ],
+        "views": {
+          "5": {
+            "type": "plant_complete_detail",
+            "event_id": "1847514511:660",
+            "match_tick": 12066,
+            "round_index": 1,
+            "player": 5,
+            "item_id": "r1:bomb",
+            "site": "A"
+          }
+        }
+      },
+      "defuse_complete": {
+        "type": "defuse_complete",
+        "event_id": "1847514511:1355",
+        "match_tick": 23844,
+        "round_index": 3,
+        "item_id": "r3:bomb",
+        "fuse_end_tick": 23904,
+        "views": {
+          "0": true,
+          "1": true,
+          "2": true,
+          "3": true,
+          "4": true,
+          "5": true,
+          "6": true,
+          "7": true,
+          "8": true,
+          "9": true
+        }
+      },
+      "match_end": {
+        "type": "match_end",
+        "event_id": "1847514511:5570",
+        "match_tick": 106201,
+        "round_index": 17,
+        "match_winner": 0,
+        "reason": "round_wins",
+        "round_wins": [
+          13,
+          5
+        ],
+        "views": {
+          "0": true,
+          "1": true,
+          "2": true,
+          "3": true,
+          "4": true,
+          "5": true,
+          "6": true,
+          "7": true,
+          "8": true,
+          "9": true
+        }
+      }
+    },
+    "kills": 12,
+    "deaths": 16,
+    "hp_damage": 1396.1097489474794,
+    "hit_targets": {
+      "0": 5,
+      "1": 11,
+      "2": 8,
+      "4": 12,
+      "3": 16
+    },
+    "events_sha256": "0d53f902e8e81687ca36ca5698042001faa8177166871aab94de74fba3f73603"
+  }
+}

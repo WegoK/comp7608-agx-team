@@ -1,0 +1,328 @@
+{
+  "guard_cases": {
+    "navigation": [
+      "only_navigation_map_activation_changed",
+      "attack_dust2-cs2-v54_preserved",
+      "attack_mirage-cs2-v54_preserved",
+      "attack_borgo-r3-v54_preserved",
+      "attack_molo-r3-v54_preserved",
+      "attack_nevaio-r3-v54_preserved",
+      "defend_dust2-cs2-v54_preserved",
+      "defend_mirage-cs2-v54_preserved",
+      "defend_borgo-r3-v54_preserved",
+      "defend_molo-r3-v54_preserved",
+      "nevaio_blocked_prescribed_positions_trigger_recovery",
+      "nevaio_prescribed_progress_no_escape",
+      "plant_preempts_navigation",
+      "defuse_preempts_navigation",
+      "dead_no_action"
+    ],
+    "aim": {
+      "cases": [
+        "visible_combat_preserved",
+        "bounded_18_tick_hold_without_fire_or_motion",
+        "hidden_frames_do_not_refresh_memory",
+        "expiry_returns_to_objective",
+        "round_clears_memory",
+        "map_clears_memory",
+        "side_clears_memory",
+        "buy_clears_memory",
+        "dead_clears_memory",
+        "blind_clears_memory",
+        "airborne_clears_memory",
+        "backwards_tick_clears_memory",
+        "large_gap_clears_memory",
+        "plant_preempts_memory",
+        "defuse_preempts_memory",
+        "new_visible_target_replaces_memory"
+      ],
+      "alternating_visibility_aim_model": {
+        "baseline": {
+          "visible_fire_requests": 0,
+          "hidden_fire_requests": 0,
+          "pose_switches": 39
+        },
+        "candidate": {
+          "visible_fire_requests": 9,
+          "hidden_fire_requests": 0,
+          "pose_switches": 0
+        },
+        "limitation": "Only angle/pose integration with prescribed alternating visibility; no real hits or wins simulated."
+      }
+    },
+    "buy": {
+      "cases": [
+        "helmet_boundary_below",
+        "helmet_boundary",
+        "already_has_helmet",
+        "partial_armor_no_discount_assumption",
+        "armor_boundary_below",
+        "armor_boundary",
+        "ak_before_upgrades",
+        "m4_before_kit",
+        "defend_pistol_armor_first",
+        "kit_after_protection",
+        "no_duplicate_kit",
+        "attack_never_buys_kit",
+        "direct_buy_rejects_live",
+        "direct_buy_rejects_post",
+        "direct_buy_rejects_finished",
+        "dead_no_purchase",
+        "failed_item_skipped_until_next_round",
+        "success_stops_duplicate",
+        "nonbuy_receipt_not_misattributed"
+      ],
+      "isolated_purchase_scenarios": {
+        "defend800": {
+          "baseline": {
+            "purchases": [
+              "armor"
+            ],
+            "cash": 150,
+            "armor": 100,
+            "helmet": false,
+            "has_kit": false,
+            "primary": null
+          },
+          "candidate": {
+            "purchases": [
+              "armor"
+            ],
+            "cash": 150,
+            "armor": 100,
+            "helmet": false,
+            "has_kit": false,
+            "primary": null
+          }
+        },
+        "defend1400": {
+          "baseline": {
+            "purchases": [
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          },
+          "candidate": {
+            "purchases": [
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          }
+        },
+        "defend4300": {
+          "baseline": {
+            "purchases": [
+              "m4a1",
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          },
+          "candidate": {
+            "purchases": [
+              "m4a1",
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          }
+        },
+        "attack3700": {
+          "baseline": {
+            "purchases": [
+              "ak47",
+              "armor",
+              "helmet"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": false,
+            "primary": "ak47"
+          },
+          "candidate": {
+            "purchases": [
+              "ak47",
+              "armor",
+              "helmet"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": false,
+            "primary": "ak47"
+          }
+        }
+      },
+      "budget_sweep_cases": 800,
+      "scope": "Purchase transitions use recorded costs and assumed successful receipts; not official admission or combat simulation."
+    }
+  },
+  "replay": {
+    "match": "dbfee949-77ff-4458-978a-03f60c45fba1",
+    "source_bundle": "e839b6f6efc8615bbd9a10ad5b71e6bd82e3621ef32b0432825a8d9d1394217e",
+    "integrity": {
+      "rows": 35401,
+      "raw_bytes": 102136030,
+      "sha256": "c20e4508d8907402102d7376f3547877f0a90c8eda0098adfd36c96cffafe8e3",
+      "faults": 0,
+      "reproduced_actions": 35401
+    },
+    "candidate_changed_actions": 1049,
+    "rounds": {
+      "0": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 204,
+        "reference_move_requests": 197,
+        "candidate_move_requests": 197
+      },
+      "1": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 14,
+        "alive_live_calls": 511,
+        "reference_move_requests": 500,
+        "candidate_move_requests": 500
+      },
+      "2": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 42,
+        "alive_live_calls": 971,
+        "reference_move_requests": 936,
+        "candidate_move_requests": 936
+      },
+      "3": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 14,
+        "alive_live_calls": 729,
+        "reference_move_requests": 516,
+        "candidate_move_requests": 516
+      },
+      "4": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 384,
+        "reference_move_requests": 380,
+        "candidate_move_requests": 380
+      },
+      "5": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 14,
+        "alive_live_calls": 511,
+        "reference_move_requests": 510,
+        "candidate_move_requests": 510
+      },
+      "6": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 345,
+        "reference_move_requests": 345,
+        "candidate_move_requests": 345
+      },
+      "7": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 353,
+        "reference_move_requests": 340,
+        "candidate_move_requests": 340
+      },
+      "8": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 42,
+        "alive_live_calls": 565,
+        "reference_move_requests": 534,
+        "candidate_move_requests": 534
+      },
+      "9": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 2300,
+        "reference_move_requests": 521,
+        "candidate_move_requests": 521
+      },
+      "10": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 315,
+        "reference_move_requests": 288,
+        "candidate_move_requests": 288
+      },
+      "11": {
+        "changed_actions": 0,
+        "candidate_escape_calls": 14,
+        "alive_live_calls": 687,
+        "reference_move_requests": 529,
+        "candidate_move_requests": 529
+      },
+      "12": {
+        "changed_actions": 425,
+        "candidate_escape_calls": 14,
+        "alive_live_calls": 598,
+        "reference_move_requests": 468,
+        "candidate_move_requests": 468
+      },
+      "13": {
+        "changed_actions": 111,
+        "candidate_escape_calls": 28,
+        "alive_live_calls": 516,
+        "reference_move_requests": 516,
+        "candidate_move_requests": 516
+      },
+      "14": {
+        "changed_actions": 25,
+        "candidate_escape_calls": 0,
+        "alive_live_calls": 814,
+        "reference_move_requests": 805,
+        "candidate_move_requests": 784
+      },
+      "15": {
+        "changed_actions": 113,
+        "candidate_escape_calls": 28,
+        "alive_live_calls": 867,
+        "reference_move_requests": 860,
+        "candidate_move_requests": 860
+      },
+      "16": {
+        "changed_actions": 205,
+        "candidate_escape_calls": 42,
+        "alive_live_calls": 998,
+        "reference_move_requests": 998,
+        "candidate_move_requests": 998
+      },
+      "17": {
+        "changed_actions": 170,
+        "candidate_escape_calls": 42,
+        "alive_live_calls": 1006,
+        "reference_move_requests": 876,
+        "candidate_move_requests": 876
+      }
+    }
+  },
+  "candidate_agent_lf_sha256": "a847b59637ef68a0220b41dc56a470c3994362b0f08696508b73c7ad25f34868",
+  "platform_validation": "not_run",
+  "activation": "not_run",
+  "new_real_matches": 0,
+  "limitation": "Frozen legal inputs only. Escape/detour requests do not prove collision-free travel or improved match outcome."
+}

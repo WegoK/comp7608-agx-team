@@ -7,7 +7,8 @@ from waypoint_nav import NavigationMixin
 
 
 DUST2 = "dust2-cs2-v54"
-NAVIGATION_MAPS = {DUST2, "mirage-cs2-v54"}
+# Nevaio defenders also need bounded stall recovery at crowded spawn anchors.
+NAVIGATION_MAPS = {DUST2, "mirage-cs2-v54", "nevaio-r3-v54"}
 AIM_HOLD_TICKS = 18  # 0.3 seconds; last-seen position is never a firing permit.
 # Public map coordinates, in platform metres. A uses the ground beside the car.
 CAR_GROUND = (151.8827, 145.0278, 20.1524)
