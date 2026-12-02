@@ -230,3 +230,6 @@ Crossover候选固定源码`9c58b2da29a7d90949ece7aadfc2413301e7929f`、ZIP SHA2
 ### 2026-12-02 · Racing Crossover 高湿起步
 
 公开回放帧显示高湿场次在首圈约 216 米仍以 53.2 m/s 接近弯角，并在约 287 米出界。候选在高湿 Crossover 首圈提前限速。12 项合成检查与 41,841 次历史观察对照通过。AGX v9 已验证并生效，首场赛果待记录。见 [实验](../experiments/R02-haoran-crossover-wet-opening/README.md)。
+
+
+2026-12-03 Racing：90f3e165本人日志核实da1bb61包d7e3067a1e7b，在高湿Highland最终第3、4圈738.298s、落后69.858s；27330动作全重现。保留当前v9的Crossover保护，新增湿地后续圈Highland发夹弯5米转向预瞄候选。495条历史转向请求变化，不推算实战收益。见[实验](../experiments/R02-haoran-highland-wet-hairpin/README.md)。

@@ -307,9 +307,9 @@ class Driver:
         curve = o["preview"]["rows"][0][1]
         # Highland's opening hairpin spans stations 205–260 m. At low speed
         # the +15 m preview starts steering while the car is still on the
-        # straight. For that first approach, use the previously observed
-        # bend about 5 m ahead. Speed planning still sees the full preview.
-        if (o["phase"] == "race" and car["lap"] == 0
+        # straight. Reuse the observed bend about 5 m ahead on the first
+        # approach and later wet laps. Speed planning keeps the full preview.
+        if (o["phase"] == "race" and (car["lap"] == 0 or wetness >= 0.5)
                 and abs(o["track_length_m"] - 6999.367) < 0.5
                 and 170.0 <= station <= 275.0):
             self.hairpin_preview[bucket] = curve

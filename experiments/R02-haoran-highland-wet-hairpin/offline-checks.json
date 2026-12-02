@@ -1,0 +1,95 @@
+{
+  "base_commit": "80fe521dcf84817eca6adcb4af036175737aef8b",
+  "guards": {
+    "hairpin_cases": [
+      "wet_later_lap_uses_existing_first_lap_steering",
+      "only_steer_changed_on_prescribed_inputs",
+      "dry_unchanged",
+      "qualifying_unchanged",
+      "parkland_unchanged",
+      "crossover_unchanged",
+      "original_first_lap_unchanged"
+    ],
+    "crossover_v9_guards": {
+      "wet_opening_cases": 4,
+      "unchanged_cases": [
+        "below_wet_threshold",
+        "qualifying",
+        "later_lap",
+        "after_release",
+        "highland",
+        "parkland",
+        "pit",
+        "below_cap"
+      ]
+    }
+  },
+  "replay": {
+    "rows": 27330,
+    "raw_bytes": 92583278,
+    "sha256": "62efa5974b1bb077e44df3377d952a4665ff823b367464fe18cf26df21ff3b58",
+    "frozen_action_agreement": 27330,
+    "faults": 0,
+    "changed_actions": 495,
+    "changed_laps": {
+      "1": 167,
+      "2": 166,
+      "3": 162
+    },
+    "examples": [
+      {
+        "lap": 1,
+        "s": 171.76,
+        "old_steer": 0.0008039999999999999,
+        "new_steer": 0.00019200000000000003
+      },
+      {
+        "lap": 1,
+        "s": 172.716,
+        "old_steer": 0.0016193333333333333,
+        "new_steer": 0.00011199999999999997
+      },
+      {
+        "lap": 1,
+        "s": 173.656,
+        "old_steer": 0.0011593333333333334,
+        "new_steer": -8.000000000000015e-06
+      },
+      {
+        "lap": 1,
+        "s": 174.58,
+        "old_steer": 0.0003633333333333332,
+        "new_steer": 1.1999999999999977e-05
+      },
+      {
+        "lap": 1,
+        "s": 175.489,
+        "old_steer": 0.00038333333333333324,
+        "new_steer": 3.200000000000001e-05
+      },
+      {
+        "lap": 1,
+        "s": 176.383,
+        "old_steer": 0.0009553333333333333,
+        "new_steer": -8.000000000000015e-06
+      },
+      {
+        "lap": 1,
+        "s": 177.265,
+        "old_steer": 0.0012013333333333333,
+        "new_steer": -0.00018133333333333331
+      },
+      {
+        "lap": 1,
+        "s": 178.14,
+        "old_steer": 0.0012126666666666666,
+        "new_steer": -0.00018133333333333331
+      }
+    ]
+  },
+  "preview_lf_sha256": "49d1f06e1edd08c6421cf051cca4d3f2208d9796a50e6ad2b9a13caf08f84a1a",
+  "platform_validation": "not_run",
+  "activation": "not_run",
+  "candidate_matches": 0,
+  "limitation": "Prescribed inputs only; no tyre, visibility, collision, trajectory or lap gain simulated."
+}

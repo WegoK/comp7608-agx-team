@@ -1,0 +1,17 @@
+# Racing 候选：Highland 湿地后续圈发夹弯转向
+
+2026-12-03（北京时间），长期分支 `codex/haoran-racing`。对照为最新源码 `80fe521dcf84817eca6adcb4af036175737aef8b`（已记录平台v9）；保留其高湿Crossover起步保护。用户新日志实际为更早的 `da1bb61e97f1`；两版在本场输入动作完全相同，详见 [本场复盘](../R02-haoran-racing-90f3e165/README.md)。
+
+## 实现和取舍
+
+仅在 `strategies/racing/preview_driver.py` 扩展既有Highland发夹弯近距离转向修正：正赛湿度至少0.50时，后续圈也在170–275米范围使用历史已观测、约5米前方曲率，代替直接前看15米曲率。首圈原逻辑保持，排位与干地后续圈保持。仍使用原转向限幅与变化速率限制，故窗口退出后可能短暂保留转向差异。速度规划仍读完整预瞄，未增加目标速度、减少刹车或改车流保护。Parkland、Crossover、车辆设计、轮胎选择、进站和ERS逻辑保持。
+
+它针对发夹弯提前转向及反向修正的具体问题，不是全程湿地模型升级。新车迹、碰撞和单圈收益需平台实战验证；未假定本场软胎打滑都能靠此修正消除。
+
+## 检查与阶段
+
+`python3 scripts/evaluate_highland_wet_hairpin.py --log C:/Users/kevin/Downloads/training-90f3e165-174a-4997-a2d4-74d499ddfb54.jsonl --output experiments/R02-haoran-highland-wet-hairpin/offline-checks.json`
+
+[offline-checks.json](offline-checks.json)：7项发夹弯/范围检查、原v9的12项湿地起步保护检查通过。27,330条历史本人观察中冻结动作全重现；候选495条动作不同，全为第2–4圈Highland湿地发夹弯附近的转向，其他字段全部相同。每圈分别167/166/162条变化。这不是新轨迹模拟，不推算脱困、圈速或名次提升。
+
+项目基础检查与固定源码打包待补；独立人工审阅待进行，平台验证、激活及候选实战未执行。用户提供比赛与改版授权；Codex分析、实现、执行检查、出包并维护记录。不自动发布AGX。

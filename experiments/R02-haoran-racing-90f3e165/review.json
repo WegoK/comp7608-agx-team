@@ -1,0 +1,638 @@
+{
+  "rows": 27330,
+  "raw_bytes": 92583278,
+  "sha256": "62efa5974b1bb077e44df3377d952a4665ff823b367464fe18cf26df21ff3b58",
+  "frozen_action_agreement": 27330,
+  "changed_vs_current": 0,
+  "outcome": {
+    "type": "outcome",
+    "reason": "absolute_time_limit",
+    "ranks": [
+      0,
+      2,
+      6,
+      9,
+      8,
+      3,
+      7,
+      1,
+      4,
+      5
+    ],
+    "classification": [
+      {
+        "seat": 0,
+        "position": 1,
+        "status": "finished",
+        "laps": 4,
+        "total_time_s": 668.44,
+        "gap_to_winner_s": 0.0,
+        "laps_behind": 0,
+        "fastest_lap": {
+          "time_s": 164.77,
+          "lap": 1
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 4
+          }
+        ],
+        "qualifying_position": 1,
+        "display_points": 25
+      },
+      {
+        "seat": 1,
+        "position": 3,
+        "status": "finished",
+        "laps": 4,
+        "total_time_s": 738.298,
+        "gap_to_winner_s": 69.858,
+        "laps_behind": 0,
+        "fastest_lap": {
+          "time_s": 180.326,
+          "lap": 3
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 4
+          }
+        ],
+        "qualifying_position": 3,
+        "display_points": 15
+      },
+      {
+        "seat": 2,
+        "position": 7,
+        "status": "running",
+        "laps": 3,
+        "total_time_s": 774.55,
+        "gap_to_winner_s": null,
+        "laps_behind": 1,
+        "fastest_lap": {
+          "time_s": 201.917,
+          "lap": 1
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 3
+          }
+        ],
+        "qualifying_position": 8,
+        "display_points": 6
+      },
+      {
+        "seat": 3,
+        "position": 10,
+        "status": "unclassified",
+        "laps": 0,
+        "total_time_s": 86.1,
+        "gap_to_winner_s": null,
+        "laps_behind": 4,
+        "fastest_lap": null,
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 0
+          }
+        ],
+        "qualifying_position": 9,
+        "display_points": 0
+      },
+      {
+        "seat": 4,
+        "position": 9,
+        "status": "running",
+        "laps": 3,
+        "total_time_s": 774.55,
+        "gap_to_winner_s": null,
+        "laps_behind": 1,
+        "fastest_lap": {
+          "time_s": 206.521,
+          "lap": 1
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 3
+          }
+        ],
+        "qualifying_position": 10,
+        "display_points": 2
+      },
+      {
+        "seat": 5,
+        "position": 4,
+        "status": "finished",
+        "laps": 4,
+        "total_time_s": 748.331,
+        "gap_to_winner_s": 79.891,
+        "laps_behind": 0,
+        "fastest_lap": {
+          "time_s": 180.791,
+          "lap": 3
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 4
+          }
+        ],
+        "qualifying_position": 5,
+        "display_points": 12
+      },
+      {
+        "seat": 6,
+        "position": 8,
+        "status": "running",
+        "laps": 3,
+        "total_time_s": 774.55,
+        "gap_to_winner_s": null,
+        "laps_behind": 1,
+        "fastest_lap": {
+          "time_s": 199.671,
+          "lap": 3
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 3
+          }
+        ],
+        "qualifying_position": 6,
+        "display_points": 4
+      },
+      {
+        "seat": 7,
+        "position": 2,
+        "status": "finished",
+        "laps": 4,
+        "total_time_s": 688.02,
+        "gap_to_winner_s": 19.58,
+        "laps_behind": 0,
+        "fastest_lap": {
+          "time_s": 165.171,
+          "lap": 2
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 4
+          }
+        ],
+        "qualifying_position": 4,
+        "display_points": 18
+      },
+      {
+        "seat": 8,
+        "position": 5,
+        "status": "finished",
+        "laps": 3,
+        "total_time_s": 680.275,
+        "gap_to_winner_s": null,
+        "laps_behind": 1,
+        "fastest_lap": {
+          "time_s": 218.597,
+          "lap": 1
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 3
+          }
+        ],
+        "qualifying_position": 7,
+        "display_points": 10
+      },
+      {
+        "seat": 9,
+        "position": 6,
+        "status": "finished",
+        "laps": 3,
+        "total_time_s": 740.558,
+        "gap_to_winner_s": null,
+        "laps_behind": 1,
+        "fastest_lap": {
+          "time_s": 214.982,
+          "lap": 1
+        },
+        "pit_stops": 0,
+        "tyre_stints": [
+          {
+            "compound": "soft",
+            "laps": 3
+          }
+        ],
+        "qualifying_position": 2,
+        "display_points": 8
+      }
+    ],
+    "steps": 148228
+  },
+  "track": "highland",
+  "slip_by_lap_500m_zone": {
+    "0:13": {
+      "n": 573,
+      "slip": 266,
+      "absn": 3.5,
+      "brake": 115,
+      "under_target": 0
+    },
+    "0:0": {
+      "n": 460,
+      "slip": 95,
+      "absn": 3.5,
+      "brake": 96,
+      "under_target": 0
+    },
+    "0:1": {
+      "n": 279,
+      "slip": 12,
+      "absn": 1.683,
+      "brake": 109,
+      "under_target": 0
+    },
+    "0:2": {
+      "n": 303,
+      "slip": 42,
+      "absn": 0.331,
+      "brake": 54,
+      "under_target": 0
+    },
+    "0:3": {
+      "n": 216,
+      "slip": 8,
+      "absn": 0.179,
+      "brake": 47,
+      "under_target": 0
+    },
+    "0:4": {
+      "n": 498,
+      "slip": 82,
+      "absn": 1.092,
+      "brake": 190,
+      "under_target": 0
+    },
+    "0:5": {
+      "n": 897,
+      "slip": 154,
+      "absn": 0.881,
+      "brake": 228,
+      "under_target": 0
+    },
+    "0:6": {
+      "n": 377,
+      "slip": 82,
+      "absn": 0.903,
+      "brake": 114,
+      "under_target": 0
+    },
+    "0:7": {
+      "n": 383,
+      "slip": 23,
+      "absn": 0.3,
+      "brake": 131,
+      "under_target": 0
+    },
+    "0:8": {
+      "n": 397,
+      "slip": 50,
+      "absn": 0.611,
+      "brake": 154,
+      "under_target": 0
+    },
+    "0:9": {
+      "n": 454,
+      "slip": 126,
+      "absn": 0.711,
+      "brake": 149,
+      "under_target": 0
+    },
+    "0:10": {
+      "n": 302,
+      "slip": 38,
+      "absn": 0.263,
+      "brake": 29,
+      "under_target": 0
+    },
+    "0:11": {
+      "n": 282,
+      "slip": 41,
+      "absn": 0.191,
+      "brake": 141,
+      "under_target": 0
+    },
+    "0:12": {
+      "n": 328,
+      "slip": 141,
+      "absn": 0.229,
+      "brake": 94,
+      "under_target": 0
+    },
+    "1:0": {
+      "n": 463,
+      "slip": 185,
+      "absn": 3.99,
+      "brake": 124,
+      "under_target": 0
+    },
+    "1:1": {
+      "n": 290,
+      "slip": 14,
+      "absn": 0.338,
+      "brake": 128,
+      "under_target": 0
+    },
+    "1:2": {
+      "n": 318,
+      "slip": 121,
+      "absn": 0.333,
+      "brake": 60,
+      "under_target": 0
+    },
+    "1:3": {
+      "n": 215,
+      "slip": 2,
+      "absn": 0.195,
+      "brake": 28,
+      "under_target": 0
+    },
+    "1:4": {
+      "n": 487,
+      "slip": 153,
+      "absn": 1.097,
+      "brake": 228,
+      "under_target": 0
+    },
+    "1:5": {
+      "n": 503,
+      "slip": 212,
+      "absn": 0.863,
+      "brake": 130,
+      "under_target": 0
+    },
+    "1:6": {
+      "n": 394,
+      "slip": 173,
+      "absn": 0.919,
+      "brake": 122,
+      "under_target": 0
+    },
+    "1:7": {
+      "n": 403,
+      "slip": 94,
+      "absn": 0.307,
+      "brake": 126,
+      "under_target": 0
+    },
+    "1:8": {
+      "n": 410,
+      "slip": 93,
+      "absn": 0.611,
+      "brake": 163,
+      "under_target": 0
+    },
+    "1:9": {
+      "n": 481,
+      "slip": 205,
+      "absn": 0.719,
+      "brake": 149,
+      "under_target": 0
+    },
+    "1:10": {
+      "n": 314,
+      "slip": 134,
+      "absn": 0.256,
+      "brake": 30,
+      "under_target": 0
+    },
+    "1:11": {
+      "n": 287,
+      "slip": 66,
+      "absn": 0.192,
+      "brake": 146,
+      "under_target": 0
+    },
+    "1:12": {
+      "n": 324,
+      "slip": 148,
+      "absn": 0.236,
+      "brake": 95,
+      "under_target": 0
+    },
+    "1:13": {
+      "n": 540,
+      "slip": 299,
+      "absn": 3.558,
+      "brake": 114,
+      "under_target": 0
+    },
+    "2:0": {
+      "n": 491,
+      "slip": 254,
+      "absn": 3.988,
+      "brake": 142,
+      "under_target": 0
+    },
+    "2:1": {
+      "n": 301,
+      "slip": 47,
+      "absn": 0.345,
+      "brake": 134,
+      "under_target": 0
+    },
+    "2:2": {
+      "n": 336,
+      "slip": 184,
+      "absn": 0.335,
+      "brake": 60,
+      "under_target": 0
+    },
+    "2:3": {
+      "n": 226,
+      "slip": 0,
+      "absn": 0.197,
+      "brake": 32,
+      "under_target": 0
+    },
+    "2:4": {
+      "n": 492,
+      "slip": 196,
+      "absn": 1.103,
+      "brake": 228,
+      "under_target": 0
+    },
+    "2:5": {
+      "n": 501,
+      "slip": 235,
+      "absn": 0.856,
+      "brake": 128,
+      "under_target": 0
+    },
+    "2:6": {
+      "n": 390,
+      "slip": 180,
+      "absn": 0.915,
+      "brake": 114,
+      "under_target": 0
+    },
+    "2:7": {
+      "n": 395,
+      "slip": 108,
+      "absn": 0.319,
+      "brake": 118,
+      "under_target": 0
+    },
+    "2:8": {
+      "n": 399,
+      "slip": 87,
+      "absn": 0.61,
+      "brake": 159,
+      "under_target": 0
+    },
+    "2:9": {
+      "n": 463,
+      "slip": 203,
+      "absn": 0.705,
+      "brake": 144,
+      "under_target": 0
+    },
+    "2:10": {
+      "n": 301,
+      "slip": 58,
+      "absn": 0.272,
+      "brake": 24,
+      "under_target": 0
+    },
+    "2:11": {
+      "n": 274,
+      "slip": 55,
+      "absn": 0.235,
+      "brake": 135,
+      "under_target": 0
+    },
+    "2:12": {
+      "n": 312,
+      "slip": 113,
+      "absn": 0.251,
+      "brake": 99,
+      "under_target": 0
+    },
+    "2:13": {
+      "n": 529,
+      "slip": 273,
+      "absn": 3.558,
+      "brake": 110,
+      "under_target": 0
+    },
+    "3:0": {
+      "n": 493,
+      "slip": 277,
+      "absn": 4.256,
+      "brake": 138,
+      "under_target": 0
+    },
+    "3:1": {
+      "n": 304,
+      "slip": 60,
+      "absn": 0.346,
+      "brake": 135,
+      "under_target": 0
+    },
+    "3:2": {
+      "n": 342,
+      "slip": 193,
+      "absn": 0.335,
+      "brake": 60,
+      "under_target": 0
+    },
+    "3:3": {
+      "n": 227,
+      "slip": 0,
+      "absn": 0.2,
+      "brake": 35,
+      "under_target": 0
+    },
+    "3:4": {
+      "n": 498,
+      "slip": 218,
+      "absn": 1.105,
+      "brake": 225,
+      "under_target": 0
+    },
+    "3:5": {
+      "n": 508,
+      "slip": 256,
+      "absn": 0.856,
+      "brake": 123,
+      "under_target": 0
+    },
+    "3:6": {
+      "n": 395,
+      "slip": 196,
+      "absn": 0.917,
+      "brake": 117,
+      "under_target": 0
+    },
+    "3:7": {
+      "n": 400,
+      "slip": 120,
+      "absn": 0.319,
+      "brake": 123,
+      "under_target": 0
+    },
+    "3:8": {
+      "n": 403,
+      "slip": 97,
+      "absn": 0.611,
+      "brake": 162,
+      "under_target": 0
+    },
+    "3:9": {
+      "n": 469,
+      "slip": 214,
+      "absn": 0.707,
+      "brake": 145,
+      "under_target": 0
+    },
+    "3:10": {
+      "n": 304,
+      "slip": 92,
+      "absn": 0.269,
+      "brake": 28,
+      "under_target": 0
+    },
+    "3:11": {
+      "n": 278,
+      "slip": 66,
+      "absn": 0.242,
+      "brake": 143,
+      "under_target": 0
+    },
+    "3:12": {
+      "n": 321,
+      "slip": 147,
+      "absn": 0.252,
+      "brake": 109,
+      "under_target": 0
+    },
+    "3:13": {
+      "n": 619,
+      "slip": 287,
+      "absn": 3.553,
+      "brake": 121,
+      "under_target": 0
+    }
+  }
+}
