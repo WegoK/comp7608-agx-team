@@ -36,7 +36,7 @@ Racing v4/v5 的平台显示上传时间分别为 11/23 10:36:05 和 10:36:08；
 
 | 长期分支 | 主要维护目录 | 当前该游戏源码 | 用途 |
 |---|---|---|---|
-| `codex/haoran-fps` | `strategies/fps/` | `596c5387f21d`，第五版防护购买候选（待上传）；最近实战已核实第四版包179919156da8 | FPS后续开发、实验和报告 |
+| `codex/haoran-fps` | `strategies/fps/` | `e5019af59561`，Nevaio防守恢复候选；最近实战核实包e839b6f6efc8 | FPS后续开发、实验和报告 |
 | `codex/haoran-racing` | `strategies/racing/` | `ee12c93d76f6`，个人 Racing v4/v5 | Racing 后续开发、实验和报告 |
 
 这两个分支从整理后的最新完整历史开始。Git 分支是**整份仓库**，因此两边都会看到 FPS、Racing 和报告；“两个开发分支”是工作分工，不是把文件拆成两个仓库。新实验主要改对应游戏目录，完成后再按团队审阅约定整合。`main` 保持原来的小组稳定交接状态，本次没有合入策略。
@@ -107,3 +107,6 @@ git -c core.autocrlf=false worktree add --detach ../agx-racing-v3 d6268a7f50ad
 ## FPS第五版开发候选（2026-11-25）
 
 源码 `596c5387f21d`，指纹 `e839b6f6efc8`，[ZIP](personal/haoran/fps/596c5387f21d/fps-596c5387f21d.zip)。只新增防护购买覆盖：主武器→护甲→满护甲头盔升级→防守拆包器，并处理拒绝回执；瞄准和导航保持。见[实验](../experiments/R02-haoran-fps-v5-protection-buy/README.md)。本地检查/打包完成，未上传、验证、激活或取得新候选赛果，不预分配平台v5。
+
+
+2026-12-02：dbfee949完整日志核实防护购买包 e839b6f6efc8 已实战（平台序号不由日志推定）。新Nevaio防守导航恢复候选源码 `e5019af59561`，指纹 `9335ca2f7394`，[ZIP](personal/haoran/fps/e5019af59561/fps-e5019af59561.zip)，平台验证/激活待进行。

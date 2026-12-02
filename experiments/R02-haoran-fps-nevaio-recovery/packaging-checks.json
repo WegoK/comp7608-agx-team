@@ -1,0 +1,192 @@
+{
+  "source_commit": "e5019af595611dec26ac21a79b7aa871b716df06",
+  "zip_sha256": "9335ca2f7394c5fc0c13f369831b160ea7e48ce9dac6e0c31c874cb6b8e3d1ba",
+  "project_check": "passed_clean_LF_checkout",
+  "packaging_check": "passed",
+  "files_match_git": true,
+  "packaged_guard_groups": {
+    "navigation": [
+      "only_navigation_map_activation_changed",
+      "attack_dust2-cs2-v54_preserved",
+      "attack_mirage-cs2-v54_preserved",
+      "attack_borgo-r3-v54_preserved",
+      "attack_molo-r3-v54_preserved",
+      "attack_nevaio-r3-v54_preserved",
+      "defend_dust2-cs2-v54_preserved",
+      "defend_mirage-cs2-v54_preserved",
+      "defend_borgo-r3-v54_preserved",
+      "defend_molo-r3-v54_preserved",
+      "nevaio_blocked_prescribed_positions_trigger_recovery",
+      "nevaio_prescribed_progress_no_escape",
+      "plant_preempts_navigation",
+      "defuse_preempts_navigation",
+      "dead_no_action"
+    ],
+    "aim": {
+      "cases": [
+        "visible_combat_preserved",
+        "bounded_18_tick_hold_without_fire_or_motion",
+        "hidden_frames_do_not_refresh_memory",
+        "expiry_returns_to_objective",
+        "round_clears_memory",
+        "map_clears_memory",
+        "side_clears_memory",
+        "buy_clears_memory",
+        "dead_clears_memory",
+        "blind_clears_memory",
+        "airborne_clears_memory",
+        "backwards_tick_clears_memory",
+        "large_gap_clears_memory",
+        "plant_preempts_memory",
+        "defuse_preempts_memory",
+        "new_visible_target_replaces_memory"
+      ],
+      "alternating_visibility_aim_model": {
+        "baseline": {
+          "visible_fire_requests": 0,
+          "hidden_fire_requests": 0,
+          "pose_switches": 39
+        },
+        "candidate": {
+          "visible_fire_requests": 9,
+          "hidden_fire_requests": 0,
+          "pose_switches": 0
+        },
+        "limitation": "Only angle/pose integration with prescribed alternating visibility; no real hits or wins simulated."
+      }
+    },
+    "buy": {
+      "cases": [
+        "helmet_boundary_below",
+        "helmet_boundary",
+        "already_has_helmet",
+        "partial_armor_no_discount_assumption",
+        "armor_boundary_below",
+        "armor_boundary",
+        "ak_before_upgrades",
+        "m4_before_kit",
+        "defend_pistol_armor_first",
+        "kit_after_protection",
+        "no_duplicate_kit",
+        "attack_never_buys_kit",
+        "direct_buy_rejects_live",
+        "direct_buy_rejects_post",
+        "direct_buy_rejects_finished",
+        "dead_no_purchase",
+        "failed_item_skipped_until_next_round",
+        "success_stops_duplicate",
+        "nonbuy_receipt_not_misattributed"
+      ],
+      "isolated_purchase_scenarios": {
+        "defend800": {
+          "baseline": {
+            "purchases": [
+              "armor"
+            ],
+            "cash": 150,
+            "armor": 100,
+            "helmet": false,
+            "has_kit": false,
+            "primary": null
+          },
+          "candidate": {
+            "purchases": [
+              "armor"
+            ],
+            "cash": 150,
+            "armor": 100,
+            "helmet": false,
+            "has_kit": false,
+            "primary": null
+          }
+        },
+        "defend1400": {
+          "baseline": {
+            "purchases": [
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          },
+          "candidate": {
+            "purchases": [
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          }
+        },
+        "defend4300": {
+          "baseline": {
+            "purchases": [
+              "m4a1",
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          },
+          "candidate": {
+            "purchases": [
+              "m4a1",
+              "armor",
+              "helmet",
+              "defusekit"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": true,
+            "primary": "m4a1"
+          }
+        },
+        "attack3700": {
+          "baseline": {
+            "purchases": [
+              "ak47",
+              "armor",
+              "helmet"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": false,
+            "primary": "ak47"
+          },
+          "candidate": {
+            "purchases": [
+              "ak47",
+              "armor",
+              "helmet"
+            ],
+            "cash": 0,
+            "armor": 100,
+            "helmet": true,
+            "has_kit": false,
+            "primary": "ak47"
+          }
+        }
+      },
+      "budget_sweep_cases": 800,
+      "scope": "Purchase transitions use recorded costs and assumed successful receipts; not official admission or combat simulation."
+    }
+  },
+  "package_agent_hash_matches_full_replay": true,
+  "platform_validation": "not_run",
+  "activation": "not_run",
+  "candidate_real_matches": 0
+}

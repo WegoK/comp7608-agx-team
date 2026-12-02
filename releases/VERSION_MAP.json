@@ -1,14 +1,14 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-11-25",
+  "recorded_on_beijing": "2026-12-02",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
       "name": "codex/haoran-fps",
       "game": "FPS",
-      "current_game_source_commit": "596c5387f21d8fbb6ee42a34b36a318652db9f40",
-      "current_source_status": "fifth_development_candidate_not_uploaded",
-      "latest_verified_platform_source_commit": "c979ee08a85eb8da54f0c49f6f834a77af3f3dd5"
+      "current_game_source_commit": "e5019af595611dec26ac21a79b7aa871b716df06",
+      "current_source_status": "nevaio_defence_candidate_not_uploaded",
+      "latest_verified_platform_source_commit": "596c5387f21d8fbb6ee42a34b36a318652db9f40"
     },
     {
       "name": "codex/haoran-racing",
@@ -533,6 +533,25 @@
       "platform_version": null,
       "platform_validation": "not_run",
       "competition_activation": "not_run"
+    },
+    {
+      "game": "FPS",
+      "development_name": "Nevaio防守导航恢复",
+      "source_commit": "e5019af595611dec26ac21a79b7aa871b716df06",
+      "zip_sha256": "9335ca2f7394c5fc0c13f369831b160ea7e48ce9dac6e0c31c874cb6b8e3d1ba",
+      "platform_version": null,
+      "platform_validation": "not_run",
+      "competition_activation": "not_run"
+    }
+  ],
+  "verified_match_adoptions": [
+    {
+      "game": "FPS",
+      "source_commit": "596c5387f21d8fbb6ee42a34b36a318652db9f40",
+      "zip_sha256": "e839b6f6efc8615bbd9a10ad5b71e6bd82e3621ef32b0432825a8d9d1394217e",
+      "match_id": "dbfee949-77ff-4458-978a-03f60c45fba1",
+      "evidence": "experiments/R02-haoran-fps-dbfee949/review.json",
+      "platform_version_ordinal": null
     }
   ]
 }
