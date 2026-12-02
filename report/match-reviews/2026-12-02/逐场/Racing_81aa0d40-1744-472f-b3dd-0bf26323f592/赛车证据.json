@@ -1,0 +1,4984 @@
+{
+  "match_id": "81aa0d40-1744-472f-b3dd-0bf26323f592",
+  "game": "racing",
+  "seat": 0,
+  "team": 0,
+  "version_number": null,
+  "finished_at": "2026-12-01T12:21:32.988992+00:00",
+  "replay": "https://agx.cool/#/matches/81aa0d40-1744-472f-b3dd-0bf26323f592",
+  "source_complete": true,
+  "position": 8,
+  "field_size": 10,
+  "rating_change": {
+    "before": 1713.808,
+    "after": 1689.58,
+    "delta": -24.228000000000065
+  },
+  "beijing": "2026-12-01T20:21:32+08:00",
+  "closure": "all_terminal",
+  "elapsed_s": 556.8,
+  "scheduled_laps": 4,
+  "finish_s": 517.819,
+  "retire_reason": null,
+  "events": [
+    {
+      "kind": "overtaking_aid",
+      "t": 143.983,
+      "tick": 75689,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 143.983,
+      "tick": 75689,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 146.05,
+      "tick": 75813,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 146.05,
+      "tick": 75813,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.583,
+      "tick": 76385,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.583,
+      "tick": 76385,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.65,
+      "tick": 76389,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.65,
+      "tick": 76389,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.717,
+      "tick": 76393,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.717,
+      "tick": 76393,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.783,
+      "tick": 76397,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.783,
+      "tick": 76397,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.817,
+      "tick": 76399,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.817,
+      "tick": 76399,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.85,
+      "tick": 76401,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.85,
+      "tick": 76401,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.883,
+      "tick": 76403,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.883,
+      "tick": 76403,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.917,
+      "tick": 76405,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.917,
+      "tick": 76405,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 155.95,
+      "tick": 76407,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 155.95,
+      "tick": 76407,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.017,
+      "tick": 76411,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.017,
+      "tick": 76411,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.05,
+      "tick": 76413,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.05,
+      "tick": 76413,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.25,
+      "tick": 76425,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.25,
+      "tick": 76425,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.283,
+      "tick": 76427,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.283,
+      "tick": 76427,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.417,
+      "tick": 76435,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.417,
+      "tick": 76435,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.45,
+      "tick": 76437,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.45,
+      "tick": 76437,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.517,
+      "tick": 76441,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.517,
+      "tick": 76441,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.55,
+      "tick": 76443,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.55,
+      "tick": 76443,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.583,
+      "tick": 76445,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.583,
+      "tick": 76445,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.617,
+      "tick": 76447,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.617,
+      "tick": 76447,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.65,
+      "tick": 76449,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.65,
+      "tick": 76449,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.683,
+      "tick": 76451,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.683,
+      "tick": 76451,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.75,
+      "tick": 76455,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.75,
+      "tick": 76455,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.783,
+      "tick": 76457,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.783,
+      "tick": 76457,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.85,
+      "tick": 76461,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.85,
+      "tick": 76461,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.883,
+      "tick": 76463,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.883,
+      "tick": 76463,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.917,
+      "tick": 76465,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.917,
+      "tick": 76465,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.95,
+      "tick": 76467,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.95,
+      "tick": 76467,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 156.983,
+      "tick": 76469,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 156.983,
+      "tick": 76469,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.017,
+      "tick": 76471,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.017,
+      "tick": 76471,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.05,
+      "tick": 76473,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.05,
+      "tick": 76473,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.117,
+      "tick": 76477,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.117,
+      "tick": 76477,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.15,
+      "tick": 76479,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.15,
+      "tick": 76479,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.217,
+      "tick": 76483,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.217,
+      "tick": 76483,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.25,
+      "tick": 76485,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.25,
+      "tick": 76485,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.717,
+      "tick": 76513,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.717,
+      "tick": 76513,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.85,
+      "tick": 76521,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.85,
+      "tick": 76521,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.883,
+      "tick": 76523,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.883,
+      "tick": 76523,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.917,
+      "tick": 76525,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.917,
+      "tick": 76525,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.95,
+      "tick": 76527,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.95,
+      "tick": 76527,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 157.983,
+      "tick": 76529,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 157.983,
+      "tick": 76529,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.017,
+      "tick": 76531,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.017,
+      "tick": 76531,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.083,
+      "tick": 76535,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.083,
+      "tick": 76535,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.117,
+      "tick": 76537,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.117,
+      "tick": 76537,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.15,
+      "tick": 76539,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.15,
+      "tick": 76539,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.183,
+      "tick": 76541,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.183,
+      "tick": 76541,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.217,
+      "tick": 76543,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.217,
+      "tick": 76543,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.25,
+      "tick": 76545,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.25,
+      "tick": 76545,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.283,
+      "tick": 76547,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.283,
+      "tick": 76547,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.317,
+      "tick": 76549,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.317,
+      "tick": 76549,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.383,
+      "tick": 76553,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.383,
+      "tick": 76553,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.417,
+      "tick": 76555,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.417,
+      "tick": 76555,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.45,
+      "tick": 76557,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.45,
+      "tick": 76557,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.483,
+      "tick": 76559,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.483,
+      "tick": 76559,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.517,
+      "tick": 76561,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.517,
+      "tick": 76561,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.55,
+      "tick": 76563,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.55,
+      "tick": 76563,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.583,
+      "tick": 76565,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.583,
+      "tick": 76565,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.617,
+      "tick": 76567,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.617,
+      "tick": 76567,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.65,
+      "tick": 76569,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.65,
+      "tick": 76569,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.683,
+      "tick": 76571,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.683,
+      "tick": 76571,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.717,
+      "tick": 76573,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.717,
+      "tick": 76573,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 158.983,
+      "tick": 76589,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 158.983,
+      "tick": 76589,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.117,
+      "tick": 76597,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.117,
+      "tick": 76597,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.15,
+      "tick": 76599,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.15,
+      "tick": 76599,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.183,
+      "tick": 76601,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.183,
+      "tick": 76601,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.217,
+      "tick": 76603,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.217,
+      "tick": 76603,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.25,
+      "tick": 76605,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.25,
+      "tick": 76605,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.317,
+      "tick": 76609,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.317,
+      "tick": 76609,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.383,
+      "tick": 76613,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.383,
+      "tick": 76613,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.417,
+      "tick": 76615,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.417,
+      "tick": 76615,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.483,
+      "tick": 76619,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.483,
+      "tick": 76619,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.55,
+      "tick": 76623,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.55,
+      "tick": 76623,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.617,
+      "tick": 76627,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.617,
+      "tick": 76627,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.65,
+      "tick": 76629,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.65,
+      "tick": 76629,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.683,
+      "tick": 76631,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.683,
+      "tick": 76631,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.75,
+      "tick": 76635,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.75,
+      "tick": 76635,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.85,
+      "tick": 76641,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.85,
+      "tick": 76641,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.883,
+      "tick": 76643,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.883,
+      "tick": 76643,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 159.917,
+      "tick": 76645,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 159.917,
+      "tick": 76645,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 160.05,
+      "tick": 76653,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 160.05,
+      "tick": 76653,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 160.217,
+      "tick": 76663,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 160.217,
+      "tick": 76663,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 168.217,
+      "tick": 77143,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 168.217,
+      "tick": 77143,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 168.45,
+      "tick": 77157,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 168.45,
+      "tick": 77157,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 168.483,
+      "tick": 77159,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 168.483,
+      "tick": 77159,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 168.517,
+      "tick": 77161,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 168.517,
+      "tick": 77161,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 168.55,
+      "tick": 77163,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 168.55,
+      "tick": 77163,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 169.15,
+      "tick": 77199,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 169.15,
+      "tick": 77199,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 169.183,
+      "tick": 77201,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 169.183,
+      "tick": 77201,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 169.217,
+      "tick": 77203,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 169.217,
+      "tick": 77203,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 169.25,
+      "tick": 77205,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 169.25,
+      "tick": 77205,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 169.717,
+      "tick": 77233,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 169.717,
+      "tick": 77233,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 176.683,
+      "tick": 77651,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 176.683,
+      "tick": 77651,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 177.017,
+      "tick": 77671,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 177.017,
+      "tick": 77671,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 181.85,
+      "tick": 77961,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 181.85,
+      "tick": 77961,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 181.917,
+      "tick": 77965,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 181.917,
+      "tick": 77965,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 181.95,
+      "tick": 77967,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 181.95,
+      "tick": 77967,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 181.983,
+      "tick": 77969,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 181.983,
+      "tick": 77969,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.017,
+      "tick": 77971,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.017,
+      "tick": 77971,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.05,
+      "tick": 77973,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.05,
+      "tick": 77973,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.083,
+      "tick": 77975,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.083,
+      "tick": 77975,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.117,
+      "tick": 77977,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.117,
+      "tick": 77977,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.15,
+      "tick": 77979,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.15,
+      "tick": 77979,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.183,
+      "tick": 77981,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.183,
+      "tick": 77981,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.217,
+      "tick": 77983,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.217,
+      "tick": 77983,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.25,
+      "tick": 77985,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.25,
+      "tick": 77985,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.283,
+      "tick": 77987,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.283,
+      "tick": 77987,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.317,
+      "tick": 77989,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.317,
+      "tick": 77989,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.35,
+      "tick": 77991,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.35,
+      "tick": 77991,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 182.383,
+      "tick": 77993,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 182.383,
+      "tick": 77993,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 184.617,
+      "tick": 78127,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 184.617,
+      "tick": 78127,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 184.65,
+      "tick": 78129,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 184.65,
+      "tick": 78129,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 184.683,
+      "tick": 78131,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 184.683,
+      "tick": 78131,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 184.717,
+      "tick": 78133,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 184.717,
+      "tick": 78133,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 185.25,
+      "tick": 78165,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 185.25,
+      "tick": 78165,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.617,
+      "tick": 78727,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.617,
+      "tick": 78727,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.65,
+      "tick": 78729,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.65,
+      "tick": 78729,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.683,
+      "tick": 78731,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.683,
+      "tick": 78731,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.717,
+      "tick": 78733,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.717,
+      "tick": 78733,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.75,
+      "tick": 78735,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.75,
+      "tick": 78735,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.783,
+      "tick": 78737,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.783,
+      "tick": 78737,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.817,
+      "tick": 78739,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.817,
+      "tick": 78739,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.85,
+      "tick": 78741,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.85,
+      "tick": 78741,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 194.917,
+      "tick": 78745,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 194.917,
+      "tick": 78745,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.017,
+      "tick": 78751,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.017,
+      "tick": 78751,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.05,
+      "tick": 78753,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.05,
+      "tick": 78753,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.117,
+      "tick": 78757,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.117,
+      "tick": 78757,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.15,
+      "tick": 78759,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.15,
+      "tick": 78759,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.217,
+      "tick": 78763,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.217,
+      "tick": 78763,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.25,
+      "tick": 78765,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.25,
+      "tick": 78765,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.317,
+      "tick": 78769,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.317,
+      "tick": 78769,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.35,
+      "tick": 78771,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.35,
+      "tick": 78771,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.417,
+      "tick": 78775,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.417,
+      "tick": 78775,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.45,
+      "tick": 78777,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.45,
+      "tick": 78777,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.483,
+      "tick": 78779,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.483,
+      "tick": 78779,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.517,
+      "tick": 78781,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.517,
+      "tick": 78781,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.55,
+      "tick": 78783,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.55,
+      "tick": 78783,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.583,
+      "tick": 78785,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.583,
+      "tick": 78785,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.617,
+      "tick": 78787,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.617,
+      "tick": 78787,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.65,
+      "tick": 78789,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.65,
+      "tick": 78789,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.683,
+      "tick": 78791,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.683,
+      "tick": 78791,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.717,
+      "tick": 78793,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.717,
+      "tick": 78793,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.75,
+      "tick": 78795,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.75,
+      "tick": 78795,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.817,
+      "tick": 78799,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.817,
+      "tick": 78799,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.883,
+      "tick": 78803,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.883,
+      "tick": 78803,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.917,
+      "tick": 78805,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.917,
+      "tick": 78805,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.95,
+      "tick": 78807,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.95,
+      "tick": 78807,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 195.983,
+      "tick": 78809,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 195.983,
+      "tick": 78809,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.05,
+      "tick": 78813,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.05,
+      "tick": 78813,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.083,
+      "tick": 78815,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.083,
+      "tick": 78815,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.117,
+      "tick": 78817,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.117,
+      "tick": 78817,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.183,
+      "tick": 78821,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.183,
+      "tick": 78821,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.25,
+      "tick": 78825,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.25,
+      "tick": 78825,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.283,
+      "tick": 78827,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.283,
+      "tick": 78827,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.35,
+      "tick": 78831,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.35,
+      "tick": 78831,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.417,
+      "tick": 78835,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.417,
+      "tick": 78835,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.45,
+      "tick": 78837,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.45,
+      "tick": 78837,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.483,
+      "tick": 78839,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.483,
+      "tick": 78839,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.55,
+      "tick": 78843,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.55,
+      "tick": 78843,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.583,
+      "tick": 78845,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.583,
+      "tick": 78845,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.617,
+      "tick": 78847,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.617,
+      "tick": 78847,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.683,
+      "tick": 78851,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.683,
+      "tick": 78851,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.717,
+      "tick": 78853,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.717,
+      "tick": 78853,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.75,
+      "tick": 78855,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.75,
+      "tick": 78855,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.783,
+      "tick": 78857,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.783,
+      "tick": 78857,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.817,
+      "tick": 78859,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.817,
+      "tick": 78859,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.85,
+      "tick": 78861,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.85,
+      "tick": 78861,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.883,
+      "tick": 78863,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.883,
+      "tick": 78863,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.95,
+      "tick": 78867,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.95,
+      "tick": 78867,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 196.983,
+      "tick": 78869,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 196.983,
+      "tick": 78869,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 197.017,
+      "tick": 78871,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 197.017,
+      "tick": 78871,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 197.05,
+      "tick": 78873,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 197.05,
+      "tick": 78873,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 197.85,
+      "tick": 78921,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 197.85,
+      "tick": 78921,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 197.917,
+      "tick": 78925,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 197.917,
+      "tick": 78925,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 197.95,
+      "tick": 78927,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 197.95,
+      "tick": 78927,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.05,
+      "tick": 78933,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.05,
+      "tick": 78933,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.083,
+      "tick": 78935,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.083,
+      "tick": 78935,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.117,
+      "tick": 78937,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.117,
+      "tick": 78937,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.15,
+      "tick": 78939,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.15,
+      "tick": 78939,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.283,
+      "tick": 78947,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.283,
+      "tick": 78947,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.317,
+      "tick": 78949,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.317,
+      "tick": 78949,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.35,
+      "tick": 78951,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.35,
+      "tick": 78951,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.383,
+      "tick": 78953,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.383,
+      "tick": 78953,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.417,
+      "tick": 78955,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.417,
+      "tick": 78955,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.45,
+      "tick": 78957,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.45,
+      "tick": 78957,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.483,
+      "tick": 78959,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.483,
+      "tick": 78959,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.517,
+      "tick": 78961,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.517,
+      "tick": 78961,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.55,
+      "tick": 78963,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.55,
+      "tick": 78963,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.583,
+      "tick": 78965,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.583,
+      "tick": 78965,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.617,
+      "tick": 78967,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.617,
+      "tick": 78967,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.65,
+      "tick": 78969,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.65,
+      "tick": 78969,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.683,
+      "tick": 78971,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.683,
+      "tick": 78971,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.717,
+      "tick": 78973,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.717,
+      "tick": 78973,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.75,
+      "tick": 78975,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.75,
+      "tick": 78975,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.783,
+      "tick": 78977,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.783,
+      "tick": 78977,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.817,
+      "tick": 78979,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.817,
+      "tick": 78979,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.85,
+      "tick": 78981,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.85,
+      "tick": 78981,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.883,
+      "tick": 78983,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.883,
+      "tick": 78983,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.917,
+      "tick": 78985,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.917,
+      "tick": 78985,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.95,
+      "tick": 78987,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.95,
+      "tick": 78987,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 198.983,
+      "tick": 78989,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 198.983,
+      "tick": 78989,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 199.017,
+      "tick": 78991,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 199.017,
+      "tick": 78991,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 199.05,
+      "tick": 78993,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 199.05,
+      "tick": 78993,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 199.083,
+      "tick": 78995,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 199.083,
+      "tick": 78995,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 199.117,
+      "tick": 78997,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 199.117,
+      "tick": 78997,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.083,
+      "tick": 79055,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.083,
+      "tick": 79055,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.117,
+      "tick": 79057,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.117,
+      "tick": 79057,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.217,
+      "tick": 79063,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.217,
+      "tick": 79063,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.25,
+      "tick": 79065,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.25,
+      "tick": 79065,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.283,
+      "tick": 79067,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.283,
+      "tick": 79067,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.483,
+      "tick": 79079,
+      "payload": {
+        "active": true,
+        "available": true,
+        "zone": 1,
+        "reason": "active",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.483,
+      "tick": 79079,
+      "payload": {
+        "active": true,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "overtaking_aid",
+      "t": 200.517,
+      "tick": 79081,
+      "payload": {
+        "active": false,
+        "available": true,
+        "zone": 1,
+        "reason": "off",
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "manual_override",
+      "t": 200.517,
+      "tick": 79081,
+      "payload": {
+        "active": false,
+        "eligible": true,
+        "detection_gap_s": 0.7319634648247018
+      }
+    },
+    {
+      "kind": "finished",
+      "t": 517.833,
+      "tick": 98120,
+      "payload": {
+        "position": 9,
+        "total_time_s": 517.819,
+        "lap": 4
+      }
+    }
+  ],
+  "sources": [
+    "https://agx.cool/api/v1/python-submissions/recordings/81aa0d40-1744-472f-b3dd-0bf26323f592/static",
+    "https://agx.cool/api/v1/python-submissions/recordings/81aa0d40-1744-472f-b3dd-0bf26323f592/events",
+    "https://agx.cool/api/v1/python-submissions/recordings/81aa0d40-1744-472f-b3dd-0bf26323f592/replay/index"
+  ],
+  "start": {
+    "t": 0.25,
+    "lap": 1,
+    "s": 5739.019,
+    "speed": 0.7772,
+    "front_temps": [
+      87.87,
+      87.87
+    ],
+    "compound": "soft",
+    "wetness": 0.137056,
+    "status": "racing"
+  },
+  "end": {
+    "t": 556.8,
+    "lap": 5,
+    "s": 0.927,
+    "speed": 64.502,
+    "front_temps": [
+      48.63,
+      47.55
+    ],
+    "compound": "soft",
+    "wetness": 1.0,
+    "status": "finished"
+  },
+  "status": "finished",
+  "completed_laps": 4,
+  "final_station_m": 0.927,
+  "map": "parkland",
+  "length": 5795.843091436305,
+  "tyres": [
+    {
+      "t": 10.0,
+      "lap": 1,
+      "s": 245.921,
+      "speed": 63.1157,
+      "front_temps": [
+        81.89,
+        81.87
+      ],
+      "compound": "soft",
+      "wetness": 0.120806,
+      "status": "racing"
+    },
+    {
+      "t": 50.0,
+      "lap": 1,
+      "s": 2223.307,
+      "speed": 35.2547,
+      "front_temps": [
+        71.54,
+        70.67
+      ],
+      "compound": "soft",
+      "wetness": 0.054139,
+      "status": "racing"
+    },
+    {
+      "t": 90.0,
+      "lap": 1,
+      "s": 4133.533,
+      "speed": 30.9015,
+      "front_temps": [
+        67.84,
+        66.56
+      ],
+      "compound": "soft",
+      "wetness": 0.031319,
+      "status": "racing"
+    },
+    {
+      "t": 130.0,
+      "lap": 2,
+      "s": 808.093,
+      "speed": 56.693,
+      "front_temps": [
+        62.71,
+        60.88
+      ],
+      "compound": "soft",
+      "wetness": 0.197986,
+      "status": "racing"
+    },
+    {
+      "t": 170.0,
+      "lap": 2,
+      "s": 2472.456,
+      "speed": 49.7649,
+      "front_temps": [
+        62.66,
+        60.2
+      ],
+      "compound": "soft",
+      "wetness": 0.364653,
+      "status": "racing"
+    },
+    {
+      "t": 210.0,
+      "lap": 2,
+      "s": 4325.003,
+      "speed": 29.6554,
+      "front_temps": [
+        59.04,
+        57.77
+      ],
+      "compound": "soft",
+      "wetness": 0.531319,
+      "status": "racing"
+    },
+    {
+      "t": 250.0,
+      "lap": 3,
+      "s": 589.888,
+      "speed": 67.6141,
+      "front_temps": [
+        54.63,
+        53.41
+      ],
+      "compound": "soft",
+      "wetness": 0.697986,
+      "status": "racing"
+    },
+    {
+      "t": 290.0,
+      "lap": 3,
+      "s": 1656.198,
+      "speed": 65.3476,
+      "front_temps": [
+        52.34,
+        50.64
+      ],
+      "compound": "soft",
+      "wetness": 0.704139,
+      "status": "racing"
+    },
+    {
+      "t": 330.0,
+      "lap": 3,
+      "s": 3146.561,
+      "speed": 38.2273,
+      "front_temps": [
+        51.84,
+        50.52
+      ],
+      "compound": "soft",
+      "wetness": 0.681319,
+      "status": "racing"
+    },
+    {
+      "t": 370.0,
+      "lap": 3,
+      "s": 4897.969,
+      "speed": 64.3667,
+      "front_temps": [
+        49.36,
+        48.59
+      ],
+      "compound": "soft",
+      "wetness": 0.847986,
+      "status": "racing"
+    },
+    {
+      "t": 410.0,
+      "lap": 4,
+      "s": 1112.511,
+      "speed": 11.4968,
+      "front_temps": [
+        51.42,
+        50.22
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "racing"
+    },
+    {
+      "t": 450.0,
+      "lap": 4,
+      "s": 2659.847,
+      "speed": 34.755,
+      "front_temps": [
+        50.45,
+        49.45
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "racing"
+    },
+    {
+      "t": 490.0,
+      "lap": 4,
+      "s": 4365.942,
+      "speed": 35.0664,
+      "front_temps": [
+        49.99,
+        49.16
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "racing"
+    },
+    {
+      "t": 530.0,
+      "lap": 5,
+      "s": 0.927,
+      "speed": 64.502,
+      "front_temps": [
+        48.63,
+        47.55
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "finished"
+    }
+  ],
+  "terminal_tick": 100458,
+  "classification_status": "finished",
+  "contacts_checked": [],
+  "official_finish_events": [
+    {
+      "seat": 6,
+      "finish_event_order": 1,
+      "completed_laps": 4,
+      "time_s": 435.845
+    },
+    {
+      "seat": 9,
+      "finish_event_order": 2,
+      "completed_laps": 4,
+      "time_s": 436.714
+    },
+    {
+      "seat": 3,
+      "finish_event_order": 3,
+      "completed_laps": 4,
+      "time_s": 445.474
+    },
+    {
+      "seat": 7,
+      "finish_event_order": 4,
+      "completed_laps": 3,
+      "time_s": 461.274
+    },
+    {
+      "seat": 2,
+      "finish_event_order": 5,
+      "completed_laps": 4,
+      "time_s": 463.337
+    },
+    {
+      "seat": 8,
+      "finish_event_order": 6,
+      "completed_laps": 4,
+      "time_s": 488.49
+    },
+    {
+      "seat": 5,
+      "finish_event_order": 7,
+      "completed_laps": 4,
+      "time_s": 501.627
+    },
+    {
+      "seat": 4,
+      "finish_event_order": 8,
+      "completed_laps": 4,
+      "time_s": 507.445
+    },
+    {
+      "seat": 0,
+      "finish_event_order": 9,
+      "completed_laps": 4,
+      "time_s": 517.819
+    },
+    {
+      "seat": 1,
+      "finish_event_order": 10,
+      "completed_laps": 4,
+      "time_s": 556.799
+    }
+  ]
+}

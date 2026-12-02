@@ -1,0 +1,2862 @@
+{
+  "match_id": "d20f8cd3-7189-477f-bba6-d72da927e626",
+  "finished_at": "2026-12-01T10:42:42.147942+00:00",
+  "version_number": null,
+  "official_replay": "https://agx.cool/#/matches/d20f8cd3-7189-477f-bba6-d72da927e626",
+  "match_score": [
+    12,
+    12
+  ],
+  "rating_change": {
+    "before": 1269.963,
+    "after": 1266.228,
+    "delta": -3.7349999999999
+  },
+  "wego": {
+    "seat": 9,
+    "name": "Wego",
+    "team": 1,
+    "kills": 9,
+    "deaths": 11,
+    "assists": 0,
+    "plants": 0,
+    "defuses": 2,
+    "plant_starts": 0,
+    "defuse_starts": 2
+  },
+  "side_results": {
+    "T": {
+      "w": 6,
+      "l": 6,
+      "n": 12
+    },
+    "CT": {
+      "w": 6,
+      "l": 6,
+      "n": 12
+    }
+  },
+  "opponent_leaders": [
+    {
+      "seat": 0,
+      "name": "姐姐",
+      "team": 0,
+      "kills": 25,
+      "deaths": 12,
+      "assists": 0,
+      "plants": 2,
+      "defuses": 0,
+      "plant_starts": 2,
+      "defuse_starts": 0
+    }
+  ],
+  "objective_summary": {
+    "opponent_plants": 8,
+    "opponent_plants_A": 7,
+    "CT_on_opponent_plant_alive": 7,
+    "CT_alive_at_plant_then_survived": 2,
+    "CT_alive_at_plant_then_round_won": 2,
+    "CT_alive_at_plant_then_died": 5,
+    "CT_alive_at_plant_then_round_lost": 5,
+    "opponent_plants_B": 1,
+    "opponent_mirage_B_other": 1,
+    "CT_on_opponent_plant_dead": 1,
+    "teammate_plants": 7,
+    "teammate_plants_B": 2,
+    "teammate_mirage_B_other": 2,
+    "teammate_plants_round_lost": 1,
+    "teammate_plants_A": 5,
+    "teammate_plants_round_won": 6
+  },
+  "round_events": [
+    {
+      "round": 1,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 360,
+      "kills": [
+        {
+          "tick": 1798,
+          "s": 23.967,
+          "k": 6,
+          "v": 3,
+          "a": [
+            7
+          ],
+          "credited": true
+        },
+        {
+          "tick": 1798,
+          "s": 23.967,
+          "k": 3,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 2602,
+          "s": 37.367,
+          "k": 6,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 2737,
+          "s": 39.617,
+          "k": 6,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 4456,
+          "s": 68.267,
+          "k": 1,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 6289,
+          "s": 98.817,
+          "k": 9,
+          "v": 1,
+          "a": [
+            5
+          ],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 4861,
+          "s": 75.017,
+          "seat": 1,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 5040,
+          "s": 78.0,
+          "seat": 1,
+          "site": "A",
+          "position": [
+            49.05576375047774,
+            88.35692421667356,
+            15.428109973297119
+          ]
+        },
+        {
+          "type": "defuse_start",
+          "tick": 6692,
+          "s": 105.533,
+          "seat": 9,
+          "site": null,
+          "position": null
+        },
+        {
+          "type": "defuse_complete_detail",
+          "tick": 6991,
+          "s": 110.517,
+          "seat": 9,
+          "site": null,
+          "position": null
+        }
+      ],
+      "end_s": 110.517,
+      "winner": 1,
+      "won": true,
+      "reason": "defuse",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 2737,
+            "s": 39.617,
+            "k": 6,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 78.0,
+        "site": "A",
+        "planter": 1,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          49.05576375047774,
+          88.35692421667356,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 2,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 7651,
+      "kills": [
+        {
+          "tick": 8494,
+          "s": 14.05,
+          "k": 5,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 8878,
+          "s": 20.45,
+          "k": 9,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 9448,
+          "s": 29.95,
+          "k": 8,
+          "v": 1,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 9562,
+          "s": 31.85,
+          "k": 8,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 10009,
+          "s": 39.3,
+          "k": 8,
+          "v": 0,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 39.3,
+      "winner": 1,
+      "won": true,
+      "reason": "elimination",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 10009,
+            "s": 39.3,
+            "k": 8,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 10669,
+      "kills": [
+        {
+          "tick": 11683,
+          "s": 16.9,
+          "k": 6,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 11683,
+          "s": 16.9,
+          "k": 0,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 12463,
+          "s": 29.9,
+          "k": 2,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 14422,
+          "s": 62.55,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 14509,
+          "s": 64.0,
+          "k": 2,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 14548,
+          "s": 64.65,
+          "k": 9,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 14641,
+          "s": 66.2,
+          "k": 1,
+          "v": 9,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 12526,
+          "s": 30.95,
+          "seat": 2,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 12705,
+          "s": 33.933,
+          "seat": 2,
+          "site": "A",
+          "position": [
+            49.73077133171454,
+            90.13453528730766,
+            15.42810997329712
+          ]
+        }
+      ],
+      "end_s": 73.933,
+      "winner": 0,
+      "won": false,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 14641,
+            "s": 66.2,
+            "k": 1,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 11683,
+            "s": 16.9,
+            "k": 6,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 33.933,
+        "site": "A",
+        "planter": 2,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          49.73077133171454,
+          90.13453528730766,
+          15.42810997329712
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 4,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 15765,
+      "kills": [
+        {
+          "tick": 18391,
+          "s": 43.767,
+          "k": 6,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 18406,
+          "s": 44.017,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 1,
+      "won": true,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      }
+    },
+    {
+      "round": 5,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 23325,
+      "kills": [
+        {
+          "tick": 24613,
+          "s": 21.467,
+          "k": 4,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 24718,
+          "s": 23.217,
+          "k": 2,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 25672,
+          "s": 39.117,
+          "k": 5,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 25687,
+          "s": 39.367,
+          "k": 5,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 25714,
+          "s": 39.817,
+          "k": 0,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 27427,
+          "s": 68.367,
+          "k": 4,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 27610,
+          "s": 71.417,
+          "k": 4,
+          "v": 7,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 25953,
+          "s": 43.8,
+          "seat": 1,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 26132,
+          "s": 46.783,
+          "seat": 1,
+          "site": "A",
+          "position": [
+            47.2992525794088,
+            90.09172716641304,
+            15.428109973297119
+          ]
+        }
+      ],
+      "end_s": 71.417,
+      "winner": 0,
+      "won": false,
+      "reason": "elimination",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 27427,
+            "s": 68.367,
+            "k": 4,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 46.783,
+        "site": "A",
+        "planter": 1,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          47.2992525794088,
+          90.09172716641304,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 6,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 28270,
+      "kills": [
+        {
+          "tick": 29407,
+          "s": 18.95,
+          "k": 2,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 29698,
+          "s": 23.8,
+          "k": 9,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 29797,
+          "s": 25.45,
+          "k": 2,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 30538,
+          "s": 37.8,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 30538,
+          "s": 37.8,
+          "k": 4,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 31798,
+          "s": 58.8,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 1,
+      "won": true,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 29797,
+            "s": 25.45,
+            "k": 2,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      }
+    },
+    {
+      "round": 7,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 35830,
+      "kills": [
+        {
+          "tick": 36937,
+          "s": 18.45,
+          "k": 8,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 37087,
+          "s": 20.95,
+          "k": 8,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 38437,
+          "s": 43.45,
+          "k": 0,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 40027,
+          "s": 69.95,
+          "k": 4,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 40387,
+          "s": 75.95,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 40657,
+          "s": 80.45,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 40657,
+          "s": 80.45,
+          "k": 4,
+          "v": 5,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 38737,
+          "s": 48.45,
+          "seat": 0,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 38916,
+          "s": 51.433,
+          "seat": 0,
+          "site": "A",
+          "position": [
+            48.65347050209403,
+            90.60127618580309,
+            15.428109973297119
+          ]
+        }
+      ],
+      "end_s": 91.433,
+      "winner": 0,
+      "won": false,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 40027,
+            "s": 69.95,
+            "k": 4,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 2,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 51.433,
+        "site": "A",
+        "planter": 0,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          48.65347050209403,
+          90.60127618580309,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 8,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 41976,
+      "kills": [
+        {
+          "tick": 43114,
+          "s": 18.967,
+          "k": 3,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 45733,
+          "s": 62.617,
+          "k": 9,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 45733,
+          "s": 62.617,
+          "k": 4,
+          "v": 9,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 44152,
+          "s": 36.267,
+          "seat": 1,
+          "site": "B",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 44331,
+          "s": 39.25,
+          "seat": 1,
+          "site": "B",
+          "position": [
+            111.47802936166619,
+            48.09936505863631,
+            15.936109870300292
+          ]
+        }
+      ],
+      "end_s": 79.25,
+      "winner": 0,
+      "won": false,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 45733,
+            "s": 62.617,
+            "k": 4,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 39.25,
+        "site": "B",
+        "planter": 1,
+        "who": "opponent",
+        "region": "other",
+        "coords": [
+          111.47802936166619,
+          48.09936505863631,
+          15.936109870300292
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 9,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 47391,
+      "kills": [
+        {
+          "tick": 48370,
+          "s": 16.317,
+          "k": 6,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 48598,
+          "s": 20.117,
+          "k": 8,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 49456,
+          "s": 34.417,
+          "k": 8,
+          "v": 1,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 49468,
+          "s": 34.617,
+          "k": 0,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 49519,
+          "s": 35.467,
+          "k": 0,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 49585,
+          "s": 36.567,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 51367,
+          "s": 66.267,
+          "k": 5,
+          "v": 0,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 49927,
+          "s": 42.267,
+          "seat": 0,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 50106,
+          "s": 45.25,
+          "seat": 0,
+          "site": "A",
+          "position": [
+            48.638428803466844,
+            90.70383399288747,
+            15.428109973297119
+          ]
+        },
+        {
+          "type": "defuse_start",
+          "tick": 51574,
+          "s": 69.717,
+          "seat": 9,
+          "site": null,
+          "position": null
+        },
+        {
+          "type": "defuse_complete_detail",
+          "tick": 51873,
+          "s": 74.7,
+          "seat": 9,
+          "site": null,
+          "position": null
+        }
+      ],
+      "end_s": 74.7,
+      "winner": 1,
+      "won": true,
+      "reason": "defuse",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 3,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 51367,
+            "s": 66.267,
+            "k": 5,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 45.25,
+        "site": "A",
+        "planter": 0,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          48.638428803466844,
+          90.70383399288747,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 10,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 52533,
+      "kills": [
+        {
+          "tick": 53641,
+          "s": 18.467,
+          "k": 5,
+          "v": 1,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 54241,
+          "s": 28.467,
+          "k": 8,
+          "v": 3,
+          "a": [
+            5
+          ],
+          "credited": true
+        },
+        {
+          "tick": 54772,
+          "s": 37.317,
+          "k": 0,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 54775,
+          "s": 37.367,
+          "k": 8,
+          "v": 0,
+          "a": [
+            6
+          ],
+          "credited": true
+        },
+        {
+          "tick": 54982,
+          "s": 40.817,
+          "k": 4,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 55099,
+          "s": 42.767,
+          "k": 4,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 55294,
+          "s": 46.017,
+          "k": 9,
+          "v": 4,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 1,
+      "won": true,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 54775,
+            "s": 37.367,
+            "k": 8,
+            "v": 0,
+            "a": [
+              6
+            ],
+            "credited": true
+          }
+        }
+      }
+    },
+    {
+      "round": 11,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 60093,
+      "kills": [
+        {
+          "tick": 61084,
+          "s": 16.517,
+          "k": 2,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 61210,
+          "s": 18.617,
+          "k": 6,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 62392,
+          "s": 38.317,
+          "k": 0,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 63328,
+          "s": 53.917,
+          "k": 0,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 64816,
+          "s": 78.717,
+          "k": 0,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 64846,
+          "s": 79.217,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 64948,
+          "s": 80.917,
+          "k": 3,
+          "v": 5,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 63490,
+          "s": 56.617,
+          "seat": 4,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 63669,
+          "s": 59.6,
+          "seat": 4,
+          "site": "A",
+          "position": [
+            49.788004310814294,
+            87.8409089993522,
+            15.428109973297119
+          ]
+        }
+      ],
+      "end_s": 80.917,
+      "winner": 0,
+      "won": false,
+      "reason": "elimination",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 64816,
+            "s": 78.717,
+            "k": 0,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 3,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 59.6,
+        "site": "A",
+        "planter": 4,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          49.788004310814294,
+          87.8409089993522,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 12,
+      "attack_team": 0,
+      "side": "CT",
+      "freeze_end_tick": 65608,
+      "kills": [
+        {
+          "tick": 66817,
+          "s": 20.15,
+          "k": 3,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 67024,
+          "s": 23.6,
+          "k": 3,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 68311,
+          "s": 45.05,
+          "k": 8,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 68473,
+          "s": 47.75,
+          "k": 8,
+          "v": 1,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 69241,
+          "s": 60.55,
+          "k": 4,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 69259,
+          "s": 60.85,
+          "k": 4,
+          "v": 5,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 67264,
+          "s": 27.6,
+          "seat": 2,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 67443,
+          "s": 30.583,
+          "seat": 2,
+          "site": "A",
+          "position": [
+            50.263597837816505,
+            87.87946433246495,
+            15.42810997329712
+          ]
+        }
+      ],
+      "end_s": 70.583,
+      "winner": 0,
+      "won": false,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 67024,
+            "s": 23.6,
+            "k": 3,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 30.583,
+        "site": "A",
+        "planter": 2,
+        "who": "opponent",
+        "region": null,
+        "coords": [
+          50.263597837816505,
+          87.87946433246495,
+          15.42810997329712
+        ],
+        "wego_alive_on_plant": false,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 13,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 70503,
+      "kills": [
+        {
+          "tick": 71806,
+          "s": 21.717,
+          "k": 3,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 72439,
+          "s": 32.267,
+          "k": 5,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 72616,
+          "s": 35.217,
+          "k": 5,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 73378,
+          "s": 47.917,
+          "k": 4,
+          "v": 5,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 72682,
+          "s": 36.317,
+          "seat": 5,
+          "site": "B",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 72861,
+          "s": 39.3,
+          "seat": 5,
+          "site": "B",
+          "position": [
+            109.54711600910073,
+            47.928177074660525,
+            15.936109870300292
+          ]
+        },
+        {
+          "type": "defuse_start",
+          "tick": 73459,
+          "s": 49.267,
+          "seat": 4,
+          "site": null,
+          "position": null
+        },
+        {
+          "type": "defuse_complete_detail",
+          "tick": 74058,
+          "s": 59.25,
+          "seat": 4,
+          "site": null,
+          "position": null
+        }
+      ],
+      "end_s": 59.25,
+      "winner": 0,
+      "won": false,
+      "reason": "defuse",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 72616,
+            "s": 35.217,
+            "k": 5,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 39.3,
+        "site": "B",
+        "planter": 5,
+        "who": "teammate",
+        "region": "other",
+        "coords": [
+          109.54711600910073,
+          47.928177074660525,
+          15.936109870300292
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 14,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 74718,
+      "kills": [
+        {
+          "tick": 75808,
+          "s": 18.167,
+          "k": 8,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 76306,
+          "s": 26.467,
+          "k": 7,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 76516,
+          "s": 29.967,
+          "k": 8,
+          "v": 4,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 0,
+      "won": false,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 76306,
+            "s": 26.467,
+            "k": 7,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      }
+    },
+    {
+      "round": 15,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 82278,
+      "kills": [
+        {
+          "tick": 83485,
+          "s": 20.117,
+          "k": 0,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 83908,
+          "s": 27.167,
+          "k": 3,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 84040,
+          "s": 29.367,
+          "k": 3,
+          "v": 9,
+          "a": [
+            2
+          ],
+          "credited": true
+        },
+        {
+          "tick": 86455,
+          "s": 69.617,
+          "k": 2,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 88177,
+          "s": 98.317,
+          "k": 8,
+          "v": 1,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 0,
+      "won": false,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 84040,
+            "s": 29.367,
+            "k": 3,
+            "v": 9,
+            "a": [
+              2
+            ],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      }
+    },
+    {
+      "round": 16,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 89838,
+      "kills": [
+        {
+          "tick": 90973,
+          "s": 18.917,
+          "k": 7,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 91105,
+          "s": 21.117,
+          "k": 7,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 91294,
+          "s": 24.267,
+          "k": 7,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 91294,
+          "s": 24.267,
+          "k": 0,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 93412,
+          "s": 59.567,
+          "k": 6,
+          "v": 4,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 92131,
+          "s": 38.217,
+          "seat": 5,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 92310,
+          "s": 41.2,
+          "seat": 5,
+          "site": "A",
+          "position": [
+            47.04997013772517,
+            88.30192538394715,
+            15.42810997329712
+          ]
+        }
+      ],
+      "end_s": 81.2,
+      "winner": 1,
+      "won": true,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 91294,
+            "s": 24.267,
+            "k": 7,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 41.2,
+        "site": "A",
+        "planter": 5,
+        "who": "teammate",
+        "region": null,
+        "coords": [
+          47.04997013772517,
+          88.30192538394715,
+          15.42810997329712
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 17,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 95370,
+      "kills": [
+        {
+          "tick": 96496,
+          "s": 18.767,
+          "k": 8,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 96616,
+          "s": 20.767,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 96841,
+          "s": 24.517,
+          "k": 0,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 96982,
+          "s": 26.867,
+          "k": 9,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 97060,
+          "s": 28.167,
+          "k": 3,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 98233,
+          "s": 47.717,
+          "k": 6,
+          "v": 3,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 0,
+      "won": false,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 97060,
+            "s": 28.167,
+            "k": 3,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 2,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 96982,
+            "s": 26.867,
+            "k": 9,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      }
+    },
+    {
+      "round": 18,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 102930,
+      "kills": [
+        {
+          "tick": 104143,
+          "s": 20.217,
+          "k": 5,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 104329,
+          "s": 23.317,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 105847,
+          "s": 48.617,
+          "k": 4,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 105967,
+          "s": 50.617,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 108763,
+          "s": 97.217,
+          "k": 1,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 108886,
+          "s": 99.267,
+          "k": 1,
+          "v": 5,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 108298,
+          "s": 89.467,
+          "seat": 6,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 108477,
+          "s": 92.45,
+          "seat": 6,
+          "site": "A",
+          "position": [
+            49.77354944092447,
+            87.83357117883254,
+            15.42810997329712
+          ]
+        }
+      ],
+      "end_s": 132.45,
+      "winner": 1,
+      "won": true,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 105847,
+            "s": 48.617,
+            "k": 4,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 92.45,
+        "site": "A",
+        "planter": 6,
+        "who": "teammate",
+        "region": null,
+        "coords": [
+          49.77354944092447,
+          87.83357117883254,
+          15.42810997329712
+        ],
+        "wego_alive_on_plant": false,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 19,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 111537,
+      "kills": [
+        {
+          "tick": 112651,
+          "s": 18.567,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 112954,
+          "s": 23.617,
+          "k": 7,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 113584,
+          "s": 34.117,
+          "k": 2,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 113605,
+          "s": 34.467,
+          "k": 9,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 115753,
+          "s": 70.267,
+          "k": 5,
+          "v": 1,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 113527,
+          "s": 33.167,
+          "seat": 5,
+          "site": "B",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 113706,
+          "s": 36.15,
+          "seat": 5,
+          "site": "B",
+          "position": [
+            109.70276039014078,
+            47.92134568058262,
+            15.936109870300292
+          ]
+        }
+      ],
+      "end_s": 76.15,
+      "winner": 1,
+      "won": true,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 36.15,
+        "site": "B",
+        "planter": 5,
+        "who": "teammate",
+        "region": "other",
+        "coords": [
+          109.70276039014078,
+          47.92134568058262,
+          15.936109870300292
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 20,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 116766,
+      "kills": [
+        {
+          "tick": 117844,
+          "s": 17.967,
+          "k": 7,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 118120,
+          "s": 22.567,
+          "k": 8,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 119695,
+          "s": 48.817,
+          "k": 6,
+          "v": 1,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 120331,
+          "s": 59.417,
+          "k": 2,
+          "v": 7,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 119023,
+          "s": 37.617,
+          "seat": 5,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 119202,
+          "s": 40.6,
+          "seat": 5,
+          "site": "A",
+          "position": [
+            47.05284306099484,
+            88.45516189438318,
+            15.428109973297119
+          ]
+        }
+      ],
+      "end_s": 80.6,
+      "winner": 1,
+      "won": true,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 118120,
+            "s": 22.567,
+            "k": 8,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 40.6,
+        "site": "A",
+        "planter": 5,
+        "who": "teammate",
+        "region": null,
+        "coords": [
+          47.05284306099484,
+          88.45516189438318,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 21,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 122262,
+      "kills": [
+        {
+          "tick": 123199,
+          "s": 15.617,
+          "k": 2,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 123262,
+          "s": 16.667,
+          "k": 3,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 124123,
+          "s": 31.017,
+          "k": 5,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 124459,
+          "s": 36.617,
+          "k": 2,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 124738,
+          "s": 41.267,
+          "k": 2,
+          "v": 6,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 0,
+      "won": false,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      }
+    },
+    {
+      "round": 22,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 129822,
+      "kills": [
+        {
+          "tick": 130810,
+          "s": 16.467,
+          "k": 2,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 131050,
+          "s": 20.467,
+          "k": 8,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 131098,
+          "s": 21.267,
+          "k": 8,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 131650,
+          "s": 30.467,
+          "k": 0,
+          "v": 6,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 131725,
+          "s": 31.717,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 131731,
+          "s": 31.817,
+          "k": 9,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 132427,
+          "s": 43.417,
+          "k": 5,
+          "v": 1,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 131512,
+          "s": 28.167,
+          "seat": 8,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 131691,
+          "s": 31.15,
+          "seat": 8,
+          "site": "A",
+          "position": [
+            49.65558066101957,
+            90.09716823319546,
+            15.428109973297119
+          ]
+        }
+      ],
+      "end_s": 71.15,
+      "winner": 1,
+      "won": true,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 1,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 2,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 131731,
+            "s": 31.817,
+            "k": 9,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      },
+      "plant": {
+        "s": 31.15,
+        "site": "A",
+        "planter": 8,
+        "who": "teammate",
+        "region": null,
+        "coords": [
+          49.65558066101957,
+          90.09716823319546,
+          15.428109973297119
+        ],
+        "wego_alive_on_plant": true,
+        "wego_alive_at_end": true
+      }
+    },
+    {
+      "round": 23,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 134751,
+      "kills": [
+        {
+          "tick": 135718,
+          "s": 16.117,
+          "k": 7,
+          "v": 2,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 135988,
+          "s": 20.617,
+          "k": 8,
+          "v": 4,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 136066,
+          "s": 21.917,
+          "k": 7,
+          "v": 3,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 136351,
+          "s": 26.667,
+          "k": 0,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 136606,
+          "s": 30.917,
+          "k": 0,
+          "v": 9,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 137887,
+          "s": 52.267,
+          "k": 1,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 137920,
+          "s": 52.817,
+          "k": 1,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 138295,
+          "s": 59.067,
+          "k": 6,
+          "v": 1,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [
+        {
+          "type": "plant_start",
+          "tick": 137149,
+          "s": 39.967,
+          "seat": 6,
+          "site": "A",
+          "position": null
+        },
+        {
+          "type": "plant_complete_detail",
+          "tick": 137328,
+          "s": 42.95,
+          "seat": 6,
+          "site": "A",
+          "position": [
+            48.93949728305331,
+            91.07500055653658,
+            15.42810997329712
+          ]
+        }
+      ],
+      "end_s": 82.95,
+      "winner": 1,
+      "won": true,
+      "reason": "bomb_explode",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 136606,
+            "s": 30.917,
+            "k": 0,
+            "v": 9,
+            "a": [],
+            "credited": true
+          }
+        },
+        "0": {
+          "k": 2,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        }
+      },
+      "plant": {
+        "s": 42.95,
+        "site": "A",
+        "planter": 6,
+        "who": "teammate",
+        "region": null,
+        "coords": [
+          48.93949728305331,
+          91.07500055653658,
+          15.42810997329712
+        ],
+        "wego_alive_on_plant": false,
+        "wego_alive_at_end": false
+      }
+    },
+    {
+      "round": 24,
+      "attack_team": 1,
+      "side": "T",
+      "freeze_end_tick": 140388,
+      "kills": [
+        {
+          "tick": 141250,
+          "s": 14.367,
+          "k": 0,
+          "v": 7,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 141370,
+          "s": 16.367,
+          "k": 0,
+          "v": 8,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 143143,
+          "s": 45.917,
+          "k": 0,
+          "v": 5,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 143575,
+          "s": 53.117,
+          "k": 6,
+          "v": 0,
+          "a": [],
+          "credited": true
+        },
+        {
+          "tick": 144325,
+          "s": 65.617,
+          "k": 6,
+          "v": 4,
+          "a": [],
+          "credited": true
+        }
+      ],
+      "objective": [],
+      "end_s": 115.0,
+      "winner": 0,
+      "won": false,
+      "reason": "timeout",
+      "focus": {
+        "9": {
+          "k": 0,
+          "d": 0,
+          "a": 0,
+          "eliminated": null
+        },
+        "0": {
+          "k": 3,
+          "d": 1,
+          "a": 0,
+          "eliminated": {
+            "tick": 143575,
+            "s": 53.117,
+            "k": 6,
+            "v": 0,
+            "a": [],
+            "credited": true
+          }
+        }
+      }
+    }
+  ],
+  "official_faults": [],
+  "frame_metrics": {
+    "opening": {
+      "9": {
+        "CT": {
+          "alive": 4320,
+          "moving": 4097,
+          "walk": 0,
+          "quiet": 0
+        },
+        "T": {
+          "alive": 4320,
+          "moving": 4184,
+          "walk": 0,
+          "quiet": 0
+        }
+      },
+      "0": {
+        "CT": {
+          "alive": 4320,
+          "moving": 4165,
+          "walk": 85,
+          "quiet": 86
+        },
+        "T": {
+          "alive": 4320,
+          "moving": 4116,
+          "walk": 0,
+          "quiet": 0
+        }
+      }
+    },
+    "deaths_by_round": {
+      "1": {
+        "0": {
+          "killer": 6,
+          "target": 0,
+          "t": 39.617,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 39.383,
+          "victim_last_saw_killer": null
+        }
+      },
+      "2": {
+        "0": {
+          "killer": 8,
+          "target": 0,
+          "t": 39.3,
+          "victim_first_saw_killer": 39.15,
+          "killer_first_saw_victim": 39.15,
+          "victim_last_saw_killer": 39.283
+        }
+      },
+      "3": {
+        "9": {
+          "killer": 1,
+          "target": 9,
+          "t": 66.2,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 65.517,
+          "victim_last_saw_killer": null
+        },
+        "0": {
+          "killer": 6,
+          "target": 0,
+          "t": 16.9,
+          "victim_first_saw_killer": 16.65,
+          "killer_first_saw_victim": 16.65,
+          "victim_last_saw_killer": 16.85
+        }
+      },
+      "4": {},
+      "5": {
+        "9": {
+          "killer": 4,
+          "target": 9,
+          "t": 68.367,
+          "victim_first_saw_killer": 65.883,
+          "killer_first_saw_victim": 65.8,
+          "victim_last_saw_killer": 68.333
+        }
+      },
+      "6": {
+        "9": {
+          "killer": 2,
+          "target": 9,
+          "t": 25.45,
+          "victim_first_saw_killer": 25.083,
+          "killer_first_saw_victim": 25.083,
+          "victim_last_saw_killer": 25.417
+        }
+      },
+      "7": {
+        "9": {
+          "killer": 4,
+          "target": 9,
+          "t": 69.95,
+          "victim_first_saw_killer": 69.25,
+          "killer_first_saw_victim": 69.0,
+          "victim_last_saw_killer": 69.917
+        }
+      },
+      "8": {
+        "9": {
+          "killer": 4,
+          "target": 9,
+          "t": 62.617,
+          "victim_first_saw_killer": 61.817,
+          "killer_first_saw_victim": 62.2,
+          "victim_last_saw_killer": 62.567
+        }
+      },
+      "9": {
+        "0": {
+          "killer": 5,
+          "target": 0,
+          "t": 66.267,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 65.367,
+          "victim_last_saw_killer": null
+        }
+      },
+      "10": {
+        "0": {
+          "killer": 8,
+          "target": 0,
+          "t": 37.367,
+          "victim_first_saw_killer": 37.167,
+          "killer_first_saw_victim": 37.167,
+          "victim_last_saw_killer": 37.333
+        }
+      },
+      "11": {
+        "9": {
+          "killer": 0,
+          "target": 9,
+          "t": 78.717,
+          "victim_first_saw_killer": 78.5,
+          "killer_first_saw_victim": 78.2,
+          "victim_last_saw_killer": 78.7
+        }
+      },
+      "12": {
+        "9": {
+          "killer": 3,
+          "target": 9,
+          "t": 23.6,
+          "victim_first_saw_killer": 23.167,
+          "killer_first_saw_victim": 23.167,
+          "victim_last_saw_killer": 23.583
+        }
+      },
+      "13": {
+        "0": {
+          "killer": 5,
+          "target": 0,
+          "t": 35.217,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 33.667,
+          "victim_last_saw_killer": null
+        }
+      },
+      "14": {
+        "0": {
+          "killer": 7,
+          "target": 0,
+          "t": 26.467,
+          "victim_first_saw_killer": 26.25,
+          "killer_first_saw_victim": 26.25,
+          "victim_last_saw_killer": 26.45
+        }
+      },
+      "15": {
+        "9": {
+          "killer": 3,
+          "target": 9,
+          "t": 29.367,
+          "victim_first_saw_killer": 29.167,
+          "killer_first_saw_victim": 29.167,
+          "victim_last_saw_killer": 29.333
+        }
+      },
+      "16": {
+        "0": {
+          "killer": 7,
+          "target": 0,
+          "t": 24.267,
+          "victim_first_saw_killer": 23.95,
+          "killer_first_saw_victim": 23.95,
+          "victim_last_saw_killer": 24.25
+        }
+      },
+      "17": {
+        "9": {
+          "killer": 3,
+          "target": 9,
+          "t": 28.167,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 27.583,
+          "victim_last_saw_killer": null
+        },
+        "0": {
+          "killer": 9,
+          "target": 0,
+          "t": 26.867,
+          "victim_first_saw_killer": 26.717,
+          "killer_first_saw_victim": 26.717,
+          "victim_last_saw_killer": 26.833
+        }
+      },
+      "18": {
+        "9": {
+          "killer": 4,
+          "target": 9,
+          "t": 48.617,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 47.917,
+          "victim_last_saw_killer": null
+        }
+      },
+      "19": {},
+      "20": {
+        "0": {
+          "killer": 8,
+          "target": 0,
+          "t": 22.567,
+          "victim_first_saw_killer": 22.367,
+          "killer_first_saw_victim": 19.783,
+          "victim_last_saw_killer": 22.533
+        }
+      },
+      "21": {},
+      "22": {
+        "0": {
+          "killer": 9,
+          "target": 0,
+          "t": 31.817,
+          "victim_first_saw_killer": 31.517,
+          "killer_first_saw_victim": 31.517,
+          "victim_last_saw_killer": 31.8
+        }
+      },
+      "23": {
+        "9": {
+          "killer": 0,
+          "target": 9,
+          "t": 30.917,
+          "victim_first_saw_killer": 30.7,
+          "killer_first_saw_victim": 30.7,
+          "victim_last_saw_killer": 30.9
+        }
+      },
+      "24": {
+        "0": {
+          "killer": 6,
+          "target": 0,
+          "t": 53.117,
+          "victim_first_saw_killer": null,
+          "killer_first_saw_victim": 52.75,
+          "victim_last_saw_killer": null
+        }
+      }
+    },
+    "retake": {
+      "1": {
+        "plant_s": 78.0,
+        "from_m": 74.933,
+        "min_m": 0.424,
+        "first_known_s": 104.217,
+        "first_in_range_s": 105.167,
+        "last_s": 110.5,
+        "last_m": 0.424
+      },
+      "3": {
+        "plant_s": 33.933,
+        "from_m": 75.572,
+        "min_m": 6.791,
+        "first_known_s": 64.733,
+        "first_in_range_s": null,
+        "last_s": 66.183,
+        "last_m": 6.791
+      },
+      "5": {
+        "plant_s": 46.783,
+        "from_m": 77.451,
+        "min_m": 17.262,
+        "first_known_s": 64.667,
+        "first_in_range_s": null,
+        "last_s": 68.333,
+        "last_m": 17.262
+      },
+      "7": {
+        "plant_s": 51.433,
+        "from_m": 76.686,
+        "min_m": 27.125,
+        "first_known_s": null,
+        "first_in_range_s": null,
+        "last_s": 69.917,
+        "last_m": 27.125
+      },
+      "8": {
+        "plant_s": 39.25,
+        "from_m": 83.994,
+        "min_m": 15.763,
+        "first_known_s": null,
+        "first_in_range_s": null,
+        "last_s": 62.567,
+        "last_m": 15.763
+      },
+      "9": {
+        "plant_s": 45.25,
+        "from_m": 76.761,
+        "min_m": 2.569,
+        "first_known_s": 64.483,
+        "first_in_range_s": 69.7,
+        "last_s": 74.65,
+        "last_m": 2.569
+      },
+      "11": {
+        "plant_s": 59.6,
+        "from_m": 74.098,
+        "min_m": 26.058,
+        "first_known_s": null,
+        "first_in_range_s": null,
+        "last_s": 78.7,
+        "last_m": 26.058
+      }
+    }
+  }
+}

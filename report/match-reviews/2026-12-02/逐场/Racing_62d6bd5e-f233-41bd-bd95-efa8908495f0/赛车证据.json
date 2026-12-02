@@ -1,0 +1,431 @@
+{
+  "match_id": "62d6bd5e-f233-41bd-bd95-efa8908495f0",
+  "game": "racing",
+  "seat": 7,
+  "team": 7,
+  "version_number": null,
+  "finished_at": "2026-12-01T10:25:32.656719+00:00",
+  "replay": "https://agx.cool/#/matches/62d6bd5e-f233-41bd-bd95-efa8908495f0",
+  "source_complete": true,
+  "position": 2,
+  "field_size": 10,
+  "rating_change": {
+    "before": 1677.779,
+    "after": 1713.808,
+    "delta": 36.028999999999996
+  },
+  "beijing": "2026-12-01T18:25:32+08:00",
+  "closure": "absolute_time_limit",
+  "elapsed_s": 774.55,
+  "scheduled_laps": 4,
+  "finish_s": 700.341,
+  "retire_reason": null,
+  "events": [
+    {
+      "kind": "leader_lap",
+      "t": 177.45,
+      "tick": 133425,
+      "payload": {
+        "lap": 1
+      }
+    },
+    {
+      "kind": "fastest_lap",
+      "t": 177.45,
+      "tick": 133425,
+      "payload": {
+        "lap": 1,
+        "lap_time_s": 175.223
+      }
+    },
+    {
+      "kind": "finished",
+      "t": 700.35,
+      "tick": 164799,
+      "payload": {
+        "position": 3,
+        "total_time_s": 700.341,
+        "lap": 4
+      }
+    }
+  ],
+  "sources": [
+    "https://agx.cool/api/v1/python-submissions/recordings/62d6bd5e-f233-41bd-bd95-efa8908495f0/static",
+    "https://agx.cool/api/v1/python-submissions/recordings/62d6bd5e-f233-41bd-bd95-efa8908495f0/events",
+    "https://agx.cool/api/v1/python-submissions/recordings/62d6bd5e-f233-41bd-bd95-efa8908495f0/replay/index"
+  ],
+  "start": {
+    "t": 0.25,
+    "lap": 1,
+    "s": 6974.746,
+    "speed": 2.3086,
+    "front_temps": [
+      87.86,
+      87.86
+    ],
+    "compound": "soft",
+    "wetness": 0.877361,
+    "status": "racing"
+  },
+  "end": {
+    "t": 774.55,
+    "lap": 5,
+    "s": 0.484,
+    "speed": 55.2152,
+    "front_temps": [
+      48.64,
+      47.71
+    ],
+    "compound": "soft",
+    "wetness": 1.0,
+    "status": "finished"
+  },
+  "status": "finished",
+  "completed_laps": 4,
+  "final_station_m": 0.484,
+  "map": "highland",
+  "length": 6999.367280545016,
+  "tyres": [
+    {
+      "t": 10.0,
+      "lap": 1,
+      "s": 221.085,
+      "speed": 10.8798,
+      "front_temps": [
+        83.56,
+        83.52
+      ],
+      "compound": "soft",
+      "wetness": 0.917986,
+      "status": "racing"
+    },
+    {
+      "t": 50.0,
+      "lap": 1,
+      "s": 2201.47,
+      "speed": 33.5791,
+      "front_temps": [
+        67.49,
+        67.02
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "racing"
+    },
+    {
+      "t": 90.0,
+      "lap": 1,
+      "s": 3448.253,
+      "speed": 61.8308,
+      "front_temps": [
+        62.71,
+        62.04
+      ],
+      "compound": "soft",
+      "wetness": 0.939472,
+      "status": "racing"
+    },
+    {
+      "t": 130.0,
+      "lap": 1,
+      "s": 4929.358,
+      "speed": 40.6278,
+      "front_temps": [
+        59.32,
+        58.98
+      ],
+      "compound": "soft",
+      "wetness": 0.872806,
+      "status": "racing"
+    },
+    {
+      "t": 170.0,
+      "lap": 1,
+      "s": 6661.947,
+      "speed": 15.9151,
+      "front_temps": [
+        59.34,
+        58.63
+      ],
+      "compound": "soft",
+      "wetness": 0.806139,
+      "status": "racing"
+    },
+    {
+      "t": 210.0,
+      "lap": 2,
+      "s": 1419.338,
+      "speed": 55.8976,
+      "front_temps": [
+        57.28,
+        56.31
+      ],
+      "compound": "soft",
+      "wetness": 0.739472,
+      "status": "racing"
+    },
+    {
+      "t": 250.0,
+      "lap": 2,
+      "s": 3042.952,
+      "speed": 42.8679,
+      "front_temps": [
+        56.49,
+        54.96
+      ],
+      "compound": "soft",
+      "wetness": 0.672806,
+      "status": "racing"
+    },
+    {
+      "t": 290.0,
+      "lap": 2,
+      "s": 4669.306,
+      "speed": 48.3266,
+      "front_temps": [
+        54.28,
+        54.08
+      ],
+      "compound": "soft",
+      "wetness": 0.606139,
+      "status": "racing"
+    },
+    {
+      "t": 330.0,
+      "lap": 2,
+      "s": 6570.326,
+      "speed": 13.1205,
+      "front_temps": [
+        57.27,
+        56.1
+      ],
+      "compound": "soft",
+      "wetness": 0.539472,
+      "status": "racing"
+    },
+    {
+      "t": 370.0,
+      "lap": 3,
+      "s": 1175.981,
+      "speed": 44.7873,
+      "front_temps": [
+        56.23,
+        54.71
+      ],
+      "compound": "soft",
+      "wetness": 0.567986,
+      "status": "racing"
+    },
+    {
+      "t": 410.0,
+      "lap": 3,
+      "s": 2923.721,
+      "speed": 24.3453,
+      "front_temps": [
+        55.05,
+        53.35
+      ],
+      "compound": "soft",
+      "wetness": 0.734653,
+      "status": "racing"
+    },
+    {
+      "t": 450.0,
+      "lap": 3,
+      "s": 4451.758,
+      "speed": 29.0243,
+      "front_temps": [
+        52.47,
+        51.73
+      ],
+      "compound": "soft",
+      "wetness": 0.901319,
+      "status": "racing"
+    },
+    {
+      "t": 490.0,
+      "lap": 3,
+      "s": 6069.736,
+      "speed": 36.0546,
+      "front_temps": [
+        50.4,
+        49.85
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "racing"
+    },
+    {
+      "t": 530.0,
+      "lap": 4,
+      "s": 324.614,
+      "speed": 31.3105,
+      "front_temps": [
+        51.89,
+        50.29
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "racing"
+    },
+    {
+      "t": 570.0,
+      "lap": 4,
+      "s": 2273.294,
+      "speed": 19.7176,
+      "front_temps": [
+        50.41,
+        49.25
+      ],
+      "compound": "soft",
+      "wetness": 0.939472,
+      "status": "racing"
+    },
+    {
+      "t": 610.0,
+      "lap": 4,
+      "s": 3548.059,
+      "speed": 47.5057,
+      "front_temps": [
+        49.93,
+        48.89
+      ],
+      "compound": "soft",
+      "wetness": 0.872806,
+      "status": "racing"
+    },
+    {
+      "t": 650.0,
+      "lap": 4,
+      "s": 4966.691,
+      "speed": 32.667,
+      "front_temps": [
+        49.89,
+        49.21
+      ],
+      "compound": "soft",
+      "wetness": 0.806139,
+      "status": "racing"
+    },
+    {
+      "t": 690.0,
+      "lap": 4,
+      "s": 6640.183,
+      "speed": 11.6354,
+      "front_temps": [
+        50.43,
+        49.2
+      ],
+      "compound": "soft",
+      "wetness": 0.951319,
+      "status": "racing"
+    },
+    {
+      "t": 730.0,
+      "lap": 5,
+      "s": 0.484,
+      "speed": 55.2152,
+      "front_temps": [
+        48.64,
+        47.71
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "finished"
+    },
+    {
+      "t": 770.0,
+      "lap": 5,
+      "s": 0.484,
+      "speed": 55.2152,
+      "front_temps": [
+        48.64,
+        47.71
+      ],
+      "compound": "soft",
+      "wetness": 1.0,
+      "status": "finished"
+    }
+  ],
+  "opening": {
+    "170": {
+      "before": {
+        "t": 7.2,
+        "lap": 1,
+        "s": 169.094,
+        "speed": 30.156,
+        "front_temps": [
+          84.09,
+          84.11
+        ],
+        "compound": "soft",
+        "wetness": 0.906319,
+        "status": "racing"
+      },
+      "after": {
+        "t": 7.25,
+        "lap": 1,
+        "s": 170.601,
+        "speed": 30.037,
+        "front_temps": [
+          84.06,
+          84.08
+        ],
+        "compound": "soft",
+        "wetness": 0.906528,
+        "status": "racing"
+      }
+    },
+    "275": {
+      "before": {
+        "t": 13.417,
+        "lap": 1,
+        "s": 274.933,
+        "speed": 25.9239,
+        "front_temps": [
+          82.36,
+          81.76
+        ],
+        "compound": "soft",
+        "wetness": 0.932222,
+        "status": "racing"
+      },
+      "after": {
+        "t": 13.45,
+        "lap": 1,
+        "s": 275.803,
+        "speed": 26.2534,
+        "front_temps": [
+          82.34,
+          81.74
+        ],
+        "compound": "soft",
+        "wetness": 0.932361,
+        "status": "racing"
+      }
+    }
+  },
+  "terminal_tick": 169251,
+  "classification_status": "finished",
+  "contacts_checked": [],
+  "official_finish_events": [
+    {
+      "seat": 6,
+      "finish_event_order": 1,
+      "completed_laps": 4,
+      "time_s": 670.123
+    },
+    {
+      "seat": 1,
+      "finish_event_order": 2,
+      "completed_laps": 3,
+      "time_s": 688.914
+    },
+    {
+      "seat": 7,
+      "finish_event_order": 3,
+      "completed_laps": 4,
+      "time_s": 700.341
+    }
+  ]
+}

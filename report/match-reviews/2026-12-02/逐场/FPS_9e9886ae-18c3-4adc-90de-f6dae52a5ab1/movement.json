@@ -1,0 +1,940 @@
+[
+  {
+    "mid": "9e9886ae-18c3-4adc-90de-f6dae52a5ab1",
+    "map": "molo-r3-v54",
+    "wego": 4,
+    "top": [
+      5
+    ],
+    "names": {
+      "0": "King",
+      "1": "Monesy",
+      "2": "浅度求索",
+      "3": "fei",
+      "4": "Wego",
+      "5": "全球赛车水平下降千倍，而我保持不变(热播中)",
+      "6": "theshy",
+      "7": "Niko",
+      "8": "羊宫妃那",
+      "9": "讲解师"
+    },
+    "rounds": 24,
+    "live_frames": 30520,
+    "data": [
+      {
+        "round": 1,
+        "seat": 4,
+        "side": "CT",
+        "first": 21.0,
+        "death": 30.017,
+        "killer": 8,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "survived",
+        "dist10": 44.49,
+        "net10": 33.51,
+        "angle": 0.02,
+        "stationary": 0.127
+      },
+      {
+        "round": 1,
+        "seat": 5,
+        "side": "T",
+        "first": 13.217,
+        "death": 19.617,
+        "killer": 1,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 37.44,
+        "net10": 22.76,
+        "angle": 55.57,
+        "stationary": 0.115
+      },
+      {
+        "round": 2,
+        "seat": 4,
+        "side": "CT",
+        "first": 37.717,
+        "death": 38.033,
+        "killer": 8,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 40.91,
+        "net10": 30.11,
+        "angle": 0.0,
+        "stationary": 0.316
+      },
+      {
+        "round": 2,
+        "seat": 5,
+        "side": "T",
+        "first": 18.883,
+        "death": 19.55,
+        "killer": 3,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 44.6,
+        "net10": 23.44,
+        "angle": 74.48,
+        "stationary": 0.027
+      },
+      {
+        "round": 3,
+        "seat": 4,
+        "side": "CT",
+        "first": 16.483,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 32.75,
+        "net10": 29.02,
+        "angle": 1.39,
+        "stationary": 0.446
+      },
+      {
+        "round": 3,
+        "seat": 5,
+        "side": "T",
+        "first": 16.483,
+        "death": 16.95,
+        "killer": 4,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 18.44,
+        "net10": 2.58,
+        "angle": 57.78,
+        "stationary": 0.277
+      },
+      {
+        "round": 4,
+        "seat": 4,
+        "side": "CT",
+        "first": 34.883,
+        "death": 35.5,
+        "killer": 7,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 9.05,
+        "net10": 8.89,
+        "angle": 3.44,
+        "stationary": 0.62
+      },
+      {
+        "round": 4,
+        "seat": 5,
+        "side": "T",
+        "first": 36.767,
+        "death": 40.8,
+        "killer": 3,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 35.38,
+        "net10": 7.04,
+        "angle": 69.81,
+        "stationary": 0.076
+      },
+      {
+        "round": 5,
+        "seat": 4,
+        "side": "CT",
+        "first": 21.617,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 7.18,
+        "net10": 5.15,
+        "angle": 0.08,
+        "stationary": 0.405
+      },
+      {
+        "round": 5,
+        "seat": 5,
+        "side": "T",
+        "first": 20.867,
+        "death": 21.7,
+        "killer": 3,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 14.99,
+        "net10": 2.17,
+        "angle": 57.76,
+        "stationary": 0.291
+      },
+      {
+        "round": 6,
+        "seat": 4,
+        "side": "CT",
+        "first": 29.05,
+        "death": 40.25,
+        "killer": 5,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 39.5,
+        "net10": 29.14,
+        "angle": 0.0,
+        "stationary": 0.215
+      },
+      {
+        "round": 6,
+        "seat": 5,
+        "side": "T",
+        "first": 16.417,
+        "death": 54.4,
+        "killer": 0,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 16.62,
+        "net10": 9.81,
+        "angle": 104.62,
+        "stationary": 0.338
+      },
+      {
+        "round": 7,
+        "seat": 4,
+        "side": "CT",
+        "first": 11.617,
+        "death": 16.317,
+        "killer": 5,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 10.8,
+        "net10": 9.82,
+        "angle": 0.41,
+        "stationary": 0.609
+      },
+      {
+        "round": 7,
+        "seat": 5,
+        "side": "T",
+        "first": 11.833,
+        "death": 21.267,
+        "killer": 3,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 36.25,
+        "net10": 19.63,
+        "angle": 62.45,
+        "stationary": 0.064
+      },
+      {
+        "round": 8,
+        "seat": 4,
+        "side": "CT",
+        "first": null,
+        "death": 11.5,
+        "killer": 8,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "unseen",
+        "dist10": 49.61,
+        "net10": 39.06,
+        "angle": 0.0,
+        "stationary": 0.067
+      },
+      {
+        "round": 8,
+        "seat": 5,
+        "side": "T",
+        "first": 51.883,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 19.48,
+        "net10": 11.35,
+        "angle": 71.83,
+        "stationary": 0.177
+      },
+      {
+        "round": 9,
+        "seat": 4,
+        "side": "CT",
+        "first": 11.817,
+        "death": 13.5,
+        "killer": 6,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 24.08,
+        "net10": 23.5,
+        "angle": 0.32,
+        "stationary": 0.34
+      },
+      {
+        "round": 9,
+        "seat": 5,
+        "side": "T",
+        "first": 9.95,
+        "death": 11.45,
+        "killer": 3,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 31.3,
+        "net10": 25.31,
+        "angle": 52.8,
+        "stationary": 0.179
+      },
+      {
+        "round": 10,
+        "seat": 4,
+        "side": "CT",
+        "first": null,
+        "death": 38.9,
+        "killer": 8,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "unseen",
+        "dist10": 30.14,
+        "net10": 21.82,
+        "angle": 1.62,
+        "stationary": 0.456
+      },
+      {
+        "round": 10,
+        "seat": 5,
+        "side": "T",
+        "first": null,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "unseen",
+        "dist10": 16.34,
+        "net10": 10.06,
+        "angle": 73.26,
+        "stationary": 0.342
+      },
+      {
+        "round": 11,
+        "seat": 4,
+        "side": "CT",
+        "first": 8.183,
+        "death": 36.75,
+        "killer": 6,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 41.6,
+        "net10": 30.75,
+        "angle": 0.56,
+        "stationary": 0.031
+      },
+      {
+        "round": 11,
+        "seat": 5,
+        "side": "T",
+        "first": 37.1,
+        "death": 38.0,
+        "killer": 2,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 29.54,
+        "net10": 2.18,
+        "angle": 61.22,
+        "stationary": 0.114
+      },
+      {
+        "round": 12,
+        "seat": 4,
+        "side": "CT",
+        "first": 17.283,
+        "death": 57.467,
+        "killer": 5,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 1.37,
+        "net10": 1.29,
+        "angle": 0.01,
+        "stationary": 0.544
+      },
+      {
+        "round": 12,
+        "seat": 5,
+        "side": "T",
+        "first": 28.7,
+        "death": 58.417,
+        "killer": 2,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 14.54,
+        "net10": 1.45,
+        "angle": 77.22,
+        "stationary": 0.278
+      },
+      {
+        "round": 13,
+        "seat": 4,
+        "side": "T",
+        "first": 41.367,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 38.81,
+        "net10": 7.75,
+        "angle": 3.27,
+        "stationary": 0.089
+      },
+      {
+        "round": 13,
+        "seat": 5,
+        "side": "CT",
+        "first": 18.067,
+        "death": 71.35,
+        "killer": 4,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 23.79,
+        "net10": 15.94,
+        "angle": 56.6,
+        "stationary": 0.153
+      },
+      {
+        "round": 14,
+        "seat": 4,
+        "side": "T",
+        "first": 7.217,
+        "death": 16.65,
+        "killer": 8,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "survived",
+        "dist10": 48.75,
+        "net10": 47.27,
+        "angle": 53.79,
+        "stationary": 0.0
+      },
+      {
+        "round": 14,
+        "seat": 5,
+        "side": "CT",
+        "first": 14.017,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 30.88,
+        "net10": 22.05,
+        "angle": 64.59,
+        "stationary": 0.145
+      },
+      {
+        "round": 15,
+        "seat": 4,
+        "side": "T",
+        "first": null,
+        "death": 18.2,
+        "killer": 7,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "unseen",
+        "dist10": 49.02,
+        "net10": 26.9,
+        "angle": 0.08,
+        "stationary": 0.028
+      },
+      {
+        "round": 15,
+        "seat": 5,
+        "side": "CT",
+        "first": 20.9,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "early_end",
+        "dist10": 28.85,
+        "net10": 11.57,
+        "angle": 51.14,
+        "stationary": 0.139
+      },
+      {
+        "round": 16,
+        "seat": 4,
+        "side": "T",
+        "first": 4.817,
+        "death": 9.4,
+        "killer": 6,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": null,
+        "net10": null,
+        "angle": 44.95,
+        "stationary": 0.0
+      },
+      {
+        "round": 16,
+        "seat": 5,
+        "side": "CT",
+        "first": 4.817,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 25.02,
+        "net10": 25.0,
+        "angle": 48.62,
+        "stationary": 0.0
+      },
+      {
+        "round": 17,
+        "seat": 4,
+        "side": "T",
+        "first": 15.783,
+        "death": 16.1,
+        "killer": 9,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 49.1,
+        "net10": 27.24,
+        "angle": 0.07,
+        "stationary": 0.032
+      },
+      {
+        "round": 17,
+        "seat": 5,
+        "side": "CT",
+        "first": 17.917,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "early_end",
+        "dist10": 26.67,
+        "net10": 16.92,
+        "angle": 48.46,
+        "stationary": 0.183
+      },
+      {
+        "round": 18,
+        "seat": 4,
+        "side": "T",
+        "first": 52.283,
+        "death": 53.05,
+        "killer": 7,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 19.53,
+        "net10": 4.4,
+        "angle": 53.73,
+        "stationary": 0.266
+      },
+      {
+        "round": 18,
+        "seat": 5,
+        "side": "CT",
+        "first": 26.867,
+        "death": 27.0,
+        "killer": 2,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 38.21,
+        "net10": 14.99,
+        "angle": 54.37,
+        "stationary": 0.038
+      },
+      {
+        "round": 19,
+        "seat": 4,
+        "side": "T",
+        "first": 21.417,
+        "death": 34.85,
+        "killer": 8,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "survived",
+        "dist10": 41.78,
+        "net10": 12.35,
+        "angle": 2.38,
+        "stationary": 0.101
+      },
+      {
+        "round": 19,
+        "seat": 5,
+        "side": "CT",
+        "first": 15.583,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "survived",
+        "dist10": 36.15,
+        "net10": 26.93,
+        "angle": 50.46,
+        "stationary": 0.065
+      },
+      {
+        "round": 20,
+        "seat": 4,
+        "side": "T",
+        "first": 5.45,
+        "death": 12.75,
+        "killer": 7,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 29.55,
+        "net10": 28.13,
+        "angle": 44.72,
+        "stationary": 0.0
+      },
+      {
+        "round": 20,
+        "seat": 5,
+        "side": "CT",
+        "first": 16.2,
+        "death": 31.35,
+        "killer": 0,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 22.01,
+        "net10": 7.79,
+        "angle": 70.29,
+        "stationary": 0.344
+      },
+      {
+        "round": 21,
+        "seat": 4,
+        "side": "T",
+        "first": 12.85,
+        "death": 26.45,
+        "killer": 7,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "survived",
+        "dist10": 44.39,
+        "net10": 27.7,
+        "angle": 12.38,
+        "stationary": 0.078
+      },
+      {
+        "round": 21,
+        "seat": 5,
+        "side": "CT",
+        "first": 18.1,
+        "death": 19.2,
+        "killer": 4,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 35.6,
+        "net10": 15.59,
+        "angle": 55.65,
+        "stationary": 0.083
+      },
+      {
+        "round": 22,
+        "seat": 4,
+        "side": "T",
+        "first": 14.817,
+        "death": 19.2,
+        "killer": 8,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "survived",
+        "dist10": 28.62,
+        "net10": 4.91,
+        "angle": 55.74,
+        "stationary": 0.22
+      },
+      {
+        "round": 22,
+        "seat": 5,
+        "side": "CT",
+        "first": 14.817,
+        "death": 17.1,
+        "killer": 2,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "survived",
+        "dist10": 30.66,
+        "net10": 13.3,
+        "angle": 56.8,
+        "stationary": 0.169
+      },
+      {
+        "round": 23,
+        "seat": 4,
+        "side": "T",
+        "first": 15.783,
+        "death": 17.05,
+        "killer": 9,
+        "saw_killer_last_second": true,
+        "saw_killer_ever": true,
+        "after2": "died",
+        "dist10": 49.29,
+        "net10": 26.99,
+        "angle": 0.06,
+        "stationary": 0.032
+      },
+      {
+        "round": 23,
+        "seat": 5,
+        "side": "CT",
+        "first": null,
+        "death": null,
+        "killer": null,
+        "saw_killer_last_second": null,
+        "saw_killer_ever": null,
+        "after2": "unseen",
+        "dist10": 32.88,
+        "net10": 17.38,
+        "angle": 60.79,
+        "stationary": 0.063
+      },
+      {
+        "round": 24,
+        "seat": 4,
+        "side": "T",
+        "first": 8.333,
+        "death": 10.05,
+        "killer": 5,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "died",
+        "dist10": 42.6,
+        "net10": 29.66,
+        "angle": 43.84,
+        "stationary": 0.152
+      },
+      {
+        "round": 24,
+        "seat": 5,
+        "side": "CT",
+        "first": 9.333,
+        "death": 17.05,
+        "killer": 0,
+        "saw_killer_last_second": false,
+        "saw_killer_ever": false,
+        "after2": "survived",
+        "dist10": 39.7,
+        "net10": 31.08,
+        "angle": 66.2,
+        "stationary": 0.0
+      }
+    ],
+    "summary": {
+      "4": {
+        "all": {
+          "n": 24,
+          "first": [
+            15.78,
+            21
+          ],
+          "angle": [
+            0.97,
+            24
+          ],
+          "dist10": [
+            39.5,
+            23
+          ],
+          "net10": [
+            26.99,
+            23
+          ],
+          "stationary": [
+            0.14,
+            24
+          ],
+          "deaths": 21,
+          "never_saw_killer": 9,
+          "absent_last_second": 9,
+          "after2": {
+            "survived": 14,
+            "died": 7,
+            "unseen": 3
+          }
+        },
+        "T": {
+          "n": 12,
+          "first": [
+            14.82,
+            11
+          ],
+          "angle": [
+            28.11,
+            12
+          ],
+          "dist10": [
+            42.6,
+            11
+          ],
+          "net10": [
+            26.99,
+            11
+          ],
+          "stationary": [
+            0.06,
+            12
+          ],
+          "deaths": 11,
+          "never_saw_killer": 6,
+          "absent_last_second": 6,
+          "after2": {
+            "survived": 7,
+            "unseen": 1,
+            "died": 4
+          }
+        },
+        "CT": {
+          "n": 12,
+          "first": [
+            19.14,
+            10
+          ],
+          "angle": [
+            0.2,
+            12
+          ],
+          "dist10": [
+            31.45,
+            12
+          ],
+          "net10": [
+            26.26,
+            12
+          ],
+          "stationary": [
+            0.37,
+            12
+          ],
+          "deaths": 10,
+          "never_saw_killer": 3,
+          "absent_last_second": 3,
+          "after2": {
+            "survived": 7,
+            "died": 3,
+            "unseen": 2
+          }
+        }
+      },
+      "5": {
+        "all": {
+          "n": 24,
+          "first": [
+            17.2,
+            22
+          ],
+          "angle": [
+            59.28,
+            24
+          ],
+          "dist10": [
+            30.1,
+            24
+          ],
+          "net10": [
+            15.29,
+            24
+          ],
+          "stationary": [
+            0.14,
+            24
+          ],
+          "deaths": 16,
+          "never_saw_killer": 1,
+          "absent_last_second": 1,
+          "after2": {
+            "survived": 13,
+            "died": 7,
+            "unseen": 2,
+            "early_end": 2
+          }
+        },
+        "T": {
+          "n": 12,
+          "first": [
+            18.88,
+            11
+          ],
+          "angle": [
+            66.13,
+            12
+          ],
+          "dist10": [
+            24.51,
+            12
+          ],
+          "net10": [
+            9.94,
+            12
+          ],
+          "stationary": [
+            0.18,
+            12
+          ],
+          "deaths": 10,
+          "never_saw_killer": 0,
+          "absent_last_second": 0,
+          "after2": {
+            "survived": 6,
+            "died": 5,
+            "unseen": 1
+          }
+        },
+        "CT": {
+          "n": 12,
+          "first": [
+            16.2,
+            11
+          ],
+          "angle": [
+            56.12,
+            12
+          ],
+          "dist10": [
+            30.77,
+            12
+          ],
+          "net10": [
+            16.43,
+            12
+          ],
+          "stationary": [
+            0.11,
+            12
+          ],
+          "deaths": 6,
+          "never_saw_killer": 1,
+          "absent_last_second": 1,
+          "after2": {
+            "survived": 7,
+            "early_end": 2,
+            "died": 2,
+            "unseen": 1
+          }
+        }
+      }
+    }
+  }
+]
