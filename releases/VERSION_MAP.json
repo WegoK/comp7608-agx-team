@@ -1,6 +1,6 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-02",
+  "recorded_on_beijing": "2026-12-03",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
@@ -11,8 +11,8 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "80fe521dcf84817eca6adcb4af036175737aef8b",
-      "current_source_status": "agx_v9_active",
+      "current_game_source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+      "current_source_status": "highland_wet_hairpin_candidate_not_uploaded",
       "latest_verified_platform_source_commit": "80fe521dcf84817eca6adcb4af036175737aef8b"
     }
   ],
@@ -575,6 +575,15 @@
       "platform_version": "v8",
       "platform_validation": "passed",
       "competition_activation": "previously_active_observed_2026_12_02"
+    },
+    {
+      "game": "Racing",
+      "development_name": "Highland湿地后续圈发夹弯转向",
+      "source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+      "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
+      "platform_version": null,
+      "platform_validation": "not_run",
+      "competition_activation": "not_run"
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "game": "racing",
+  "git_sha": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+  "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
+  "files": {
+    "agent.py": "432791e93c3721b32abac2f62f0b0c6b6c4ee5426c258b4bc0605cee5754405c",
+    "design.json": "e18e31487c5322c206dab4ef431556bde0bfc5ccb8d3514a83972ccfcb6faf0e",
+    "preview_driver.py": "49d1f06e1edd08c6421cf051cca4d3f2208d9796a50e6ad2b9a13caf08f84a1a",
+    "weights/mechanics.npz": "af906af36c46fb08c8645db0c674c38e515366d57a84998820262f26ed23e26e",
+    "weights/plan.npz": "417c4730db6132e311438632d98b52cf6d109dc7a4824ccd976fadc763a683ed"
+  },
+  "platform_validation": "not_run",
+  "competition_activation": "not_run"
+}

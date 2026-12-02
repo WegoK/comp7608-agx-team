@@ -1,0 +1,35 @@
+{
+  "source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+  "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
+  "project_check": "passed_clean_LF_checkout",
+  "package_check": "passed",
+  "five_files_match_git": true,
+  "packaged_guards": {
+    "hairpin_cases": [
+      "wet_later_lap_uses_existing_first_lap_steering",
+      "only_steer_changed_on_prescribed_inputs",
+      "dry_unchanged",
+      "qualifying_unchanged",
+      "parkland_unchanged",
+      "crossover_unchanged",
+      "original_first_lap_unchanged"
+    ],
+    "crossover_v9_guards": {
+      "wet_opening_cases": 4,
+      "unchanged_cases": [
+        "below_wet_threshold",
+        "qualifying",
+        "later_lap",
+        "after_release",
+        "highland",
+        "parkland",
+        "pit",
+        "below_cap"
+      ]
+    }
+  },
+  "preview_hash_matches_full_log_checked_code": true,
+  "platform_validation": "not_run",
+  "activation": "not_run",
+  "candidate_matches": 0
+}
