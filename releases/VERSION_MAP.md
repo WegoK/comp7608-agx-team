@@ -37,7 +37,7 @@ Racing v4/v5 的平台显示上传时间分别为 11/23 10:36:05 和 10:36:08；
 | 长期分支 | 主要维护目录 | 当前该游戏源码 | 用途 |
 |---|---|---|---|
 | `codex/haoran-fps` | `strategies/fps/` | `e27acc998e08`，个人 FPS v2 | FPS 后续开发、实验和报告 |
-| `codex/haoran-racing` | `strategies/racing/` | `da1bb61e97f1`，低湿首圈电量预算候选（待上传） | 最近已核实实战包b0957ee4e862；平台序号待回执 |
+| `codex/haoran-racing` | `strategies/racing/` | `80fe521dcf84`，Crossover 高湿起步限速 | AGX v9 已验证并生效，指纹 `4ea18e0b1f81` |
 
 这两个分支从整理后的最新完整历史开始。Git 分支是**整份仓库**，因此两边都会看到 FPS、Racing 和报告；“两个开发分支”是工作分工，不是把文件拆成两个仓库。新实验主要改对应游戏目录，完成后再按团队审阅约定整合。`main` 保持原来的小组稳定交接状态，本次没有合入策略。
 
@@ -107,3 +107,5 @@ git -c core.autocrlf=false worktree add --detach ../agx-racing-v3 d6268a7f50ad
 ## Racing首圈电量候选（2026-11-25）
 
 源码 `da1bb61e97f1`，指纹 `d7e3067a1e7b`，[ZIP](personal/haoran/racing/da1bb61e97f1/racing-da1bb61e97f1.zip)。仅Parkland低湿首圈在10秒/300m/20m/s保护边界后启用已有分段预算；已有Crossover和Parkland湿地选线保留。见[实验](../experiments/R02-haoran-racing-first-lap-energy/README.md)。检查/打包完成，未上传、验证、激活或取得新候选赛果，不预分配平台vN。
+
+2026-12-02 赛车提交页核实 v8 指纹 `d7e3067a1e7b` 对应 `da1bb61e97f1`。新 v9 指纹 `4ea18e0b1f81` 对应 `80fe521dcf84`，已验证并生效。见 [Crossover 高湿起步实验](../experiments/R02-haoran-crossover-wet-opening/README.md)。

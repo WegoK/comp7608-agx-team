@@ -1,6 +1,6 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-11-25",
+  "recorded_on_beijing": "2026-12-02",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
@@ -11,9 +11,9 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "da1bb61e97f1e979f933c6bada217942c3d2cdf4",
-      "current_source_status": "first_lap_energy_candidate_not_uploaded",
-      "latest_verified_platform_source_commit": "9c58b2da29a7d90949ece7aadfc2413301e7929f"
+      "current_game_source_commit": "80fe521dcf84817eca6adcb4af036175737aef8b",
+      "current_source_status": "agx_v9_active",
+      "latest_verified_platform_source_commit": "80fe521dcf84817eca6adcb4af036175737aef8b"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -501,6 +501,46 @@
       "platform_validation": "passed_in_user_screenshot",
       "activation_confirmed": false,
       "same_package_as": "Racing v4"
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v8",
+      "source_commit": "da1bb61e97f1e979f933c6bada217942c3d2cdf4",
+      "zip_sha256": "d7e3067a1e7b25781010afbe233ee33b493df7f4ba067cbed28ede05ae31c3f4",
+      "zip_path": "releases/personal/haoran/racing/da1bb61e97f1/racing-da1bb61e97f1.zip",
+      "manifest_path": "releases/personal/haoran/racing/da1bb61e97f1/racing-da1bb61e97f1.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-crossover-wet-opening/README.md"
+      ],
+      "displayed_hash_prefix": "d7e3067a1e7b",
+      "displayed_upload_timestamp": "2026/11/25 20:41:43",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v9",
+      "source_commit": "80fe521dcf84817eca6adcb4af036175737aef8b",
+      "zip_sha256": "4ea18e0b1f812e9e60204b7bb7be9758431a131ac76adc5011db2573c32ea5f2",
+      "zip_path": "releases/personal/haoran/racing/80fe521dcf84/racing-80fe521dcf84.zip",
+      "manifest_path": "releases/personal/haoran/racing/80fe521dcf84/racing-80fe521dcf84.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-crossover-wet-opening/README.md"
+      ],
+      "displayed_hash_prefix": "4ea18e0b1f81",
+      "displayed_upload_timestamp": "2026/12/2 23:05:47",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
+      "active_when_review_finished": true
     }
   ],
   "latest_screenshot": {
@@ -514,7 +554,7 @@
     "capture_timestamp_independently_verified": false,
     "note": "Dashboard v4 screenshot predates or differs from submission history. The later supplied history establishes Racing uploads v1-v5; v4 and v5 have the same hash prefix."
   },
-  "platform_mutations_performed": false,
+  "platform_mutations_performed": true,
   "private_raw_logs_and_toolkit_archived": false,
   "platform_history_screenshots": [
     {
@@ -532,9 +572,9 @@
       "development_name": "Parkland低湿首圈电量分段预算",
       "source_commit": "da1bb61e97f1e979f933c6bada217942c3d2cdf4",
       "zip_sha256": "d7e3067a1e7b25781010afbe233ee33b493df7f4ba067cbed28ede05ae31c3f4",
-      "platform_version": null,
-      "platform_validation": "not_run",
-      "competition_activation": "not_run"
+      "platform_version": "v8",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active_observed_2026_12_02"
     }
   ]
 }

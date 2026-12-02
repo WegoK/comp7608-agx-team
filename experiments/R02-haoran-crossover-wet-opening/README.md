@@ -8,3 +8,7 @@
 只在 Crossover 的正赛首圈、未进站、湿度至少 0.50 时，在既有弯道、车流和赛道边界限速后再取一个起步上限。湿度从 0.50 升到 0.85 时，上限由 48 降到 38 m/s，湿度更高时仍为 38 m/s。保护覆盖起步后前 310 米，随后到 440 米逐步退出。线路选择、转向、进站规则和车辆配置保持；动力与刹车请求随目标速度变化。
 
 仓库检查使用 `python -X utf8 scripts/check.py`，通过。候选验证使用 `scripts/evaluate_crossover_wet_opening.py`，共 12 项合成检查通过。在历史 Crossover `efc468c6` 和 Parkland `0853449c` 的 41,841 次本人观察上，未改变旧策略输出。见 [检查结果](offline-checks.json)。两类检查均让旧、新策略接受相同观察，验证触发边界和变更范围。候选能否避免出界、以及对冷胎和车流的影响仍需平台对局验证。
+
+源码 `80fe521dcf84817eca6adcb4af036175737aef8b`，[ZIP](../../releases/personal/haoran/racing/80fe521dcf84/racing-80fe521dcf84.zip)。包内五个文件均与该提交逐字节一致，SHA256 `4ea18e0b1f812e9e60204b7bb7be9758431a131ac76adc5011db2573c32ea5f2`。
+
+[AGX 提交页](https://agx.cool/#/competitions/1eb91364-950b-5725-aa4b-3501b16860ec/enter) 记录 v9 于 2026-12-02 23:05:47 上传并通过验证，当前代码版本显示 `v9 · 4ea18e0b1f81`。首次请求返回 HTTP 408，按站内提示重试同一次上传后出现该回执。旧版 v8 保留作对照。候选正式对局结果待产生。
