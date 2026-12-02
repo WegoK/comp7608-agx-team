@@ -1,0 +1,1568 @@
+{
+  "14": {
+    "opponent": 8,
+    "all_frames": 24,
+    "opponent_saw": 22,
+    "spans": [
+      68.21,
+      75.8
+    ],
+    "last": {
+      "tick": 56355,
+      "s": 16.633,
+      "angle": 75.8,
+      "dist": 32.299,
+      "theirs": true,
+      "ours": false,
+      "zoom_fov": 90,
+      "blind": false
+    },
+    "one_second_samples": [
+      {
+        "tick": 56298,
+        "s": 15.683,
+        "angle": 67.8,
+        "dist": 34.746,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56300,
+        "s": 15.717,
+        "angle": 67.96,
+        "dist": 34.487,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56303,
+        "s": 15.767,
+        "angle": 68.21,
+        "dist": 34.099,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56305,
+        "s": 15.8,
+        "angle": 68.39,
+        "dist": 33.858,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56308,
+        "s": 15.85,
+        "angle": 68.72,
+        "dist": 33.612,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56310,
+        "s": 15.883,
+        "angle": 68.98,
+        "dist": 33.513,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56313,
+        "s": 15.933,
+        "angle": 69.43,
+        "dist": 33.434,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56315,
+        "s": 15.967,
+        "angle": 69.73,
+        "dist": 33.379,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56318,
+        "s": 16.017,
+        "angle": 70.17,
+        "dist": 33.285,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56320,
+        "s": 16.05,
+        "angle": 70.47,
+        "dist": 33.224,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56323,
+        "s": 16.1,
+        "angle": 70.91,
+        "dist": 33.134,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56325,
+        "s": 16.133,
+        "angle": 71.21,
+        "dist": 33.075,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56328,
+        "s": 16.183,
+        "angle": 71.66,
+        "dist": 32.988,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56330,
+        "s": 16.217,
+        "angle": 71.96,
+        "dist": 32.931,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56333,
+        "s": 16.267,
+        "angle": 72.41,
+        "dist": 32.847,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56335,
+        "s": 16.3,
+        "angle": 72.72,
+        "dist": 32.793,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56338,
+        "s": 16.35,
+        "angle": 73.17,
+        "dist": 32.713,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56340,
+        "s": 16.383,
+        "angle": 73.48,
+        "dist": 32.66,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56343,
+        "s": 16.433,
+        "angle": 73.94,
+        "dist": 32.584,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56345,
+        "s": 16.467,
+        "angle": 74.25,
+        "dist": 32.534,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56348,
+        "s": 16.517,
+        "angle": 74.71,
+        "dist": 32.461,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56350,
+        "s": 16.55,
+        "angle": 75.02,
+        "dist": 32.413,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56353,
+        "s": 16.6,
+        "angle": 75.49,
+        "dist": 32.344,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 56355,
+        "s": 16.633,
+        "angle": 75.8,
+        "dist": 32.299,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      }
+    ]
+  },
+  "15": {
+    "opponent": 7,
+    "all_frames": 24,
+    "opponent_saw": 11,
+    "spans": [
+      70.63,
+      174.07
+    ],
+    "last": {
+      "tick": 59800,
+      "s": 18.15,
+      "angle": 174.07,
+      "dist": 90.384,
+      "theirs": true,
+      "ours": false,
+      "zoom_fov": 90,
+      "blind": false
+    },
+    "one_second_samples": [
+      {
+        "tick": 59743,
+        "s": 17.2,
+        "angle": 95.55,
+        "dist": 90.662,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59745,
+        "s": 17.233,
+        "angle": 101.4,
+        "dist": 90.65,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59748,
+        "s": 17.283,
+        "angle": 92.98,
+        "dist": 90.629,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59750,
+        "s": 17.317,
+        "angle": 87.36,
+        "dist": 90.611,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59753,
+        "s": 17.367,
+        "angle": 78.94,
+        "dist": 90.578,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59755,
+        "s": 17.4,
+        "angle": 73.33,
+        "dist": 90.553,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59758,
+        "s": 17.45,
+        "angle": 70.63,
+        "dist": 90.515,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59760,
+        "s": 17.483,
+        "angle": 76.48,
+        "dist": 90.494,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59763,
+        "s": 17.533,
+        "angle": 85.25,
+        "dist": 90.471,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59765,
+        "s": 17.567,
+        "angle": 91.09,
+        "dist": 90.46,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59768,
+        "s": 17.617,
+        "angle": 99.86,
+        "dist": 90.449,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59770,
+        "s": 17.65,
+        "angle": 99.97,
+        "dist": 90.444,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59773,
+        "s": 17.7,
+        "angle": 97.27,
+        "dist": 90.43,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59775,
+        "s": 17.733,
+        "angle": 103.07,
+        "dist": 90.421,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59778,
+        "s": 17.783,
+        "angle": 111.71,
+        "dist": 90.409,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59780,
+        "s": 17.817,
+        "angle": 117.43,
+        "dist": 90.406,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59783,
+        "s": 17.867,
+        "angle": 125.99,
+        "dist": 90.405,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59785,
+        "s": 17.9,
+        "angle": 131.69,
+        "dist": 90.403,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59788,
+        "s": 17.95,
+        "angle": 140.2,
+        "dist": 90.4,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59790,
+        "s": 17.983,
+        "angle": 145.87,
+        "dist": 90.397,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59793,
+        "s": 18.033,
+        "angle": 154.34,
+        "dist": 90.393,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59795,
+        "s": 18.067,
+        "angle": 159.99,
+        "dist": 90.391,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59798,
+        "s": 18.117,
+        "angle": 168.44,
+        "dist": 90.387,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 59800,
+        "s": 18.15,
+        "angle": 174.07,
+        "dist": 90.384,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      }
+    ]
+  },
+  "19": {
+    "opponent": 8,
+    "all_frames": 24,
+    "opponent_saw": 24,
+    "spans": [
+      102.91,
+      107.84
+    ],
+    "last": {
+      "tick": 72405,
+      "s": 34.833,
+      "angle": 107.84,
+      "dist": 58.762,
+      "theirs": true,
+      "ours": false,
+      "zoom_fov": 90,
+      "blind": false
+    },
+    "one_second_samples": [
+      {
+        "tick": 72348,
+        "s": 33.883,
+        "angle": 102.91,
+        "dist": 57.386,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72350,
+        "s": 33.917,
+        "angle": 103.08,
+        "dist": 57.427,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72353,
+        "s": 33.967,
+        "angle": 103.35,
+        "dist": 57.489,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72355,
+        "s": 34.0,
+        "angle": 103.53,
+        "dist": 57.531,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72358,
+        "s": 34.05,
+        "angle": 103.79,
+        "dist": 57.596,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72360,
+        "s": 34.083,
+        "angle": 103.97,
+        "dist": 57.639,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72363,
+        "s": 34.133,
+        "angle": 104.23,
+        "dist": 57.706,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72365,
+        "s": 34.167,
+        "angle": 104.4,
+        "dist": 57.751,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72368,
+        "s": 34.217,
+        "angle": 104.67,
+        "dist": 57.819,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72370,
+        "s": 34.25,
+        "angle": 104.84,
+        "dist": 57.866,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72373,
+        "s": 34.3,
+        "angle": 105.1,
+        "dist": 57.936,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72375,
+        "s": 34.333,
+        "angle": 105.27,
+        "dist": 57.984,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72378,
+        "s": 34.383,
+        "angle": 105.53,
+        "dist": 58.057,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72380,
+        "s": 34.417,
+        "angle": 105.71,
+        "dist": 58.106,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72383,
+        "s": 34.467,
+        "angle": 105.97,
+        "dist": 58.18,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72385,
+        "s": 34.5,
+        "angle": 106.14,
+        "dist": 58.23,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72388,
+        "s": 34.55,
+        "angle": 106.4,
+        "dist": 58.307,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72390,
+        "s": 34.583,
+        "angle": 106.57,
+        "dist": 58.359,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72393,
+        "s": 34.633,
+        "angle": 106.82,
+        "dist": 58.437,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72395,
+        "s": 34.667,
+        "angle": 107.0,
+        "dist": 58.49,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72398,
+        "s": 34.717,
+        "angle": 107.25,
+        "dist": 58.57,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72400,
+        "s": 34.75,
+        "angle": 107.42,
+        "dist": 58.625,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72403,
+        "s": 34.8,
+        "angle": 107.67,
+        "dist": 58.707,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 72405,
+        "s": 34.833,
+        "angle": 107.84,
+        "dist": 58.762,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      }
+    ]
+  },
+  "21": {
+    "opponent": 7,
+    "all_frames": 24,
+    "opponent_saw": 10,
+    "spans": [
+      142.76,
+      145.18
+    ],
+    "last": {
+      "tick": 77403,
+      "s": 26.433,
+      "angle": 145.18,
+      "dist": 31.095,
+      "theirs": true,
+      "ours": false,
+      "zoom_fov": 90,
+      "blind": false
+    },
+    "one_second_samples": [
+      {
+        "tick": 77345,
+        "s": 25.467,
+        "angle": 116.45,
+        "dist": 27.641,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77348,
+        "s": 25.517,
+        "angle": 125.43,
+        "dist": 27.647,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77350,
+        "s": 25.55,
+        "angle": 131.41,
+        "dist": 27.683,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77353,
+        "s": 25.6,
+        "angle": 138.0,
+        "dist": 27.773,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77355,
+        "s": 25.633,
+        "angle": 139.23,
+        "dist": 27.852,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77358,
+        "s": 25.683,
+        "angle": 139.74,
+        "dist": 27.992,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77360,
+        "s": 25.717,
+        "angle": 140.06,
+        "dist": 28.097,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77363,
+        "s": 25.767,
+        "angle": 140.52,
+        "dist": 28.268,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77365,
+        "s": 25.8,
+        "angle": 140.81,
+        "dist": 28.39,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77368,
+        "s": 25.85,
+        "angle": 141.24,
+        "dist": 28.582,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77370,
+        "s": 25.883,
+        "angle": 141.51,
+        "dist": 28.715,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77373,
+        "s": 25.933,
+        "angle": 141.9,
+        "dist": 28.92,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77375,
+        "s": 25.967,
+        "angle": 142.15,
+        "dist": 29.06,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77378,
+        "s": 26.017,
+        "angle": 142.52,
+        "dist": 29.271,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77380,
+        "s": 26.05,
+        "angle": 142.76,
+        "dist": 29.413,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77383,
+        "s": 26.1,
+        "angle": 143.1,
+        "dist": 29.628,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77385,
+        "s": 26.133,
+        "angle": 143.32,
+        "dist": 29.772,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77388,
+        "s": 26.183,
+        "angle": 143.65,
+        "dist": 29.989,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77390,
+        "s": 26.217,
+        "angle": 143.87,
+        "dist": 30.135,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77393,
+        "s": 26.267,
+        "angle": 144.18,
+        "dist": 30.355,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77395,
+        "s": 26.3,
+        "angle": 144.39,
+        "dist": 30.502,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77398,
+        "s": 26.35,
+        "angle": 144.69,
+        "dist": 30.724,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77400,
+        "s": 26.383,
+        "angle": 144.89,
+        "dist": 30.872,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 77403,
+        "s": 26.433,
+        "angle": 145.18,
+        "dist": 31.095,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      }
+    ]
+  },
+  "22": {
+    "opponent": 8,
+    "all_frames": 24,
+    "opponent_saw": 5,
+    "spans": [
+      87.0,
+      87.69
+    ],
+    "last": {
+      "tick": 81265,
+      "s": 19.15,
+      "angle": 87.69,
+      "dist": 63.458,
+      "theirs": true,
+      "ours": false,
+      "zoom_fov": 90,
+      "blind": false
+    },
+    "one_second_samples": [
+      {
+        "tick": 81208,
+        "s": 18.2,
+        "angle": 85.33,
+        "dist": 67.806,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81210,
+        "s": 18.233,
+        "angle": 85.39,
+        "dist": 67.632,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81213,
+        "s": 18.283,
+        "angle": 85.49,
+        "dist": 67.37,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81215,
+        "s": 18.317,
+        "angle": 85.56,
+        "dist": 67.195,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81218,
+        "s": 18.367,
+        "angle": 85.66,
+        "dist": 66.933,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81220,
+        "s": 18.4,
+        "angle": 85.73,
+        "dist": 66.758,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81223,
+        "s": 18.45,
+        "angle": 85.83,
+        "dist": 66.496,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81225,
+        "s": 18.483,
+        "angle": 85.9,
+        "dist": 66.321,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81228,
+        "s": 18.533,
+        "angle": 86.01,
+        "dist": 66.059,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81230,
+        "s": 18.567,
+        "angle": 86.08,
+        "dist": 65.885,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81233,
+        "s": 18.617,
+        "angle": 86.18,
+        "dist": 65.623,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81235,
+        "s": 18.65,
+        "angle": 86.26,
+        "dist": 65.449,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81238,
+        "s": 18.7,
+        "angle": 86.36,
+        "dist": 65.187,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81240,
+        "s": 18.733,
+        "angle": 86.44,
+        "dist": 65.013,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81243,
+        "s": 18.783,
+        "angle": 86.55,
+        "dist": 64.752,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81245,
+        "s": 18.817,
+        "angle": 86.62,
+        "dist": 64.578,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81248,
+        "s": 18.867,
+        "angle": 86.73,
+        "dist": 64.317,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81250,
+        "s": 18.9,
+        "angle": 86.81,
+        "dist": 64.144,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81253,
+        "s": 18.95,
+        "angle": 86.92,
+        "dist": 63.883,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81255,
+        "s": 18.983,
+        "angle": 87.0,
+        "dist": 63.71,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81258,
+        "s": 19.033,
+        "angle": 87.15,
+        "dist": 63.535,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81260,
+        "s": 19.067,
+        "angle": 87.28,
+        "dist": 63.477,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81263,
+        "s": 19.117,
+        "angle": 87.53,
+        "dist": 63.463,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 81265,
+        "s": 19.15,
+        "angle": 87.69,
+        "dist": 63.458,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      }
+    ]
+  },
+  "24": {
+    "opponent": 5,
+    "all_frames": 24,
+    "opponent_saw": 18,
+    "spans": [
+      56.31,
+      58.23
+    ],
+    "last": {
+      "tick": 86790,
+      "s": 10.033,
+      "angle": 58.23,
+      "dist": 85.418,
+      "theirs": true,
+      "ours": false,
+      "zoom_fov": 90,
+      "blind": false
+    },
+    "one_second_samples": [
+      {
+        "tick": 86733,
+        "s": 9.083,
+        "angle": 56.04,
+        "dist": 89.54,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86735,
+        "s": 9.117,
+        "angle": 56.07,
+        "dist": 89.327,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86738,
+        "s": 9.167,
+        "angle": 56.12,
+        "dist": 89.008,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86740,
+        "s": 9.2,
+        "angle": 56.15,
+        "dist": 88.795,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86743,
+        "s": 9.25,
+        "angle": 56.21,
+        "dist": 88.471,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86745,
+        "s": 9.283,
+        "angle": 56.25,
+        "dist": 88.254,
+        "theirs": false,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86748,
+        "s": 9.333,
+        "angle": 56.31,
+        "dist": 87.927,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86750,
+        "s": 9.367,
+        "angle": 56.36,
+        "dist": 87.723,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86753,
+        "s": 9.417,
+        "angle": 56.45,
+        "dist": 87.448,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86755,
+        "s": 9.45,
+        "angle": 56.52,
+        "dist": 87.282,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86758,
+        "s": 9.5,
+        "angle": 56.64,
+        "dist": 87.056,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86760,
+        "s": 9.533,
+        "angle": 56.72,
+        "dist": 86.921,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86763,
+        "s": 9.583,
+        "angle": 56.86,
+        "dist": 86.741,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86765,
+        "s": 9.617,
+        "angle": 56.95,
+        "dist": 86.637,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86768,
+        "s": 9.667,
+        "angle": 57.1,
+        "dist": 86.489,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86770,
+        "s": 9.7,
+        "angle": 57.21,
+        "dist": 86.39,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86773,
+        "s": 9.75,
+        "angle": 57.36,
+        "dist": 86.243,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86775,
+        "s": 9.783,
+        "angle": 57.46,
+        "dist": 86.145,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86778,
+        "s": 9.833,
+        "angle": 57.61,
+        "dist": 85.998,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86780,
+        "s": 9.867,
+        "angle": 57.71,
+        "dist": 85.901,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86783,
+        "s": 9.917,
+        "angle": 57.87,
+        "dist": 85.755,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86785,
+        "s": 9.95,
+        "angle": 57.97,
+        "dist": 85.659,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86788,
+        "s": 10.0,
+        "angle": 58.13,
+        "dist": 85.514,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      },
+      {
+        "tick": 86790,
+        "s": 10.033,
+        "angle": 58.23,
+        "dist": 85.418,
+        "theirs": true,
+        "ours": false,
+        "zoom_fov": 90,
+        "blind": false
+      }
+    ]
+  }
+}

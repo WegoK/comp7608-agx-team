@@ -1,0 +1,600 @@
+{
+  "round18_after_plant": {
+    "first_s": 39.65,
+    "origin": [
+      110.4856015161953,
+      42.106414098613946,
+      -0.0018900000949949433
+    ],
+    "last_pos": [
+      110.4856015161953,
+      42.106414098613946,
+      -0.0018900000949949177
+    ],
+    "path": 0.0,
+    "first_dist": 3.903127820947816e-18,
+    "min": 0.0,
+    "max": 9.974659986866641e-17,
+    "last_s": 53.033,
+    "last_dist": 2.949029909160572e-17
+  },
+  "round_20_24_visibility": {
+    "20": {
+      "opponent": 7,
+      "intervals_ours": [
+        {
+          "start": 5.45,
+          "end": 12.733,
+          "count": 176
+        }
+      ],
+      "intervals_theirs": [
+        {
+          "start": 5.45,
+          "end": 12.733,
+          "count": 176
+        }
+      ],
+      "last_seen": {
+        "ours": true,
+        "theirs": true
+      }
+    },
+    "24": {
+      "opponent": 5,
+      "intervals_ours": [],
+      "intervals_theirs": [
+        {
+          "start": 9.333,
+          "end": 10.033,
+          "count": 18
+        }
+      ],
+      "last_seen": {
+        "ours": false,
+        "theirs": true
+      }
+    }
+  },
+  "interaction_events": [
+    {
+      "round": 18,
+      "s": 52.35,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.35,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 20.8224384934771
+    },
+    {
+      "round": 18,
+      "s": 52.35,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 24.06840222609192
+    },
+    {
+      "round": 18,
+      "s": 52.45,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.45,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 19.44272217211183
+    },
+    {
+      "round": 18,
+      "s": 52.45,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 24.067090575112047
+    },
+    {
+      "round": 18,
+      "s": 52.55,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.55,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 19.4462265889879
+    },
+    {
+      "round": 18,
+      "s": 52.55,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 24.888522551132894
+    },
+    {
+      "round": 18,
+      "s": 52.65,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.75,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.85,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.85,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 19.444573908317203
+    },
+    {
+      "round": 18,
+      "s": 52.95,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 52.95,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 20.82899694554071
+    },
+    {
+      "round": 18,
+      "s": 53.05,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 18,
+      "s": 53.05,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 0.015041891565253707
+    },
+    {
+      "round": 18,
+      "s": 53.05,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 24.862772717906264
+    },
+    {
+      "round": 18,
+      "s": 53.05,
+      "type": "kill",
+      "target": 4,
+      "killer": 7
+    },
+    {
+      "round": 20,
+      "s": 5.5,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 5.6,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 5.7,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 5.8,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 5.8,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 18.124452264595405
+    },
+    {
+      "round": 20,
+      "s": 5.9,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.0,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.1,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.2,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.3,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.3,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 23.75055710779909
+    },
+    {
+      "round": 20,
+      "s": 6.4,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.5,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.5,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 18.125115222551138
+    },
+    {
+      "round": 20,
+      "s": 6.6,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.7,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.8,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 6.9,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.0,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.1,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.2,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.2,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 19.413629018709617
+    },
+    {
+      "round": 20,
+      "s": 7.3,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.4,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.5,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.6,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.7,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.7,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 23.753688475162196
+    },
+    {
+      "round": 20,
+      "s": 7.8,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 7.9,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 8.0,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 8.1,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 8.2,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 8.3,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 8.4,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 10.95,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 10.95,
+      "type": "hit",
+      "player": 4,
+      "target": 7,
+      "hp_damage": 23.751394666914955
+    },
+    {
+      "round": 20,
+      "s": 11.05,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.15,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.25,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.35,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.45,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.55,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.65,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.75,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.85,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.85,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 18.117099789808595
+    },
+    {
+      "round": 20,
+      "s": 11.95,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 11.95,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 18.118829383068398
+    },
+    {
+      "round": 20,
+      "s": 12.05,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.15,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.25,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.35,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.45,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.55,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.65,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.75,
+      "type": "fire",
+      "player": 4
+    },
+    {
+      "round": 20,
+      "s": 12.75,
+      "type": "hit",
+      "player": 7,
+      "target": 4,
+      "hp_damage": 8.100874321266843
+    },
+    {
+      "round": 20,
+      "s": 12.75,
+      "type": "kill",
+      "target": 4,
+      "killer": 7
+    },
+    {
+      "round": 24,
+      "s": 9.75,
+      "type": "hit",
+      "player": 5,
+      "target": 4,
+      "hp_damage": 17.500562026829925
+    },
+    {
+      "round": 24,
+      "s": 9.95,
+      "type": "hit",
+      "player": 5,
+      "target": 4,
+      "hp_damage": 17.538351913771017
+    },
+    {
+      "round": 24,
+      "s": 10.05,
+      "type": "hit",
+      "player": 5,
+      "target": 4,
+      "hp_damage": 64.96108605939907
+    },
+    {
+      "round": 24,
+      "s": 10.05,
+      "type": "kill",
+      "target": 4,
+      "killer": 5
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "match_id": "9e9886ae-18c3-4adc-90de-f6dae52a5ab1",
+  "competition_id": "2a97f94f-816a-52b7-b4b8-5925db160245",
+  "finished_at": "2026-12-01T14:27:14.557185+00:00",
+  "finished_cn": "2026-12-01T22:27:14.557185+08:00",
+  "map": "molo-r3-v54",
+  "mode": "ranked",
+  "rated": true,
+  "seat": 4,
+  "version_number": null,
+  "rating_change": {
+    "before": 1283.494,
+    "after": 1287.389,
+    "delta": 3.894999999999982
+  },
+  "score": [
+    12,
+    12
+  ],
+  "seat_scores": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "rank": 0,
+  "wego": {
+    "seat": 4,
+    "name": "Wego",
+    "team": 0,
+    "kills": 18,
+    "deaths": 21,
+    "assists": 0,
+    "plants": 1,
+    "defuses": 0,
+    "plant_starts": 1,
+    "defuse_starts": 0
+  },
+  "opponent_leaders": [
+    {
+      "seat": 5,
+      "name": "全球赛车水平下降千倍，而我保持不变(热播中)",
+      "team": 1,
+      "kills": 26,
+      "deaths": 16,
+      "assists": 0,
+      "plants": 1,
+      "defuses": 0,
+      "plant_starts": 1,
+      "defuse_starts": 0
+    }
+  ],
+  "side_score": {
+    "T": {
+      "w": 3,
+      "l": 9,
+      "n": 12
+    },
+    "CT": {
+      "w": 9,
+      "l": 3,
+      "n": 12
+    }
+  }
+}
