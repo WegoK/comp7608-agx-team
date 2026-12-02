@@ -1,0 +1,28 @@
+{
+  "baseline": "da1bb61e97f1e979f933c6bada217942c3d2cdf4",
+  "guards": {
+    "wet_opening_cases": 4,
+    "unchanged_cases": [
+      "below_wet_threshold",
+      "qualifying",
+      "later_lap",
+      "after_release",
+      "highland",
+      "parkland",
+      "pit",
+      "below_cap"
+    ]
+  },
+  "observations": [
+    {
+      "match_id": "efc468c6-cbdf-4284-9723-54ed553ebd2d",
+      "observations": 21009,
+      "changed_actions": 0
+    },
+    {
+      "match_id": "0853449c-127a-44cc-8061-26e9e88f20d1",
+      "observations": 20832,
+      "changed_actions": 0
+    }
+  ]
+}
