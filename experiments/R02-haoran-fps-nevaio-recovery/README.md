@@ -23,3 +23,9 @@
 ## 上传包
 
 源码 `e5019af595611dec26ac21a79b7aa871b716df06`，包指纹 `9335ca2f7394c5fc0c13f369831b160ea7e48ce9dac6e0c31c874cb6b8e3d1ba`，[ZIP](../../releases/personal/haoran/fps/e5019af59561/fps-e5019af59561.zip)。清洁LF检出按要求运行 `python3 scripts/check.py` 与 `python3 scripts/package.py fps` 均通过；ZIP三文件逐字节匹配源码提交、CRC通过，包中执行15项导航/16项瞄准/19项购买保护及800组预算检查。包代码哈希与完整日志检查代码一致。基础检查不是官方游戏环境测试。平台验证/激活/新实战仍未执行。
+
+## 2026-12-03 平台回执与回放
+
+已核对 v7 已通过平台验证并生效，页面显示于 2026/12/2 23:58:45 上传，指纹 `9335ca2f7394` 与归档 ZIP 匹配。见[回执摘要](platform-receipt.json)。
+
+最新回放 [3fee3430](https://agx.cool/#/matches/3fee3430-f8ad-4adb-a443-97d755c1430a) 为 Borgo（borgo-r3-v54），比分 12:12，本人 5 号席位，22 击杀、15 阵亡。本场地图无法验证本候选的 Nevaio 防守导航恢复；本人训练日志未成功取得，也未核实该局冻结包。本轮未重复提交或改策略。
