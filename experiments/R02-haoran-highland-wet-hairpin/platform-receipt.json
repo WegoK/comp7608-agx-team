@@ -1,0 +1,11 @@
+{
+  "observed_on_beijing": "2026-12-03",
+  "agx_version": "v10",
+  "displayed_upload_time": "2026/12/3 00:48:14",
+  "sha256_prefix": "ce5f2ce19efa",
+  "git_sha": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+  "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
+  "platform_validation": "passed",
+  "competition_activation": "active_observed",
+  "match_frozen_version_verified": false
+}

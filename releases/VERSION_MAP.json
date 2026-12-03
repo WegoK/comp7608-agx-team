@@ -12,8 +12,8 @@
       "name": "codex/haoran-racing",
       "game": "Racing",
       "current_game_source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
-      "current_source_status": "highland_wet_hairpin_candidate_not_uploaded",
-      "latest_verified_platform_source_commit": "80fe521dcf84817eca6adcb4af036175737aef8b"
+      "current_source_status": "agx_v10_active",
+      "latest_verified_platform_source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -540,6 +540,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v10",
+      "source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+      "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
+      "zip_path": "releases/personal/haoran/racing/43e578a8c1b8/racing-43e578a8c1b8.zip",
+      "manifest_path": "releases/personal/haoran/racing/43e578a8c1b8/racing-43e578a8c1b8.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-highland-wet-hairpin/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "ce5f2ce19efa",
+      "displayed_upload_timestamp": "2026/12/3 00:48:14",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -581,9 +601,9 @@
       "development_name": "Highland湿地后续圈发夹弯转向",
       "source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
       "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
-      "platform_version": null,
-      "platform_validation": "not_run",
-      "competition_activation": "not_run"
+      "platform_version": "v10",
+      "platform_validation": "passed",
+      "competition_activation": "active"
     }
   ]
 }

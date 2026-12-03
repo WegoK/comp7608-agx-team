@@ -19,3 +19,9 @@
 ## 上传包
 
 源码 `43e578a8c1b8ae88e00fe08187f7c5a79259b911`，指纹 `ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347`，[ZIP](../../releases/personal/haoran/racing/43e578a8c1b8/racing-43e578a8c1b8.zip)。清洁LF检出运行规定的 `python3 scripts/check.py` 和 `python3 scripts/package.py racing` 通过；ZIP五文件CRC与逐字节源码核验通过；直接执行包中预瞄策略的7项发夹弯与12项v9保护检查通过。预瞄代码哈希匹配完整历史输入检查版本。基础检查不等于官方游戏环境测试；平台验证/激活/新候选实战仍未执行。
+
+## 2026-12-03 平台回执与回放
+
+已核对 v10 已通过平台验证并生效，页面显示于 2026/12/3 00:48:14 上传，指纹 `ce5f2ce19efa` 与归档 ZIP 匹配。见[回执摘要](platform-receipt.json)。
+
+比赛面板最新显示 Crossover [cfb6d73a](https://agx.cool/#/matches/cfb6d73a-dbc7-42d4-90c7-381a22a1165b) 第 7 名。公开记录中正赛天气事件湿度 0.800069–0.999972。按完整公开车辆配置唯一匹配到 1 号车；该车在约 2773 米及 2766 米两次出界，后一次随后因受损退赛（日志 lap=3，零起算）。这是 Crossover，不能用来判断本候选的 Highland 湿地发夹弯改动。重复出界位置是下一轮复盘线索，待本人决策日志确认原因；未核实该局冻结包。本轮未重复提交或改策略。
