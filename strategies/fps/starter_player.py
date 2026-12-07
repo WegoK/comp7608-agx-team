@@ -2,6 +2,9 @@
 import math
 from collections import deque
 
+from dust2_attack import after_plant
+from objectives import known_position
+
 
 def clip(value):
     return max(-1.0, min(1.0, value))
@@ -21,6 +24,8 @@ class Player:
         self.path, self.goal = [], None
         self.round = None
         self.last_position, self.stuck = None, 0
+        self.last_plant = None
+        self.defuse_attempt = None
 
     def load_map(self, row):
         self.sites = row["sites"]
@@ -110,10 +115,10 @@ class Player:
                  or distance(pos, self.last_position) > 0.01)
         self.stuck = 0 if moved else self.stuck + 1
         self.last_position = pos
-        action.update(move_forward=0.75 * math.cos(yaw),
-                      move_right=-0.75 * math.sin(yaw),
+        action.update(move_forward=math.cos(yaw),
+                      move_right=-math.sin(yaw),
                       yaw_rate=clip(yaw / 0.15),
-                      pitch_rate=clip(-m["pitch"] / 0.1), walk=True)
+                      pitch_rate=clip(-m["pitch"] / 0.1), walk=False)
         if self.stuck > 20:
             # A public graph edge may be blocked; try to recover.
             side = 0.7 if (o["match_tick"] // 30) % 2 else -0.7
@@ -144,24 +149,55 @@ class Player:
         pos = [m["x"], m["y"], m["z"]]
         bomb = o["bomb"]
         index = (o["round_index"] + o["seat"] % 2) % len(self.sites)
-        site = self.sites[index]
+        site = getattr(self, "pickup_site", None) or getattr(self, "molo_site", None) or self.sites[index]
         goal = list(site["center"])
         planted = bomb["state"] == "planted"
-        if planted and bomb.get("position"):
-            goal = list(bomb["position"])
+        position = known_position(bomb)
+        retake = o["side"] == "defend" and planted
+        defuse_range = 2.8
+        if not planted:
+            self.last_plant = None
+            self.defuse_attempt = None
+        elif retake:
+            # A planted bomb stays put. Only retain a position seen by this seat.
+            key = (o.get("map_id"), o["round_index"], o["seat"], bomb.get("fuse_end_tick"))
+            if self.last_plant is not None and self.last_plant[0] != key:
+                self.last_plant = self.defuse_attempt = None
+            if position is not None:
+                self.last_plant = (key, tuple(position))
+            elif self.last_plant is not None and self.last_plant[0] == key:
+                position = self.last_plant[1]
+        if planted and position is not None:
+            goal = list(position)
         if (o["side"] == "defend" and planted
-                and bomb.get("position")
-                and distance(pos, goal) < 2.0):
-            return dict(action, use="defuse")
+                and position is not None
+                and distance(pos, goal) < defuse_range):
+            # Some observations omit progress. Hold for braking plus a full
+            # interaction before retrying an unreachable point from closer up.
+            tick = o["match_tick"]
+            attempt = self.defuse_attempt
+            hold_ticks = (300 if m.get("has_kit") else 600) + 60
+            if (attempt is None or attempt[0] != key
+                    or distance(pos, attempt[2]) >= 0.5
+                    or tick - attempt[1] >= hold_ticks + 75):
+                self.defuse_attempt = (key, tick, pos)
+            if bomb.get("defuse_progress") or tick - self.defuse_attempt[1] < hold_ticks:
+                return dict(action, use="defuse")
         radius = site["radius"] * 0.5
         at_site = distance(pos, site["center"]) < radius
         if m["carrying_bomb"] and at_site:
             return dict(action, use="plant")
         if o["visible"] and not m["blind_ticks"]:
             return self.combat(o, action, gun)
+        if o["side"] == "attack" and planted and o.get("map_id") == "dust2-cs2-v54":
+            hold_action = after_plant(self, o, action)
+            if hold_action is not None:
+                return hold_action
         if (o["side"] == "attack" and planted
                 and distance(pos, goal) < 8):
-            return dict(action, yaw_rate=0.15, walk=True)
+            # The site controller may take over navigation later in this callback.
+            # Without a fresh task, keep the current camera bearing.
+            return dict(action, walk=False)
         return self.move(o, goal, action)
 
 
