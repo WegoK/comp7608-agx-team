@@ -1,0 +1,147 @@
+{
+  "baseline": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
+  "controlled_checks": [
+    "eligible",
+    "dry",
+    "launch_time",
+    "launch_distance",
+    "front_slide",
+    "rear_slide",
+    "forward_gap",
+    "occupied_corridor",
+    "catchable",
+    "approach_opportunity",
+    "unsafe_merge",
+    "slow_merge",
+    "speed_tolerance",
+    "nonpass",
+    "later_lap_original"
+  ],
+  "recorded_input_comparisons": [
+    {
+      "match_id": "c763745f-c393-420e-8859-ba30e61fd2e0",
+      "rows": 16582,
+      "affected": 1998,
+      "changed_by_lap": {
+        "0": 1827,
+        "1": 171
+      },
+      "wet_first_lap_aborts": 14,
+      "affected_fields": {
+        "throttle": 1090,
+        "steer": 1927,
+        "ers_mode": 465,
+        "brake": 769
+      },
+      "examples": [
+        {
+          "time_s": 1294.5833,
+          "station_m": 696.604,
+          "old_target_gap_m": 70.958,
+          "old_goal_m": 1.0403322589091109,
+          "new_goal_m": 0.0,
+          "old_speed_target": 56.57373431700923,
+          "new_speed_target": 56.573915052095224
+        },
+        {
+          "time_s": 1296.7833,
+          "station_m": 829.19,
+          "old_target_gap_m": null,
+          "old_goal_m": 0.0,
+          "new_goal_m": 0.0,
+          "old_speed_target": 94.18051731469697,
+          "new_speed_target": 94.18051731469697
+        },
+        {
+          "time_s": 1298.9833,
+          "station_m": 957.683,
+          "old_target_gap_m": 65.156,
+          "old_goal_m": -1.5896188055794593,
+          "new_goal_m": 0.0,
+          "old_speed_target": 39.67034730102099,
+          "new_speed_target": 38.53115097815182
+        },
+        {
+          "time_s": 1312.5833,
+          "station_m": 1184.07,
+          "old_target_gap_m": 61.175,
+          "old_goal_m": -1.5896188055794593,
+          "new_goal_m": 0.0,
+          "old_speed_target": 31.226854255596653,
+          "new_speed_target": 31.226854255596653
+        },
+        {
+          "time_s": 1316.9833,
+          "station_m": 1381.335,
+          "old_target_gap_m": 76.49,
+          "old_goal_m": -1.5896188055794593,
+          "new_goal_m": 0.0,
+          "old_speed_target": 48.73423874676552,
+          "new_speed_target": 41.940832181117656
+        },
+        {
+          "time_s": 1321.1833,
+          "station_m": 1613.772,
+          "old_target_gap_m": null,
+          "old_goal_m": 0.0,
+          "new_goal_m": 0.0,
+          "old_speed_target": 56.71278687953883,
+          "new_speed_target": 56.71278687953883
+        },
+        {
+          "time_s": 1372.7833,
+          "station_m": 3219.521,
+          "old_target_gap_m": 62.547,
+          "old_goal_m": 2.4966361199510905,
+          "new_goal_m": 0.0,
+          "old_speed_target": 54.841878346914754,
+          "new_speed_target": 54.841878346914754
+        },
+        {
+          "time_s": 1381.5833,
+          "station_m": 3785.167,
+          "old_target_gap_m": 60.826,
+          "old_goal_m": 2.9134088890643395,
+          "new_goal_m": 0.0,
+          "old_speed_target": 58.15639656666938,
+          "new_speed_target": 60.0204540402033
+        }
+      ]
+    },
+    {
+      "match_id": "0853449c-127a-44cc-8061-26e9e88f20d1",
+      "rows": 20832,
+      "affected": 676,
+      "changed_by_lap": {
+        "0": 676
+      },
+      "wet_first_lap_aborts": 1,
+      "affected_fields": {
+        "throttle": 320,
+        "brake": 228,
+        "steer": 625,
+        "ers_mode": 224
+      },
+      "examples": [
+        {
+          "time_s": 1386.0333,
+          "station_m": 755.22,
+          "old_target_gap_m": 82.299,
+          "old_goal_m": 2.195229000494187,
+          "new_goal_m": 0.0,
+          "old_speed_target": 42.041540271431344,
+          "new_speed_target": 49.71852724312032
+        }
+      ]
+    },
+    {
+      "match_id": "efc468c6-cbdf-4284-9723-54ed553ebd2d",
+      "rows": 21009,
+      "affected": 0,
+      "changed_by_lap": {},
+      "wet_first_lap_aborts": 0,
+      "affected_fields": {},
+      "examples": []
+    }
+  ]
+}

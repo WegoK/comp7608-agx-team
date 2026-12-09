@@ -886,13 +886,20 @@ class Driver:
             # Preserve an occupied/alongside commitment. Far behind, return to
             # the best line when the leader has escaped our six-second attack
             # horizon; waiting twelve seconds off-line only widens the gap.
-            if (c['lap'] >= 1 and self.mode == 'PASS' and marked['gap_m'] > 60 and not self.committed_close(marked)
-                    and self.catch_window(marked) is None and not self.approach_conflict(marked) and not pursuit_lease
-                    and self.path_value(0.)[2] < 10):
-                self.target_car,self.goal,self.mode=None,0.,'DRAFT'
-                self.cooldown=o['tick']+120
-                self.diagnostic['unreachable_attack_aborted']=True
-                return
+            wet_opening_settled = (self.wet >= .5 and o['tick']-self.launch_tick >= 600
+                                   and self.s-self.launch_distance >= 300.
+                                   and not c['front_sliding'] and not c['rear_sliding'])
+            if ((c['lap'] >= 1 or wet_opening_settled)
+                    and self.mode == 'PASS' and marked['gap_m'] > 60 and not self.committed_close(marked)
+                    and self.catch_window(marked) is None and not self.approach_conflict(marked) and not pursuit_lease):
+                centre_cap, _, centre_risk = self.path_value(0.)
+                # On lap one the field is still compact. Don't merge back
+                # into a materially slower corridor just to abandon a pass.
+                if centre_risk < 10 and (c['lap'] >= 1 or centre_cap >= self.path_value(self.goal)[0] - .5):
+                    self.target_car,self.goal,self.mode=None,0.,'DRAFT'
+                    self.cooldown=o['tick']+120
+                    self.diagnostic['unreachable_attack_aborted']=True
+                    return
             if marked['gap_m'] < self.pass_gap-2:
                 self.pass_gap, self.pass_progress_tick = marked['gap_m'], o['tick']
             stalled = o['tick']-self.pass_progress_tick > 12*60 and abs(marked['gap_m']) >= 12
