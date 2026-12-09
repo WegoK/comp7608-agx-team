@@ -157,8 +157,15 @@ class Candidate(NavigationMixin, Player):
         if self.retake_site is None:
             self.retake_site = min(range(len(self.sites)),
                                     key=lambda i: self.retake_site_cost(pos, i))
-        goal = list(self.sites[self.retake_site]["center"])
-        if math.dist(pos, goal) > 1.0:
+        site = self.sites[self.retake_site]
+        goal = list(site["center"])
+        # Begin the Nevaio scan on the inner floor of the site, even if the
+        # last metre to its exact centre is occupied by another avatar.
+        near_centre = math.dist(pos, goal) <= 1.0
+        inside_floor = (self.map_id == NEVAIO and me["grounded"]
+                        and abs(pos[2] - goal[2]) <= 0.75
+                        and math.dist(pos[:2], goal[:2]) < min(2.0, site["radius"] * 0.5))
+        if not (near_centre or inside_floor):
             self.reset_scan()
             return goal, None
 
