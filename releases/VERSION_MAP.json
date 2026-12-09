@@ -6,9 +6,9 @@
     {
       "name": "codex/haoran-fps",
       "game": "FPS",
-      "current_game_source_commit": "b054daedeb18a45b63d75697f887634f716822ef",
-      "current_source_status": "agx_v8_active",
-      "latest_verified_platform_source_commit": "b054daedeb18a45b63d75697f887634f716822ef"
+      "current_game_source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3",
+      "current_source_status": "agx_v10_active",
+      "latest_verified_platform_source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3"
     },
     {
       "name": "codex/haoran-racing",
@@ -520,6 +520,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "FPS",
+      "agx_version": "v10",
+      "source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3",
+      "zip_sha256": "c79333f9bdf22d9d8538f0fda22c55eb837e79a726f4df7a90351100d17efdb0",
+      "zip_path": "releases/personal/haoran/fps/78a272f52ee5/fps-78a272f52ee5.zip",
+      "manifest_path": "releases/personal/haoran/fps/78a272f52ee5/fps-78a272f52ee5.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-nevaio-inner-site/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "c79333f9bdf2",
+      "displayed_upload_timestamp": "2026-12-09 22:52:11",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -589,6 +609,15 @@
       "source_commit": "b054daedeb18a45b63d75697f887634f716822ef",
       "zip_sha256": "e4f00f93f1b867f0a84a7e27848492ad5cb8c7781f97f0419fad7098cd42977d",
       "platform_version": "v8",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "FPS",
+      "development_name": "Nevaio 从点内启动回防搜索",
+      "source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3",
+      "zip_sha256": "c79333f9bdf22d9d8538f0fda22c55eb837e79a726f4df7a90351100d17efdb0",
+      "platform_version": "v10",
       "platform_validation": "passed",
       "competition_activation": "active"
     }

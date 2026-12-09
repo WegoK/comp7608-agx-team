@@ -227,3 +227,7 @@ Dust2 本队10:13失利，个人10杀15死、公开事件生命伤害1052.406。
 ### 2026-12-09 · FPS Nevaio 按导航路线选择回防点
 
 AGX v8 校验通过并生效。已在本地用固定观察和受控用例验证改动范围，正式比赛效果待记录。见 [实验和平台回执](../experiments/R02-haoran-nevaio-retake-route/README.md)。
+
+### 2026-12-09 · FPS Nevaio 从点内启动回防搜索
+
+AGX v10 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-nevaio-inner-site/README.md)。
