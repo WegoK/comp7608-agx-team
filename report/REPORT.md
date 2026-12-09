@@ -231,3 +231,7 @@ AGX v8 校验通过并生效。已在本地用固定观察和受控用例验证�
 ### 2026-12-09 · FPS Nevaio 从点内启动回防搜索
 
 AGX v10 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-nevaio-inner-site/README.md)。
+
+### 2026-12-10 · FPS v10 首场计分
+
+Nevaio 12:12。同一组实战观察上，v10 在第 22 回合比 v8 提前 5.5 秒开始扫视。[首场复盘](../experiments/R02-haoran-nevaio-inner-site/review-20261210-82131254.md)

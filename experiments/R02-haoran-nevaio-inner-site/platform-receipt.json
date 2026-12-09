@@ -5,7 +5,15 @@
   "displayed_hash_prefix": "c79333f9bdf2",
   "platform_validation": "passed",
   "competition_activation": "active_observed",
-  "first_scored_match": null,
+  "first_scored_match": {
+    "match_id": "82131254-19a1-4020-adce-93752eb518f7",
+    "displayed_time_beijing": "2026-12-10 00:20",
+    "verified_frozen_version_id": "1abf2e8d-a8f6-46a1-8118-eb9d032d0c71",
+    "evidence": "experiments/R02-haoran-nevaio-inner-site/match-82131254.json",
+    "team_rounds": 12,
+    "opponent_rounds": 12,
+    "outcome": "draw"
+  },
   "previous_strategy_version": "v8",
   "git_sha": "78a272f52ee56c26559f85958be00faebab0b7b3",
   "zip_sha256": "c79333f9bdf22d9d8538f0fda22c55eb837e79a726f4df7a90351100d17efdb0",

@@ -11,5 +11,13 @@
   "competition_activation": "active",
   "platform_version": "v10",
   "displayed_upload_timestamp_beijing": "2026-12-09 22:52:11",
-  "first_scored_match": null
+  "first_scored_match": {
+    "match_id": "82131254-19a1-4020-adce-93752eb518f7",
+    "displayed_time_beijing": "2026-12-10 00:20",
+    "verified_frozen_version_id": "1abf2e8d-a8f6-46a1-8118-eb9d032d0c71",
+    "evidence": "experiments/R02-haoran-nevaio-inner-site/match-82131254.json",
+    "team_rounds": 12,
+    "opponent_rounds": 12,
+    "outcome": "draw"
+  }
 }

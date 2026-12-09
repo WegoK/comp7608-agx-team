@@ -531,7 +531,7 @@
       "zip_path": "releases/personal/haoran/fps/78a272f52ee5/fps-78a272f52ee5.zip",
       "manifest_path": "releases/personal/haoran/fps/78a272f52ee5/fps-78a272f52ee5.json",
       "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
-      "verified_frozen_version_id": null,
+      "verified_frozen_version_id": "1abf2e8d-a8f6-46a1-8118-eb9d032d0c71",
       "evidence": [
         "experiments/R02-haoran-nevaio-inner-site/platform-receipt.json"
       ],
