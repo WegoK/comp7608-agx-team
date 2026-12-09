@@ -1,0 +1,42 @@
+{
+  "baseline": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
+  "guards": {
+    "wetness_cases": 3,
+    "preserved_vetoes": [
+      "time",
+      "distance",
+      "speed",
+      "qualifying",
+      "pit",
+      "status",
+      "defending",
+      "hot",
+      "empty",
+      "aid_available",
+      "override_available",
+      "front_sliding",
+      "rear_sliding",
+      "yield",
+      "braking",
+      "queue"
+    ]
+  },
+  "history": [
+    {
+      "match_id": "0853449c-127a-44cc-8061-26e9e88f20d1",
+      "rows": 20832,
+      "wet_first_lap": 3876,
+      "changed_actions": 1315,
+      "lower_ers_requests": 772,
+      "higher_ers_requests": 543
+    },
+    {
+      "match_id": "efc468c6-cbdf-4284-9723-54ed553ebd2d",
+      "rows": 21009,
+      "wet_first_lap": 0,
+      "changed_actions": 0,
+      "lower_ers_requests": 0,
+      "higher_ers_requests": 0
+    }
+  ]
+}

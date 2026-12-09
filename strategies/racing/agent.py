@@ -1357,13 +1357,13 @@ class Driver:
         return True
 
     def energy_budget_active(self, yielding, guard_braking):
-        """Use the straight budget after a protected low-wetness launch.
+        """Use the straight budget after a protected launch in any weather.
 
         Preserve the first ten seconds and 300m, then share the existing
         first-lap energy across later straights. Later-lap rules are unchanged.
         """
         c = self.c
-        first_lap_ready = (c['lap'] == 0 and c['status'] == 'racing' and self.wet < .5
+        first_lap_ready = (c['lap'] == 0 and c['status'] == 'racing'
                            and self.o['tick']-self.launch_tick >= 600
                            and self.s-self.launch_distance >= 300. and self.v >= 20.)
         return bool(self.energy_windows and self.o['phase'] == 'race' and (c['lap'] >= 1 or first_lap_ready)
