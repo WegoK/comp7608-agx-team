@@ -7,8 +7,9 @@ from waypoint_nav import NavigationMixin
 
 
 DUST2 = "dust2-cs2-v54"
+NEVAIO = "nevaio-r3-v54"
 # Nevaio defenders also need bounded stall recovery at crowded spawn anchors.
-NAVIGATION_MAPS = {DUST2, "mirage-cs2-v54", "nevaio-r3-v54"}
+NAVIGATION_MAPS = {DUST2, "mirage-cs2-v54", NEVAIO}
 AIM_HOLD_TICKS = 18  # 0.3 seconds; last-seen position is never a firing permit.
 # Public map coordinates, in platform metres. A uses the ground beside the car.
 CAR_GROUND = (151.8827, 145.0278, 20.1524)
@@ -127,6 +128,16 @@ class Candidate(NavigationMixin, Player):
     def reset_scan(self):
         self.scan_start = self.scan_tick = None
 
+    def retake_site_cost(self, pos, site):
+        goal = self.sites[site]["center"]
+        if self.map_id != NEVAIO:
+            return (False, math.dist(pos, goal), site)
+        # Use the same directed public graph as normal movement. A one-point
+        # path is the starter's direct fallback when the graph has no route.
+        path = self.route(pos, goal)
+        length = sum(math.dist(a, b) for a, b in zip([pos, *path], path))
+        return (len(path) == 1, length, site)
+
     def search_planted_bomb(self, obs, action):
         """Inspect public sites while the planted bomb position is unknown.
 
@@ -145,7 +156,7 @@ class Candidate(NavigationMixin, Player):
         pos = (me["x"], me["y"], me["z"])
         if self.retake_site is None:
             self.retake_site = min(range(len(self.sites)),
-                                   key=lambda i: math.dist(pos, self.sites[i]["center"]))
+                                    key=lambda i: self.retake_site_cost(pos, i))
         goal = list(self.sites[self.retake_site]["center"])
         if math.dist(pos, goal) > 1.0:
             self.reset_scan()
@@ -166,7 +177,7 @@ class Candidate(NavigationMixin, Player):
                     self.retake_searched.clear()
                     remaining = set(range(len(self.sites))) - {self.retake_site}
                 self.retake_site = min(remaining or {self.retake_site},
-                                       key=lambda i: (math.dist(pos, self.sites[i]["center"]), i))
+                                        key=lambda i: self.retake_site_cost(pos, i))
                 self.reset_scan()
                 self.path, self.goal = [], None
                 self.last_position, self.stuck = None, 0
