@@ -237,3 +237,7 @@ Crossover候选固定源码`9c58b2da29a7d90949ece7aadfc2413301e7929f`、ZIP SHA2
 ### 2026-12-09 · Racing 湿地 Parkland 首圈电量预算
 
 AGX v11 校验通过并生效。已在本地用固定观察和受控用例验证改动范围，正式比赛效果待记录。见 [实验和平台回执](../experiments/R02-haoran-parkland-wet-energy/README.md)。
+
+### 2026-12-09 · Racing Parkland 湿地排位减少过早制动
+
+AGX v12 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-parkland-wet-qualifying/README.md)。

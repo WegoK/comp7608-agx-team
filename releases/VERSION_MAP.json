@@ -11,9 +11,9 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d",
-      "current_source_status": "agx_v11_active",
-      "latest_verified_platform_source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d"
+      "current_game_source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
+      "current_source_status": "agx_v12_active",
+      "latest_verified_platform_source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -580,6 +580,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v12",
+      "source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
+      "zip_sha256": "3ea5d039c32f34d44a9bbcccc696a2a2a2d92ecd800ca3573d10a0e03c05372c",
+      "zip_path": "releases/personal/haoran/racing/b1298bd1afbd/racing-b1298bd1afbd.zip",
+      "manifest_path": "releases/personal/haoran/racing/b1298bd1afbd/racing-b1298bd1afbd.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-parkland-wet-qualifying/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "3ea5d039c32f",
+      "displayed_upload_timestamp": "2026-12-09 23:04:05",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -631,6 +651,15 @@
       "source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d",
       "zip_sha256": "4c87d61c461dcb271dbca3d6223d78b0b8de7ff5eef4eb719ba201420f84682e",
       "platform_version": "v11",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "Racing",
+      "development_name": "Parkland 湿地排位减少过早制动",
+      "source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
+      "zip_sha256": "3ea5d039c32f34d44a9bbcccc696a2a2a2d92ecd800ca3573d10a0e03c05372c",
+      "platform_version": "v12",
       "platform_validation": "passed",
       "competition_activation": "active"
     }
