@@ -1082,6 +1082,8 @@ class Driver:
         # capped target; the same arrival checks and safety vetoes still apply.
         wet_recovery = (self.wet >= .5 and self.mode in ('LINE', 'DRAFT')
                         and original < 0 and target > self.v+.5)
+        qualifying_recovery = (self.o['phase'] == 'qualifying' and wet_recovery
+                               and self.mode == 'LINE' and self.v >= 20.)
         launch = (self.o['phase'] == 'race' and c['lap'] == 0 and launch_goal is not None
                   and 0 <= self.o['tick']-self.launch_tick <= 480
                   and 0 <= self.s-self.launch_distance <= 100. and self.v < 20.
@@ -1089,7 +1091,8 @@ class Driver:
                   and target > self.v+.5 and abs(c['heading_error']) <= .08
                   and max(abs(row[1]) for row in self.o['preview']['rows'][:4]) < .002)
         actual_goal = launch_goal if launch else self.goal
-        if (self.o['phase'] != 'race' or (c['lap'] < 1 and not launch) or not self.gg_active
+        race_rollout = self.o['phase'] == 'race' and (c['lap'] >= 1 or launch)
+        if (not (race_rollout or qualifying_recovery) or not self.gg_active
                 or c['pit_state'] or yielding or guard_braking or self.mode == 'DEFEND'
                 or c['front_sliding'] or c['rear_sliding']
                 or abs(actual_goal-self.offset) > .25
@@ -1112,6 +1115,12 @@ class Driver:
             if not feasible(original):
                 return original
             low,high=original,min(40.,original*1.35)
+        elif qualifying_recovery:
+            # In a wet qualifying lap, cancel premature braking only as far
+            # as coasting. A lower cap ahead can still require deceleration.
+            if not feasible(original):
+                return original
+            low, high = original, 0.
         else:
             low,high=-70.,40.
             if not feasible(low):
@@ -1126,6 +1135,8 @@ class Driver:
             self.diagnostic['launch_response'] = True
         if wet_recovery and not (self.mode == 'PASS' or self.chasing):
             self.diagnostic['wet_reference_recovery'] = True
+        if qualifying_recovery and low > original+1e-8:
+            self.diagnostic['wet_qualifying_coast'] = True
         return low
 
     def straight_attack(self, acceleration, target, speed_at, yielding, guard_braking):
