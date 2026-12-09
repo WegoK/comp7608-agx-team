@@ -1,0 +1,17 @@
+{
+  "game": "Racing",
+  "agx_version": "v13",
+  "displayed_upload_time_beijing": "2026-12-10 00:44:47",
+  "displayed_hash_prefix": "5adf81ed4509",
+  "platform_validation": "passed",
+  "competition_activation": "active_observed",
+  "first_scored_match": null,
+  "previous_strategy_version": "v12",
+  "git_sha": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+  "zip_sha256": "5adf81ed45091a3e634e92533c2c92da4dbf674d303debc9c7a72c1fdb21ca75",
+  "upload": {
+    "initial_response": "accepted",
+    "retry_action": null,
+    "received_hash_prefix": "5adf81ed4509"
+  }
+}

@@ -245,3 +245,7 @@ AGX v12 校验通过并生效。首场计分结果待记录。见[回放、离�
 ### 2026-12-10 · Racing v12 首场计分
 
 湿地 Parkland 第 8 发车、第 6 完赛。新增排位条件没有触发，同一组观察上的动作与 v11 一致。[首场复盘](../experiments/R02-haoran-parkland-wet-qualifying/review-20261210-c763745f.md)
+
+### 2026-12-10 · Racing 湿地 Parkland 首圈退出不可达超车
+
+AGX v13 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-parkland-wet-first-lap-pass/README.md)。

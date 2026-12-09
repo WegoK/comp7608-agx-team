@@ -1,6 +1,6 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-09",
+  "recorded_on_beijing": "2026-12-10",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
@@ -11,9 +11,9 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
-      "current_source_status": "agx_v12_active",
-      "latest_verified_platform_source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8"
+      "current_game_source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+      "current_source_status": "agx_v13_active",
+      "latest_verified_platform_source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -600,6 +600,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v13",
+      "source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+      "zip_sha256": "5adf81ed45091a3e634e92533c2c92da4dbf674d303debc9c7a72c1fdb21ca75",
+      "zip_path": "releases/personal/haoran/racing/c8406f28258b/racing-c8406f28258b.zip",
+      "manifest_path": "releases/personal/haoran/racing/c8406f28258b/racing-c8406f28258b.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-parkland-wet-first-lap-pass/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "5adf81ed4509",
+      "displayed_upload_timestamp": "2026-12-10 00:44:47",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -660,6 +680,15 @@
       "source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
       "zip_sha256": "3ea5d039c32f34d44a9bbcccc696a2a2a2d92ecd800ca3573d10a0e03c05372c",
       "platform_version": "v12",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "Racing",
+      "development_name": "湿地 Parkland 首圈退出不可达超车",
+      "source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+      "zip_sha256": "5adf81ed45091a3e634e92533c2c92da4dbf674d303debc9c7a72c1fdb21ca75",
+      "platform_version": "v13",
       "platform_validation": "passed",
       "competition_activation": "active"
     }
