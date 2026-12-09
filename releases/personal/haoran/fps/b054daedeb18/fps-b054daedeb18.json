@@ -1,0 +1,15 @@
+{
+  "game": "fps",
+  "git_sha": "b054daedeb18a45b63d75697f887634f716822ef",
+  "zip_sha256": "e4f00f93f1b867f0a84a7e27848492ad5cb8c7781f97f0419fad7098cd42977d",
+  "files": {
+    "agent.py": "943c933be0bf694f3cd0afa90ce1ac6beaf444090515123d23f26afcaf1fa024",
+    "starter_player.py": "9dad56674db9d8292997123220b2dbbdb9d67149481e63b51a564d9f8d1714c7",
+    "waypoint_nav.py": "9a631454fc5965657f4d44566111d2ded4d128e3d960362edf52d187ae257f31"
+  },
+  "platform_validation": "passed",
+  "competition_activation": "active",
+  "platform_version": "v8",
+  "displayed_upload_timestamp_beijing": "2026-12-09 15:37:16",
+  "first_scored_match": null
+}

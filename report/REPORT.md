@@ -223,3 +223,7 @@ Dust2 本队10:13失利，个人10杀15死、公开事件生命伤害1052.406。
 
 
 2026-12-02 FPS：dbfee949完整本人日志确认 e839b6f6efc8 已实战，35401动作全重现、故障0；Nevaio5:13，12杀16死。基于防守出生点滞留，新增单项Nevaio防守导航恢复候选；第10回合远处队友携包不宣称已解决。见 [实验](../experiments/R02-haoran-fps-nevaio-recovery/README.md)。离线动作变化非游戏环境收益，平台验证与新实战待进行。
+
+### 2026-12-09 · FPS Nevaio 按导航路线选择回防点
+
+AGX v8 校验通过并生效。已在本地用固定观察和受控用例验证改动范围，正式比赛效果待记录。见 [实验和平台回执](../experiments/R02-haoran-nevaio-retake-route/README.md)。

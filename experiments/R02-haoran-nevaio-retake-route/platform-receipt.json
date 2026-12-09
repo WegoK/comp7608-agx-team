@@ -1,0 +1,12 @@
+{
+  "game": "FPS",
+  "agx_version": "v8",
+  "displayed_upload_time_beijing": "2026-12-09 15:37:16",
+  "displayed_hash_prefix": "e4f00f93f1b8",
+  "platform_validation": "passed",
+  "competition_activation": "active_observed",
+  "first_scored_match": null,
+  "previous_version": "v7",
+  "git_sha": "b054daedeb18a45b63d75697f887634f716822ef",
+  "zip_sha256": "e4f00f93f1b867f0a84a7e27848492ad5cb8c7781f97f0419fad7098cd42977d"
+}

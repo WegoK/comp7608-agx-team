@@ -1,14 +1,14 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-03",
+  "recorded_on_beijing": "2026-12-09",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
       "name": "codex/haoran-fps",
       "game": "FPS",
-      "current_game_source_commit": "e5019af595611dec26ac21a79b7aa871b716df06",
-      "current_source_status": "agx_v7_active",
-      "latest_verified_platform_source_commit": "e5019af595611dec26ac21a79b7aa871b716df06"
+      "current_game_source_commit": "b054daedeb18a45b63d75697f887634f716822ef",
+      "current_source_status": "agx_v8_active",
+      "latest_verified_platform_source_commit": "b054daedeb18a45b63d75697f887634f716822ef"
     },
     {
       "name": "codex/haoran-racing",
@@ -500,6 +500,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "FPS",
+      "agx_version": "v8",
+      "source_commit": "b054daedeb18a45b63d75697f887634f716822ef",
+      "zip_sha256": "e4f00f93f1b867f0a84a7e27848492ad5cb8c7781f97f0419fad7098cd42977d",
+      "zip_path": "releases/personal/haoran/fps/b054daedeb18/fps-b054daedeb18.zip",
+      "manifest_path": "releases/personal/haoran/fps/b054daedeb18/fps-b054daedeb18.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-nevaio-retake-route/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "e4f00f93f1b8",
+      "displayed_upload_timestamp": "2026/12/9 15:37:16",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -514,7 +534,7 @@
     "capture_timestamp_independently_verified": false,
     "note": "Dashboard v4 screenshot predates or differs from submission history. The later supplied history establishes Racing uploads v1-v5; v4 and v5 have the same hash prefix."
   },
-  "platform_mutations_performed": false,
+  "platform_mutations_performed": true,
   "private_raw_logs_and_toolkit_archived": false,
   "platform_history_screenshots": [
     {
@@ -560,6 +580,15 @@
       "source_commit": "e5019af595611dec26ac21a79b7aa871b716df06",
       "zip_sha256": "9335ca2f7394c5fc0c13f369831b160ea7e48ce9dac6e0c31c874cb6b8e3d1ba",
       "platform_version": "v7",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "FPS",
+      "development_name": "Nevaio 按导航路线选择回防点",
+      "source_commit": "b054daedeb18a45b63d75697f887634f716822ef",
+      "zip_sha256": "e4f00f93f1b867f0a84a7e27848492ad5cb8c7781f97f0419fad7098cd42977d",
+      "platform_version": "v8",
       "platform_validation": "passed",
       "competition_activation": "active"
     }
