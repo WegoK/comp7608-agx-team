@@ -1,6 +1,6 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-03",
+  "recorded_on_beijing": "2026-12-09",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
@@ -11,9 +11,9 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
-      "current_source_status": "agx_v10_active",
-      "latest_verified_platform_source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911"
+      "current_game_source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d",
+      "current_source_status": "agx_v11_active",
+      "latest_verified_platform_source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -560,6 +560,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v11",
+      "source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d",
+      "zip_sha256": "4c87d61c461dcb271dbca3d6223d78b0b8de7ff5eef4eb719ba201420f84682e",
+      "zip_path": "releases/personal/haoran/racing/f3a6ced23c73/racing-f3a6ced23c73.zip",
+      "manifest_path": "releases/personal/haoran/racing/f3a6ced23c73/racing-f3a6ced23c73.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-parkland-wet-energy/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "4c87d61c461d",
+      "displayed_upload_timestamp": "2026/12/9 15:37:16",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -602,6 +622,15 @@
       "source_commit": "43e578a8c1b8ae88e00fe08187f7c5a79259b911",
       "zip_sha256": "ce5f2ce19efa8fcc82913154351296322cc5616d4232ceb39f9f6a18a713f347",
       "platform_version": "v10",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "Racing",
+      "development_name": "湿地 Parkland 首圈电量预算",
+      "source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d",
+      "zip_sha256": "4c87d61c461dcb271dbca3d6223d78b0b8de7ff5eef4eb719ba201420f84682e",
+      "platform_version": "v11",
       "platform_validation": "passed",
       "competition_activation": "active"
     }

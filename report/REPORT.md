@@ -233,3 +233,7 @@ Crossover候选固定源码`9c58b2da29a7d90949ece7aadfc2413301e7929f`、ZIP SHA2
 
 
 2026-12-03 Racing：90f3e165本人日志核实da1bb61包d7e3067a1e7b，在高湿Highland最终第3、4圈738.298s、落后69.858s；27330动作全重现。保留当前v9的Crossover保护，新增湿地后续圈Highland发夹弯5米转向预瞄候选。495条历史转向请求变化，不推算实战收益。见[实验](../experiments/R02-haoran-highland-wet-hairpin/README.md)。
+
+### 2026-12-09 · Racing 湿地 Parkland 首圈电量预算
+
+AGX v11 校验通过并生效。已在本地用固定观察和受控用例验证改动范围，正式比赛效果待记录。见 [实验和平台回执](../experiments/R02-haoran-parkland-wet-energy/README.md)。

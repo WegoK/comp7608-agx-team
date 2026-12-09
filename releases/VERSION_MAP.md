@@ -37,7 +37,7 @@ Racing v4/v5 的平台显示上传时间分别为 11/23 10:36:05 和 10:36:08；
 | 长期分支 | 主要维护目录 | 当前该游戏源码 | 用途 |
 |---|---|---|---|
 | `codex/haoran-fps` | `strategies/fps/` | `e27acc998e08`，个人 FPS v2 | FPS 后续开发、实验和报告 |
-| `codex/haoran-racing` | `strategies/racing/` | `43e578a8c1b8`，Highland 湿地发夹弯 | AGX v10 已生效，指纹 `ce5f2ce19efa` |
+| `codex/haoran-racing` | `strategies/racing/` | `f3a6ced23c73`，湿地 Parkland 首圈电量预算 | AGX v11 已生效，指纹 `4c87d61c461d` |
 
 这两个分支从整理后的最新完整历史开始。Git 分支是**整份仓库**，因此两边都会看到 FPS、Racing 和报告；“两个开发分支”是工作分工，不是把文件拆成两个仓库。新实验主要改对应游戏目录，完成后再按团队审阅约定整合。`main` 保持原来的小组稳定交接状态，本次没有合入策略。
 
@@ -114,3 +114,5 @@ git -c core.autocrlf=false worktree add --detach ../agx-racing-v3 d6268a7f50ad
 2026-12-03：Highland湿地后续圈发夹弯候选源码 `43e578a8c1b8`，指纹 `ce5f2ce19efa`，[ZIP](personal/haoran/racing/43e578a8c1b8/racing-43e578a8c1b8.zip)。基于v9继续开发，未预分配平台v10，平台验证/激活/新实战待进行。
 
 2026-12-03：平台确认 Racing v10（`ce5f2ce19efa`，源码 `43e578a8c1b8`）已验证并生效。见 [实验和回执](../experiments/R02-haoran-highland-wet-hairpin/README.md)。
+
+2026-12-09：Racing v11 已校验并生效。见 [实验和平台回执](../experiments/R02-haoran-parkland-wet-energy/README.md)。

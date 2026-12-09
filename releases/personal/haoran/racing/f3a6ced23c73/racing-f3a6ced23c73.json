@@ -1,0 +1,17 @@
+{
+  "game": "racing",
+  "git_sha": "f3a6ced23c73a261d47e761cd67fd996c661749d",
+  "zip_sha256": "4c87d61c461dcb271dbca3d6223d78b0b8de7ff5eef4eb719ba201420f84682e",
+  "files": {
+    "agent.py": "f6466a7567f2b8e0fa15bd7a3a4d34fd3f46c63ab5a1c5f4e25c1ebf7e7e330a",
+    "design.json": "e18e31487c5322c206dab4ef431556bde0bfc5ccb8d3514a83972ccfcb6faf0e",
+    "preview_driver.py": "49d1f06e1edd08c6421cf051cca4d3f2208d9796a50e6ad2b9a13caf08f84a1a",
+    "weights/mechanics.npz": "af906af36c46fb08c8645db0c674c38e515366d57a84998820262f26ed23e26e",
+    "weights/plan.npz": "417c4730db6132e311438632d98b52cf6d109dc7a4824ccd976fadc763a683ed"
+  },
+  "platform_validation": "passed",
+  "competition_activation": "active",
+  "platform_version": "v11",
+  "displayed_upload_timestamp_beijing": "2026-12-09 15:37:16",
+  "first_scored_match": null
+}

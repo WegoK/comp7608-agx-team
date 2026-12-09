@@ -1,0 +1,12 @@
+{
+  "game": "Racing",
+  "agx_version": "v11",
+  "displayed_upload_time_beijing": "2026-12-09 15:37:16",
+  "displayed_hash_prefix": "4c87d61c461d",
+  "platform_validation": "passed",
+  "competition_activation": "active_observed",
+  "first_scored_match": null,
+  "previous_version": "v10",
+  "git_sha": "f3a6ced23c73a261d47e761cd67fd996c661749d",
+  "zip_sha256": "4c87d61c461dcb271dbca3d6223d78b0b8de7ff5eef4eb719ba201420f84682e"
+}
