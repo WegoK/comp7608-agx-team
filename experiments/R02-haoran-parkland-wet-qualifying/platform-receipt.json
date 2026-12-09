@@ -5,7 +5,14 @@
   "displayed_hash_prefix": "3ea5d039c32f",
   "platform_validation": "passed",
   "competition_activation": "active_observed",
-  "first_scored_match": null,
+  "first_scored_match": {
+    "match_id": "c763745f-c393-420e-8859-ba30e61fd2e0",
+    "displayed_time_beijing": "2026-12-10 00:14",
+    "verified_frozen_version_id": "adcd7757-9d1f-4f69-b039-696ca7f2b40f",
+    "evidence": "experiments/R02-haoran-parkland-wet-qualifying/match-c763745f.json",
+    "finishing_position": 6,
+    "qualifying_position": 8
+  },
   "previous_strategy_version": "v11",
   "git_sha": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
   "zip_sha256": "3ea5d039c32f34d44a9bbcccc696a2a2a2d92ecd800ca3573d10a0e03c05372c",

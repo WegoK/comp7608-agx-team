@@ -1,0 +1,410 @@
+{
+  "schema": "racing-frozen-match-review-v2",
+  "match_id": "c763745f-c393-420e-8859-ba30e61fd2e0",
+  "rules_version": "rsi-racing-4.4",
+  "own_seat_zero_based": 7,
+  "platform_version_id": "adcd7757-9d1f-4f69-b039-696ca7f2b40f",
+  "bundle_sha256": "3ea5d039c32f34d44a9bbcccc696a2a2a2d92ecd800ca3573d10a0e03c05372c",
+  "source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
+  "track": "parkland",
+  "race_start_global_s": 1270.3833,
+  "integrity": {
+    "complete": true,
+    "decision_rows": 16582,
+    "raw_decision_bytes": 56892196,
+    "decision_bytes_sha256": "38d663062e9b9745c9fe4923f1648f620a6661d0a7d82b56b03b9f3a3b8f94a2",
+    "seat_calls": {
+      "7": 16582
+    }
+  },
+  "observed": {
+    "faults": 0,
+    "final_classification": {
+      "seat": 7,
+      "position": 6,
+      "status": "finished",
+      "laps": 3,
+      "total_time_s": 412.874,
+      "gap_to_winner_s": null,
+      "laps_behind": 1,
+      "fastest_lap": {
+        "time_s": 122.009,
+        "lap": 3
+      },
+      "pit_stops": 0,
+      "tyre_stints": [
+        {
+          "compound": "soft",
+          "laps": 3
+        }
+      ],
+      "qualifying_position": 8,
+      "display_points": 8
+    },
+    "match_end_reason": "all_terminal"
+  },
+  "frozen_policy_replay": {
+    "action_agreement": 16582,
+    "tolerance_absolute": 1e-08
+  },
+  "same_observation_previous_control": {
+    "source_commit": "f3a6ced23c73a261d47e761cd67fd996c661749d",
+    "changed_actions": 0,
+    "changed_fields": {},
+    "all_model_caps_identical": true,
+    "examples": [],
+    "scope": "Decision comparison on this version's historical legal observations; NOT a paired full race or simulated outcome."
+  },
+  "phases": {
+    "qualifying": {
+      "rows": 4195,
+      "modes": {
+        "LINE": 4195
+      },
+      "weather_conditions": {
+        "wet": 4195
+      },
+      "wetness_min": 0.900028,
+      "wetness_max": 1.0,
+      "min_tyre_temp_c": 53.59,
+      "max_tyre_wear": 0.05361,
+      "min_fuel_kg": 11.0732,
+      "incremental_cap_reductions_gt_3mps": {
+        "traffic": 181,
+        "following": 0,
+        "stopping_guard": 0,
+        "pit_merge": 0,
+        "pit_entry": 0
+      },
+      "active_guard_braking_calls": 0,
+      "wet_recovery_model_calls": 0,
+      "launch_response_model_calls": 0,
+      "changed_vs_control_calls": 0,
+      "mean_wetness": 0.969964,
+      "mean_speed_mps": 44.364976,
+      "mean_model_caps_mps": {
+        "target": 47.55354,
+        "free": 48.238075,
+        "traffic_cap": 47.560515,
+        "follow_cap": 47.560515,
+        "stopping_cap": 47.560515,
+        "merge_cap": 47.560515,
+        "pit_entry_cap": 47.55354
+      }
+    },
+    "race": {
+      "rows": 12387,
+      "modes": {
+        "DRAFT": 1086,
+        "PASS": 4803,
+        "YIELD": 438,
+        "CLEAR": 19,
+        "RESET_ATTACK": 42,
+        "LINE": 5997,
+        "CLEAR_BOTTLENECK": 2
+      },
+      "weather_conditions": {
+        "wet": 12387
+      },
+      "wetness_min": 0.9,
+      "wetness_max": 1.0,
+      "min_tyre_temp_c": 49.67,
+      "max_tyre_wear": 0.14579,
+      "min_fuel_kg": 8.7753,
+      "incremental_cap_reductions_gt_3mps": {
+        "traffic": 1233,
+        "following": 981,
+        "stopping_guard": 3908,
+        "pit_merge": 0,
+        "pit_entry": 0
+      },
+      "active_guard_braking_calls": 1160,
+      "wet_recovery_model_calls": 74,
+      "launch_response_model_calls": 72,
+      "changed_vs_control_calls": 0,
+      "mean_wetness": 0.979852,
+      "mean_speed_mps": 42.143316,
+      "mean_model_caps_mps": {
+        "target": 43.491002,
+        "free": 53.110786,
+        "traffic_cap": 51.620336,
+        "follow_cap": 49.340966,
+        "stopping_cap": 43.524702,
+        "merge_cap": 43.524702,
+        "pit_entry_cap": 43.491002
+      }
+    }
+  },
+  "race_laps_zero_based": {
+    "0": {
+      "rows": 4856,
+      "modes": {
+        "DRAFT": 372,
+        "PASS": 3860,
+        "YIELD": 131,
+        "CLEAR": 13,
+        "RESET_ATTACK": 36,
+        "LINE": 444
+      },
+      "weather_conditions": {
+        "wet": 4856
+      },
+      "wetness_min": 0.9,
+      "wetness_max": 1.0,
+      "min_tyre_temp_c": 55.41,
+      "max_tyre_wear": 0.0501,
+      "min_fuel_kg": 11.0351,
+      "incremental_cap_reductions_gt_3mps": {
+        "traffic": 622,
+        "following": 922,
+        "stopping_guard": 3017,
+        "pit_merge": 0,
+        "pit_entry": 0
+      },
+      "active_guard_braking_calls": 707,
+      "wet_recovery_model_calls": 0,
+      "launch_response_model_calls": 72,
+      "changed_vs_control_calls": 0,
+      "mean_wetness": 0.974608,
+      "mean_speed_mps": 36.074732,
+      "mean_model_caps_mps": {
+        "target": 38.296222,
+        "free": 58.106339,
+        "traffic_cap": 55.883716,
+        "follow_cap": 50.179866,
+        "stopping_cap": 38.333765,
+        "merge_cap": 38.333765,
+        "pit_entry_cap": 38.296222
+      },
+      "estimated_lap_time_s": 161.8549
+    },
+    "1": {
+      "rows": 3870,
+      "modes": {
+        "PASS": 943,
+        "DRAFT": 714,
+        "LINE": 1892,
+        "RESET_ATTACK": 6,
+        "CLEAR": 6,
+        "CLEAR_BOTTLENECK": 2,
+        "YIELD": 307
+      },
+      "weather_conditions": {
+        "wet": 3870
+      },
+      "wetness_min": 0.9,
+      "wetness_max": 1.0,
+      "min_tyre_temp_c": 51.9,
+      "max_tyre_wear": 0.09954,
+      "min_fuel_kg": 9.9242,
+      "incremental_cap_reductions_gt_3mps": {
+        "traffic": 464,
+        "following": 59,
+        "stopping_guard": 891,
+        "pit_merge": 0,
+        "pit_entry": 0
+      },
+      "active_guard_braking_calls": 453,
+      "wet_recovery_model_calls": 44,
+      "launch_response_model_calls": 0,
+      "changed_vs_control_calls": 0,
+      "mean_wetness": 0.9758,
+      "mean_speed_mps": 44.774868,
+      "mean_model_caps_mps": {
+        "target": 45.811056,
+        "free": 51.07152,
+        "traffic_cap": 49.748841,
+        "follow_cap": 49.610169,
+        "stopping_cap": 45.857869,
+        "merge_cap": 45.857869,
+        "pit_entry_cap": 45.811056
+      },
+      "estimated_lap_time_s": 129.0107
+    },
+    "2": {
+      "rows": 3661,
+      "modes": {
+        "LINE": 3661
+      },
+      "weather_conditions": {
+        "wet": 3661
+      },
+      "wetness_min": 0.905278,
+      "wetness_max": 1.0,
+      "min_tyre_temp_c": 49.67,
+      "max_tyre_wear": 0.14579,
+      "min_fuel_kg": 8.7753,
+      "incremental_cap_reductions_gt_3mps": {
+        "traffic": 147,
+        "following": 0,
+        "stopping_guard": 0,
+        "pit_merge": 0,
+        "pit_entry": 0
+      },
+      "active_guard_braking_calls": 0,
+      "wet_recovery_model_calls": 30,
+      "launch_response_model_calls": 0,
+      "changed_vs_control_calls": 0,
+      "mean_wetness": 0.991091,
+      "mean_speed_mps": 47.410985,
+      "mean_model_caps_mps": {
+        "target": 47.928928,
+        "free": 48.640301,
+        "traffic_cap": 47.943667,
+        "follow_cap": 47.943667,
+        "stopping_cap": 47.943667,
+        "merge_cap": 47.943667,
+        "pit_entry_cap": 47.928928
+      },
+      "estimated_lap_time_s": 122.0084
+    }
+  },
+  "launch_samples": [
+    {
+      "global_time_s": 1270.3833,
+      "elapsed_s": 0.0,
+      "live_position": 8,
+      "distance_m": -56.913,
+      "speed_mps": 0.0,
+      "throttle": 0.36334603866083126,
+      "brake": 0.0,
+      "mode": "DRAFT",
+      "target_mps": 5.1501794152938,
+      "free_mps": 78.32812480833691,
+      "stopping_cap_mps": 5.17052700892623
+    },
+    {
+      "global_time_s": 1271.3833,
+      "elapsed_s": 1.0,
+      "live_position": 8,
+      "distance_m": -54.778,
+      "speed_mps": 4.8145,
+      "throttle": 0.2869763925180731,
+      "brake": 0.0,
+      "mode": "DRAFT",
+      "target_mps": 10.08765060285319,
+      "free_mps": 78.59141462216462,
+      "stopping_cap_mps": 10.103066358913201
+    },
+    {
+      "global_time_s": 1272.3833,
+      "elapsed_s": 2.0,
+      "live_position": 9,
+      "distance_m": -47.617,
+      "speed_mps": 9.0542,
+      "throttle": 0.17317259186660497,
+      "brake": 0.0,
+      "mode": "DRAFT",
+      "target_mps": 12.210557176163121,
+      "free_mps": 79.33051824332152,
+      "stopping_cap_mps": 12.227601255910528
+    },
+    {
+      "global_time_s": 1273.3833,
+      "elapsed_s": 3.0,
+      "live_position": 10,
+      "distance_m": -37.052,
+      "speed_mps": 11.9732,
+      "throttle": 0.1488378738963964,
+      "brake": 0.0,
+      "mode": "PASS",
+      "target_mps": 15.612332902447342,
+      "free_mps": 80.31505456623081,
+      "stopping_cap_mps": 15.635142969588106
+    },
+    {
+      "global_time_s": 1274.3833,
+      "elapsed_s": 4.0,
+      "live_position": 10,
+      "distance_m": -23.276,
+      "speed_mps": 16.43,
+      "throttle": 0.17969839603553733,
+      "brake": 0.0,
+      "mode": "YIELD",
+      "target_mps": 19.400363981368578,
+      "free_mps": 81.4251531032928,
+      "stopping_cap_mps": 19.632964022023785
+    },
+    {
+      "global_time_s": 1275.3833,
+      "elapsed_s": 5.0,
+      "live_position": 10,
+      "distance_m": -4.889,
+      "speed_mps": 19.8777,
+      "throttle": 0.06560469824525508,
+      "brake": 0.0,
+      "mode": "YIELD",
+      "target_mps": 21.003158275971035,
+      "free_mps": 82.71427446650858,
+      "stopping_cap_mps": 21.042849792577336
+    },
+    {
+      "global_time_s": 1276.3833,
+      "elapsed_s": 6.0,
+      "live_position": 10,
+      "distance_m": 16.134,
+      "speed_mps": 22.395,
+      "throttle": 0.13717034255072322,
+      "brake": 0.0,
+      "mode": "YIELD",
+      "target_mps": 24.565843934775682,
+      "free_mps": 84.02217821562097,
+      "stopping_cap_mps": 24.60641782115595
+    },
+    {
+      "global_time_s": 1277.3833,
+      "elapsed_s": 7.0,
+      "live_position": 10,
+      "distance_m": 40.54,
+      "speed_mps": 27.6051,
+      "throttle": 0.4565229133660842,
+      "brake": 0.0,
+      "mode": "YIELD",
+      "target_mps": 36.898280497936604,
+      "free_mps": 85.38510624238435,
+      "stopping_cap_mps": 36.95133849825718
+    },
+    {
+      "global_time_s": 1278.3833,
+      "elapsed_s": 8.0,
+      "live_position": 10,
+      "distance_m": 72.516,
+      "speed_mps": 35.4469,
+      "throttle": 0.15393159821667912,
+      "brake": 0.0,
+      "mode": "PASS",
+      "target_mps": 37.104720362011015,
+      "free_mps": 86.90561908474615,
+      "stopping_cap_mps": 37.14075808894484
+    },
+    {
+      "global_time_s": 1279.3833,
+      "elapsed_s": 9.0,
+      "live_position": 10,
+      "distance_m": 107.271,
+      "speed_mps": 30.4239,
+      "throttle": 0.0,
+      "brake": 0.14914534352847794,
+      "mode": "PASS",
+      "target_mps": 25.16559970785007,
+      "free_mps": 88.25950647286662,
+      "stopping_cap_mps": 25.177357578733698
+    },
+    {
+      "global_time_s": 1280.3833,
+      "elapsed_s": 10.0,
+      "live_position": 10,
+      "distance_m": 133.579,
+      "speed_mps": 24.933,
+      "throttle": 0.03349607566131694,
+      "brake": 0.0,
+      "mode": "PASS",
+      "target_mps": 25.311456567053824,
+      "free_mps": 89.13924564958559,
+      "stopping_cap_mps": 25.320872605675323
+    }
+  ],
+  "lap_time_note": "Estimated from linear interpolation of recorded distance crossings, with observed finish total for the last boundary; not all official lap timing. Lap 1 includes the grid start.",
+  "strategy_changes": false,
+  "assistant_uploaded_or_activated": false
+}

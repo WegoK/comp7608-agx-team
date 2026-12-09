@@ -241,3 +241,7 @@ AGX v11 校验通过并生效。已在本地用固定观察和受控用例验证
 ### 2026-12-09 · Racing Parkland 湿地排位减少过早制动
 
 AGX v12 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-parkland-wet-qualifying/README.md)。
+
+### 2026-12-10 · Racing v12 首场计分
+
+湿地 Parkland 第 8 发车、第 6 完赛。新增排位条件没有触发，同一组观察上的动作与 v11 一致。[首场复盘](../experiments/R02-haoran-parkland-wet-qualifying/review-20261210-c763745f.md)
