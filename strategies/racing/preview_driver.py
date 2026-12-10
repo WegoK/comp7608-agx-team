@@ -331,7 +331,12 @@ class Driver:
         elif self.hairpin_preview:
             self.hairpin_preview.clear()
         # Road curvature plus heading and position feedback.
-        turn = 3.4 * curve -0.6 * car["heading_error"]
+        if (o["phase"] == "race" and crossover and wetness >= 0.5
+                and abs(heading) > math.pi):
+            # A spin can leave the reported angle outside one revolution.
+            # Recover using the shortest heading error in the steering term.
+            heading = math.remainder(heading, math.tau)
+        turn = 3.4 * curve -0.6 * heading
         correction = turn -0.04 * (car["n"] -offset)
         desired = clip(correction / 0.30, -1, 1)
         steer = clip(desired, self.last_steer -0.15,

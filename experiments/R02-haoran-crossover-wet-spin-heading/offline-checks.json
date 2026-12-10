@@ -1,0 +1,94 @@
+{
+  "baseline": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
+  "controlled_checks": [
+    "negative_wrapped",
+    "positive_wrapped",
+    "within_pi",
+    "positive_boundary",
+    "negative_boundary",
+    "wet_boundary",
+    "dry",
+    "other_track",
+    "qualifying",
+    "pit"
+  ],
+  "observations": [
+    {
+      "match_id": "f77daac7-adea-4e8e-8202-f442f6423c15",
+      "rows": 5224,
+      "wrapped_observations": 114,
+      "changed_actions": 114,
+      "affected_fields": {
+        "steer": 114
+      },
+      "examples": [
+        {
+          "time_s": 1508.3167,
+          "station_m": 272.202,
+          "heading_error": -3.15433,
+          "before_steer": 1,
+          "after_steer": 0.85
+        },
+        {
+          "time_s": 1508.5833,
+          "station_m": 270.995,
+          "heading_error": -3.92266,
+          "before_steer": 1,
+          "after_steer": -0.3500000000000001
+        },
+        {
+          "time_s": 1508.85,
+          "station_m": 268.761,
+          "heading_error": -4.67246,
+          "before_steer": 1,
+          "after_steer": -1
+        },
+        {
+          "time_s": 1509.1167,
+          "station_m": 267.218,
+          "heading_error": -5.40588,
+          "before_steer": 1,
+          "after_steer": -1
+        },
+        {
+          "time_s": 1509.3833,
+          "station_m": 266.675,
+          "heading_error": -5.84523,
+          "before_steer": 1,
+          "after_steer": -0.8754119476925059
+        },
+        {
+          "time_s": 1509.65,
+          "station_m": 266.784,
+          "heading_error": -5.92231,
+          "before_steer": 1,
+          "after_steer": -0.7211499476925051
+        }
+      ]
+    },
+    {
+      "match_id": "c54df8f5-e049-47d8-9bb6-aae34d2ce4c3",
+      "rows": 22882,
+      "wrapped_observations": 0,
+      "changed_actions": 0,
+      "affected_fields": {},
+      "examples": []
+    },
+    {
+      "match_id": "87dd3d56-9314-4923-852d-6ef4ebff7c54",
+      "rows": 22364,
+      "wrapped_observations": 0,
+      "changed_actions": 0,
+      "affected_fields": {},
+      "examples": []
+    },
+    {
+      "match_id": "efc468c6-cbdf-4284-9723-54ed553ebd2d",
+      "rows": 21009,
+      "wrapped_observations": 0,
+      "changed_actions": 0,
+      "affected_fields": {},
+      "examples": []
+    }
+  ]
+}
