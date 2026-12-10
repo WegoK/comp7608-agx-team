@@ -295,8 +295,9 @@ class Driver:
         if lateral_error > 3.0 or boundary_margin <= 2.0:
             target = min(target, 15.0)
         wetness = o["weather"]["track_wetness"]
+        crossover = abs(o["track_length_m"] - 5803.167) < 0.5
         if (o["phase"] == "race" and car["lap"] == 0 and not car["pit_state"]
-                and wetness >= 0.5 and abs(o["track_length_m"] - 5803.167) < 0.5
+                and wetness >= 0.5 and crossover
                 and 0.0 <= travelled < 440.0):
             # Leave speed margin before the opening bends in heavy rain.
             # Ease out of the cap after the bends instead of releasing it at once.
@@ -304,6 +305,15 @@ class Driver:
             recovery = clip((travelled - 310.0) / 130.0, 0.0, 1.0)
             opening_cap = 48.0 - 10.0 * wet_fraction
             target = min(target, opening_cap + (75.0 - opening_cap) * recovery)
+        if (o["phase"] == "race" and crossover and not car["pit_state"]
+                and wetness >= 0.65 and 2660.0 <= station < 2810.0):
+            # The tight bend at 2.7 km needs less lateral acceleration in
+            # heavy rain. Budget braking on entry and hold speed through exit.
+            wet_fraction = clip((wetness - 0.65) / 0.15, 0.0, 1.0)
+            corner_cap = 14.0 - 2.0 * wet_fraction
+            approach = clip((2715.0 - station) / 55.0, 0.0, 1.0)
+            exit_progress = clip((station - 2775.0) / 35.0, 0.0, 1.0)
+            target = min(target, corner_cap + (26.0 - corner_cap) * max(approach, exit_progress))
         curve = o["preview"]["rows"][0][1]
         # Highland's opening hairpin spans stations 205–260 m. At low speed
         # the +15 m preview starts steering while the car is still on the

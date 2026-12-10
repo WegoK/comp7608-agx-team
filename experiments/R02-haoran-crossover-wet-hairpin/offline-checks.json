@@ -1,0 +1,52 @@
+{
+  "baseline": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+  "controlled_checks": [
+    "below_wet_threshold",
+    "wet_threshold",
+    "very_wet",
+    "later_lap",
+    "before_entry",
+    "entry_braking",
+    "exit_release",
+    "exit_ramp",
+    "qualifying",
+    "inside_pit",
+    "highland",
+    "parkland_fallback_fixture"
+  ],
+  "observations": [
+    {
+      "match_id": "87dd3d56-9314-4923-852d-6ef4ebff7c54",
+      "rows": 22364,
+      "covered_observations": 1008,
+      "changed_actions": 752,
+      "changes_by_lap": {
+        "1": 208,
+        "2": 175,
+        "3": 186,
+        "4": 183
+      }
+    },
+    {
+      "match_id": "485cbd43-54f8-497c-a935-8bb44edaf168",
+      "rows": 26221,
+      "covered_observations": 0,
+      "changed_actions": 0,
+      "changes_by_lap": {}
+    },
+    {
+      "match_id": "efc468c6-cbdf-4284-9723-54ed553ebd2d",
+      "rows": 21009,
+      "covered_observations": 0,
+      "changed_actions": 0,
+      "changes_by_lap": {}
+    },
+    {
+      "match_id": "c763745f-c393-420e-8859-ba30e61fd2e0",
+      "rows": 16582,
+      "covered_observations": 0,
+      "changed_actions": 0,
+      "changes_by_lap": {}
+    }
+  ]
+}
