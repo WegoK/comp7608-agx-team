@@ -1,0 +1,12 @@
+{
+  "game": "racing",
+  "git_sha": "2bd364422d712fdc58be3ce3f1ea80a925b7aeb2",
+  "zip_filename": "racing-2bd364422d71.zip",
+  "zip_sha256": "9c4783b4fc15977a949fddc5e3aabe097d6d7da7b5ac296b3130ad929161086c",
+  "observed_at_beijing": "2026-12-10 16:50",
+  "upload_started": false,
+  "platform_validation": "not_run",
+  "competition_activation": "not_run",
+  "last_verified_active_version": "v14",
+  "submission_blocker": "The browser connection could not start after a reset. The candidate was not sent to AGX."
+}
