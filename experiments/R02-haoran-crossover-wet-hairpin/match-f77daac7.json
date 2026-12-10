@@ -1,0 +1,65 @@
+{
+  "match_id": "f77daac7-adea-4e8e-8202-f442f6423c15",
+  "track_length_m": 5803.167,
+  "used_public_preview_controller": true,
+  "frozen_version_id": "602d5b7a-e054-4c6e-8e55-0504587dc603",
+  "bundle_sha256": "08c1195702d83e46a0a07239c77f29980bcd5a61401be180f6e2463a078794a0",
+  "source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
+  "previous_source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+  "rows": 5224,
+  "decisions_sha256": "9e2f2254a53c6f15f70cf71f8ea1e5a912fae694357797acc6ef214a84b3a89c",
+  "faults": 0,
+  "reproduced_actions": 5224,
+  "changed_vs_v13": 0,
+  "match_end_reason": "absolute_time_limit",
+  "classification": {
+    "seat": 8,
+    "position": 10,
+    "status": "unclassified",
+    "laps": 0,
+    "total_time_s": 17.417,
+    "gap_to_winner_s": null,
+    "laps_behind": 4,
+    "fastest_lap": null,
+    "pit_stops": 0,
+    "tyre_stints": [
+      {
+        "compound": "soft",
+        "laps": 0
+      }
+    ],
+    "qualifying_position": 9,
+    "display_points": 0
+  },
+  "phase_laps": {
+    "qualifying/1": {
+      "rows": 4701,
+      "start_s": 1112.4833,
+      "start_station_m": -420.0,
+      "min_wetness": 0.7,
+      "max_wetness": 0.945833,
+      "slow_calls": 363,
+      "edge_calls": 0,
+      "steer_saturated_calls": 0,
+      "finish_s": 1269.15,
+      "finish_station_m": 5802.053
+    },
+    "race/1": {
+      "rows": 523,
+      "start_s": 1494.6833,
+      "start_station_m": -64.911,
+      "min_wetness": 0.979833,
+      "max_wetness": 1.0,
+      "slow_calls": 223,
+      "edge_calls": 12,
+      "steer_saturated_calls": 148,
+      "finish_s": 1512.0833,
+      "finish_station_m": 270.528
+    }
+  },
+  "outside_next_preview_width_calls_by_lap_station_100m": {
+    "1": {
+      "200": 12
+    }
+  }
+}

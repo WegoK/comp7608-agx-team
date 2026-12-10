@@ -5,7 +5,14 @@
   "displayed_hash_prefix": "08c1195702d8",
   "platform_validation": "passed",
   "competition_activation": "active_observed",
-  "first_scored_match": null,
+  "first_scored_match": {
+    "match_id": "c54df8f5-e049-47d8-9bb6-aae34d2ce4c3",
+    "displayed_time_beijing": "2026-12-10 12:13",
+    "verified_frozen_version_id": "602d5b7a-e054-4c6e-8e55-0504587dc603",
+    "evidence": "experiments/R02-haoran-crossover-wet-hairpin/match-c54df8f5.json",
+    "finishing_position": 2,
+    "qualifying_position": 3
+  },
   "previous_strategy_version": "v13",
   "git_sha": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
   "zip_sha256": "08c1195702d83e46a0a07239c77f29980bcd5a61401be180f6e2463a078794a0",

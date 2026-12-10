@@ -7,3 +7,5 @@
 12 项受控检查通过。在退赛场的 22,364 次固定观察上，752 次动作改变，四圈都有覆盖。所改变的是动力、制动和电驱请求。Highland、Parkland 与一场未达到该湿度条件的 Crossover 共 63,812 次固定观察输出一致。固定观察无法证明改动可以避免偏出赛道或改善总时间。[离线检查](offline-checks.json)
 
 AGX 在北京时间 2026-12-10 10:52:10 收到 v14，校验通过并生效。指纹 `08c1195702d8` 与[归档 ZIP](../../releases/personal/haoran/racing/9a155d6c3e9e/racing-9a155d6c3e9e.zip)一致。当时本轮对局已结束，首场计分结果待记录。ZIP 上传成功，指纹与本地一致。[平台回执](platform-receipt.json)
+
+首场计分已出。Highland 第 3 发车、第 2 完赛。稍后 Crossover 在开局接触并出界。[首场复盘](review-20261210-v14.md)
