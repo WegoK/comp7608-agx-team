@@ -253,3 +253,7 @@ AGX v13 校验通过并生效。首场计分结果待记录。见[回放、离�
 ### 2026-12-10 · Racing v13 首场计分
 
 Highland 第 7 发车、最终夺冠。公共预瞄控制器在同一组观察上与 v12 动作一致。[首场复盘](../experiments/R02-haoran-parkland-wet-first-lap-pass/review-20261210-v13.md)
+
+### 2026-12-10 · Racing Crossover 湿地中段弯限速
+
+AGX v14 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-crossover-wet-hairpin/README.md)。

@@ -11,9 +11,9 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
-      "current_source_status": "agx_v13_active",
-      "latest_verified_platform_source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761"
+      "current_game_source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
+      "current_source_status": "agx_v14_active",
+      "latest_verified_platform_source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -620,6 +620,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v14",
+      "source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
+      "zip_sha256": "08c1195702d83e46a0a07239c77f29980bcd5a61401be180f6e2463a078794a0",
+      "zip_path": "releases/personal/haoran/racing/9a155d6c3e9e/racing-9a155d6c3e9e.zip",
+      "manifest_path": "releases/personal/haoran/racing/9a155d6c3e9e/racing-9a155d6c3e9e.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-crossover-wet-hairpin/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "08c1195702d8",
+      "displayed_upload_timestamp": "2026-12-10 10:52:10",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -689,6 +709,15 @@
       "source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
       "zip_sha256": "5adf81ed45091a3e634e92533c2c92da4dbf674d303debc9c7a72c1fdb21ca75",
       "platform_version": "v13",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "Racing",
+      "development_name": "Crossover 湿地中段弯限速",
+      "source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
+      "zip_sha256": "08c1195702d83e46a0a07239c77f29980bcd5a61401be180f6e2463a078794a0",
+      "platform_version": "v14",
       "platform_validation": "passed",
       "competition_activation": "active"
     }

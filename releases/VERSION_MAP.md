@@ -37,7 +37,7 @@ Racing v4/v5 的平台显示上传时间分别为 11/23 10:36:05 和 10:36:08；
 | 长期分支 | 主要维护目录 | 当前该游戏源码 | 用途 |
 |---|---|---|---|
 | `codex/haoran-fps` | `strategies/fps/` | `e27acc998e08`，个人 FPS v2 | FPS 后续开发、实验和报告 |
-| `codex/haoran-racing` | `strategies/racing/` | `c8406f28258b`，湿地 Parkland 首圈退出不可达超车 | AGX v13 已生效，指纹 `5adf81ed4509` |
+| `codex/haoran-racing` | `strategies/racing/` | `9a155d6c3e9e`，Crossover 湿地中段弯限速 | AGX v14 已生效，指纹 `08c1195702d8` |
 
 这两个分支从整理后的最新完整历史开始。Git 分支是**整份仓库**，因此两边都会看到 FPS、Racing 和报告；“两个开发分支”是工作分工，不是把文件拆成两个仓库。新实验主要改对应游戏目录，完成后再按团队审阅约定整合。`main` 保持原来的小组稳定交接状态，本次没有合入策略。
 
@@ -120,3 +120,5 @@ git -c core.autocrlf=false worktree add --detach ../agx-racing-v3 d6268a7f50ad
 2026-12-09：Racing v12 已校验并生效。见[实验和平台回执](../experiments/R02-haoran-parkland-wet-qualifying/README.md)。
 
 2026-12-10：Racing v13 已校验并生效。见[实验和平台回执](../experiments/R02-haoran-parkland-wet-first-lap-pass/README.md)。
+
+2026-12-10：Racing v14 已校验并生效。见[实验和平台回执](../experiments/R02-haoran-crossover-wet-hairpin/README.md)。
