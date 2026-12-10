@@ -8,8 +8,9 @@ from waypoint_nav import NavigationMixin
 
 DUST2 = "dust2-cs2-v54"
 NEVAIO = "nevaio-r3-v54"
+MIRAGE = "mirage-cs2-v54"
 # Nevaio defenders also need bounded stall recovery at crowded spawn anchors.
-NAVIGATION_MAPS = {DUST2, "mirage-cs2-v54", NEVAIO}
+NAVIGATION_MAPS = {DUST2, MIRAGE, NEVAIO}
 AIM_HOLD_TICKS = 18  # 0.3 seconds; last-seen position is never a firing permit.
 # Public map coordinates, in platform metres. A uses the ground beside the car.
 CAR_GROUND = (151.8827, 145.0278, 20.1524)
@@ -123,6 +124,9 @@ class Candidate(NavigationMixin, Player):
         self.retake_key = None
         self.retake_site = None
         self.retake_searched = set()
+        self.retake_start_tick = None
+        self.retake_recovery_base = None
+        self.retake_redirected = False
         self.reset_scan()
 
     def reset_scan(self):
@@ -157,6 +161,8 @@ class Candidate(NavigationMixin, Player):
         if self.retake_site is None:
             self.retake_site = min(range(len(self.sites)),
                                     key=lambda i: self.retake_site_cost(pos, i))
+            self.retake_start_tick = tick
+            self.retake_recovery_base = self.recovery_count
         site = self.sites[self.retake_site]
         goal = list(site["center"])
         # Begin the Nevaio scan on the inner floor of the site, even if the
@@ -167,6 +173,19 @@ class Candidate(NavigationMixin, Player):
                         and math.dist(pos[:2], goal[:2]) < min(2.0, site["radius"] * 0.5))
         if not (near_centre or inside_floor):
             self.reset_scan()
+            if self.map_id == MIRAGE:
+                # The navigation mixin resets its counter on a new goal.
+                self.retake_recovery_base = min(self.retake_recovery_base, self.recovery_count)
+                if (not self.retake_redirected and me["grounded"] and not me["blind_ticks"]
+                        and tick - self.retake_start_tick >= 720 and math.dist(pos, goal) > 5.0
+                        and self.recovery_count - self.retake_recovery_base >= 4):
+                    choices = [i for i, other in enumerate(self.sites)
+                               if i != self.retake_site and i not in self.retake_searched
+                               and len(self.route(pos, other["center"])) > 1]
+                    if choices:
+                        self.retake_redirected = True
+                        self.retake_site = min(choices, key=lambda i: self.retake_site_cost(pos, i))
+                        return list(self.sites[self.retake_site]["center"]), None
             return goal, None
 
         # At 20 decisions/s, 150 ticks give 2.5s to look around the floor.
@@ -185,6 +204,8 @@ class Candidate(NavigationMixin, Player):
                     remaining = set(range(len(self.sites))) - {self.retake_site}
                 self.retake_site = min(remaining or {self.retake_site},
                                         key=lambda i: self.retake_site_cost(pos, i))
+                self.retake_start_tick = tick
+                self.retake_recovery_base = 0
                 self.reset_scan()
                 self.path, self.goal = [], None
                 self.last_position, self.stuck = None, 0
@@ -281,7 +302,7 @@ class Candidate(NavigationMixin, Player):
         pos = (me["x"], me["y"], me["z"])
         tick = obs["match_tick"]
         attack = obs["side"] == "attack"
-        self.horizontal_recovery = self.map_id == 'mirage-cs2-v54'
+        self.horizontal_recovery = self.map_id == MIRAGE
         task = (tuple(goal), obs["bomb"]["state"] == "planted")
         if self.motion_task != task or self.last_move_tick != tick - 3:
             self.reset_motion()
