@@ -235,3 +235,7 @@ AGX v10 校验通过并生效。首场计分结果待记录。见[回放、离�
 ### 2026-12-10 · FPS v10 首场计分
 
 Nevaio 12:12。同一组实战观察上，v10 在第 22 回合比 v8 提前 5.5 秒开始扫视。[首场复盘](../experiments/R02-haoran-nevaio-inner-site/review-20261210-82131254.md)
+
+### 2026-12-10 · FPS v10 Mirage
+
+Mirage 13:5，个人 9 杀、8 死。完整本人日志重现 39,577 次动作，故障 0 次。见 [比赛复盘](../experiments/R02-haoran-nevaio-inner-site/review-20261210-461d1fc9.md)。
