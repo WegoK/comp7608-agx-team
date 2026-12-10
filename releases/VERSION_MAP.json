@@ -551,7 +551,7 @@
       "zip_path": "releases/personal/haoran/fps/83ffa37fb487/fps-83ffa37fb487.zip",
       "manifest_path": "releases/personal/haoran/fps/83ffa37fb487/fps-83ffa37fb487.json",
       "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
-      "verified_frozen_version_id": null,
+      "verified_frozen_version_id": "c89501b3-8085-4eb9-bcd6-75c2a0008af8",
       "evidence": [
         "experiments/R02-haoran-mirage-retake-retry/platform-receipt.json"
       ],

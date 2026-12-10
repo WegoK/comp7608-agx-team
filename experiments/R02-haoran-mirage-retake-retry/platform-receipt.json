@@ -5,7 +5,15 @@
   "displayed_hash_prefix": "9c206518ce45",
   "platform_validation": "passed",
   "competition_activation": "active_observed",
-  "first_scored_match": null,
+  "first_scored_match": {
+    "match_id": "323a14b1-4ce8-4675-8a50-df260d8f8570",
+    "displayed_time_beijing": "2026-12-10 12:25",
+    "verified_frozen_version_id": "c89501b3-8085-4eb9-bcd6-75c2a0008af8",
+    "evidence": "experiments/R02-haoran-mirage-retake-retry/match-323a14b1.json",
+    "team_rounds": 5,
+    "opponent_rounds": 13,
+    "outcome": "loss"
+  },
   "previous_strategy_version": "v10",
   "git_sha": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
   "zip_sha256": "9c206518ce45fd2c254604d615a969e606362a8371966834b927359587df8313",

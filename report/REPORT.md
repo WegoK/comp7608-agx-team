@@ -243,3 +243,7 @@ Mirage 13:5，个人 9 杀、8 死。完整本人日志重现 39,577 次动作�
 ### 2026-12-10 · FPS Mirage 回防受阻时搜索另一点
 
 AGX v11 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-mirage-retake-retry/README.md)。
+
+### 2026-12-10 · FPS v11 首场计分
+
+Mirage 5:13。实际触发三次备用路线，均未到达扫视范围。[首场复盘](../experiments/R02-haoran-mirage-retake-retry/review-20261210-323a14b1.md)
