@@ -1,0 +1,50 @@
+{
+  "2": {
+    "tick": 13482,
+    "target": "B",
+    "has_kit": true,
+    "remaining_s": 19.65,
+    "site_geometry": {
+      "A": {
+        "route_distance_m": 33.182,
+        "straight_distance_m": 22.691
+      },
+      "B": {
+        "route_distance_m": 99.919,
+        "straight_distance_m": 70.402
+      }
+    }
+  },
+  "8": {
+    "tick": 47901,
+    "target": "B",
+    "has_kit": false,
+    "remaining_s": 18.45,
+    "site_geometry": {
+      "A": {
+        "route_distance_m": 84.996,
+        "straight_distance_m": 38.263
+      },
+      "B": {
+        "route_distance_m": 59.714,
+        "straight_distance_m": 36.189
+      }
+    }
+  },
+  "10": {
+    "tick": 60849,
+    "target": "B",
+    "has_kit": true,
+    "remaining_s": 16.55,
+    "site_geometry": {
+      "A": {
+        "route_distance_m": 84.822,
+        "straight_distance_m": 38.023
+      },
+      "B": {
+        "route_distance_m": 59.54,
+        "straight_distance_m": 36.449
+      }
+    }
+  }
+}
