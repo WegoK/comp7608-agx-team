@@ -1,14 +1,14 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-09",
+  "recorded_on_beijing": "2026-12-10",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
       "name": "codex/haoran-fps",
       "game": "FPS",
-      "current_game_source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3",
-      "current_source_status": "agx_v10_active",
-      "latest_verified_platform_source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3"
+      "current_game_source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
+      "current_source_status": "agx_v11_active",
+      "latest_verified_platform_source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a"
     },
     {
       "name": "codex/haoran-racing",
@@ -540,6 +540,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "FPS",
+      "agx_version": "v11",
+      "source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
+      "zip_sha256": "9c206518ce45fd2c254604d615a969e606362a8371966834b927359587df8313",
+      "zip_path": "releases/personal/haoran/fps/83ffa37fb487/fps-83ffa37fb487.zip",
+      "manifest_path": "releases/personal/haoran/fps/83ffa37fb487/fps-83ffa37fb487.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-mirage-retake-retry/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "9c206518ce45",
+      "displayed_upload_timestamp": "2026-12-10 10:50:19",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -618,6 +638,15 @@
       "source_commit": "78a272f52ee56c26559f85958be00faebab0b7b3",
       "zip_sha256": "c79333f9bdf22d9d8538f0fda22c55eb837e79a726f4df7a90351100d17efdb0",
       "platform_version": "v10",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "FPS",
+      "development_name": "Mirage 回防受阻时搜索另一点",
+      "source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
+      "zip_sha256": "9c206518ce45fd2c254604d615a969e606362a8371966834b927359587df8313",
+      "platform_version": "v11",
       "platform_validation": "passed",
       "competition_activation": "active"
     }

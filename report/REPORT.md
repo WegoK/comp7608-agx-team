@@ -239,3 +239,7 @@ Nevaio 12:12。同一组实战观察上，v10 在第 22 回合比 v8 提前 5.5 
 ### 2026-12-10 · FPS v10 Mirage
 
 Mirage 13:5，个人 9 杀、8 死。完整本人日志重现 39,577 次动作，故障 0 次。见 [比赛复盘](../experiments/R02-haoran-nevaio-inner-site/review-20261210-461d1fc9.md)。
+
+### 2026-12-10 · FPS Mirage 回防受阻时搜索另一点
+
+AGX v11 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-mirage-retake-retry/README.md)。

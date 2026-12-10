@@ -1,0 +1,16 @@
+{
+  "game": "FPS",
+  "agx_version": "v11",
+  "displayed_upload_time_beijing": "2026-12-10 10:50:19",
+  "displayed_hash_prefix": "9c206518ce45",
+  "platform_validation": "passed",
+  "competition_activation": "active_observed",
+  "first_scored_match": null,
+  "previous_strategy_version": "v10",
+  "git_sha": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
+  "zip_sha256": "9c206518ce45fd2c254604d615a969e606362a8371966834b927359587df8313",
+  "upload": {
+    "initial_response": "accepted",
+    "received_hash_prefix": "9c206518ce45"
+  }
+}
