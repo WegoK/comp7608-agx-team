@@ -1,0 +1,100 @@
+{
+  "match_id": "485cbd43-54f8-497c-a935-8bb44edaf168",
+  "track_length_m": 6999.367,
+  "used_public_preview_controller": true,
+  "frozen_version_id": "0e4c0f29-2b63-4935-8761-67ada5d893c7",
+  "bundle_sha256": "5adf81ed45091a3e634e92533c2c92da4dbf674d303debc9c7a72c1fdb21ca75",
+  "source_commit": "c8406f28258b3333e577a6f9f2e97ca6700f0761",
+  "previous_source_commit": "b1298bd1afbd9c17ccdd37d60aff712b333ad7d8",
+  "rows": 26221,
+  "decisions_sha256": "beb81d136269a20ffe9125983e2d1d91e6931efe8ccdc6f32d45f65ae37f8244",
+  "faults": 0,
+  "reproduced_actions": 26221,
+  "changed_vs_v12": 0,
+  "match_end_reason": "absolute_time_limit",
+  "classification": {
+    "seat": 7,
+    "position": 1,
+    "status": "finished",
+    "laps": 4,
+    "total_time_s": 712.56,
+    "gap_to_winner_s": 0.0,
+    "laps_behind": 0,
+    "fastest_lap": {
+      "time_s": 165.47,
+      "lap": 1
+    },
+    "pit_stops": 0,
+    "tyre_stints": [
+      {
+        "compound": "soft",
+        "laps": 4
+      }
+    ],
+    "qualifying_position": 7,
+    "display_points": 25
+  },
+  "phase_laps": {
+    "qualifying/1": {
+      "rows": 4844,
+      "start_s": 1088.7833,
+      "start_station_m": -420.0,
+      "min_wetness": 0.116278,
+      "max_wetness": 0.385333,
+      "slow_calls": 338,
+      "edge_calls": 0,
+      "steer_saturated_calls": 6,
+      "finish_s": 1250.2167,
+      "finish_station_m": 6998.391
+    },
+    "race/1": {
+      "rows": 5067,
+      "start_s": 1563.1833,
+      "start_station_m": -48.889,
+      "min_wetness": 0.55,
+      "max_wetness": 1.0,
+      "slow_calls": 382,
+      "edge_calls": 0,
+      "steer_saturated_calls": 30,
+      "finish_s": 1732.05,
+      "finish_station_m": 6998.229
+    },
+    "race/2": {
+      "rows": 5470,
+      "start_s": 1732.0833,
+      "start_station_m": 7000.127,
+      "min_wetness": 0.9,
+      "max_wetness": 1.0,
+      "slow_calls": 402,
+      "edge_calls": 0,
+      "steer_saturated_calls": 19,
+      "finish_s": 1914.3833,
+      "finish_station_m": 13997.309
+    },
+    "race/3": {
+      "rows": 5473,
+      "start_s": 1914.4167,
+      "start_station_m": 13999.07,
+      "min_wetness": 0.9,
+      "max_wetness": 1.0,
+      "slow_calls": 364,
+      "edge_calls": 0,
+      "steer_saturated_calls": 23,
+      "finish_s": 2096.8167,
+      "finish_station_m": 20996.697
+    },
+    "race/4": {
+      "rows": 5367,
+      "start_s": 2096.85,
+      "start_station_m": 20998.556,
+      "min_wetness": 0.707111,
+      "max_wetness": 1.0,
+      "slow_calls": 337,
+      "edge_calls": 0,
+      "steer_saturated_calls": 27,
+      "finish_s": 2275.7167,
+      "finish_station_m": 27995.872
+    }
+  },
+  "outside_next_preview_width_calls_by_lap_station_100m": {}
+}

@@ -13,5 +13,12 @@
   "competition_activation": "active",
   "platform_version": "v13",
   "displayed_upload_timestamp_beijing": "2026-12-10 00:44:47",
-  "first_scored_match": null
+  "first_scored_match": {
+    "match_id": "485cbd43-54f8-497c-a935-8bb44edaf168",
+    "displayed_time_beijing": "2026-12-10 02:17",
+    "verified_frozen_version_id": "0e4c0f29-2b63-4935-8761-67ada5d893c7",
+    "evidence": "experiments/R02-haoran-parkland-wet-first-lap-pass/match-485cbd43.json",
+    "finishing_position": 1,
+    "qualifying_position": 7
+  }
 }

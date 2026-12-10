@@ -611,7 +611,7 @@
       "zip_path": "releases/personal/haoran/racing/c8406f28258b/racing-c8406f28258b.zip",
       "manifest_path": "releases/personal/haoran/racing/c8406f28258b/racing-c8406f28258b.json",
       "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
-      "verified_frozen_version_id": null,
+      "verified_frozen_version_id": "0e4c0f29-2b63-4935-8761-67ada5d893c7",
       "evidence": [
         "experiments/R02-haoran-parkland-wet-first-lap-pass/platform-receipt.json"
       ],
