@@ -1,6 +1,6 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-10",
+  "recorded_on_beijing": "2026-12-15",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
@@ -11,9 +11,9 @@
     {
       "name": "codex/haoran-racing",
       "game": "Racing",
-      "current_game_source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
-      "current_source_status": "agx_v14_active",
-      "latest_verified_platform_source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a"
+      "current_game_source_commit": "1a5fa2d4896a309d1715163919bab28a9ef3a192",
+      "current_source_status": "agx_v15_active",
+      "latest_verified_platform_source_commit": "1a5fa2d4896a309d1715163919bab28a9ef3a192"
     }
   ],
   "branch_policy": "Two long-term personal development branches; preserve and push all historical local branches. Do not delete or rewrite remote branches. Both long-term branches initially share the latest complete repository history; each contains both strategy directories.",
@@ -640,6 +640,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "Racing",
+      "agx_version": "v15",
+      "source_commit": "1a5fa2d4896a309d1715163919bab28a9ef3a192",
+      "zip_sha256": "1a1ef5202c30615bf67b1eeb0939ad82b371e7574456981636ece4f548f248ac",
+      "zip_path": "releases/personal/haoran/racing/1a5fa2d4896a/racing-1a5fa2d4896a.zip",
+      "manifest_path": "releases/personal/haoran/racing/1a5fa2d4896a/racing-1a5fa2d4896a.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-crossover-merge/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "1a1ef5202c30",
+      "displayed_upload_timestamp": "2026/12/15 16:52:03",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -718,6 +738,15 @@
       "source_commit": "9a155d6c3e9ef187aa375acf030892e9e72bf13a",
       "zip_sha256": "08c1195702d83e46a0a07239c77f29980bcd5a61401be180f6e2463a078794a0",
       "platform_version": "v14",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "Racing",
+      "development_name": "Crossover 并线预判和湿地转向修正",
+      "source_commit": "1a5fa2d4896a309d1715163919bab28a9ef3a192",
+      "zip_sha256": "1a1ef5202c30615bf67b1eeb0939ad82b371e7574456981636ece4f548f248ac",
+      "platform_version": "v15",
       "platform_validation": "passed",
       "competition_activation": "active"
     }

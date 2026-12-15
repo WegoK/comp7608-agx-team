@@ -261,3 +261,7 @@ AGX v14 校验通过并生效。首场计分结果待记录。见[回放、离�
 ### 2026-12-10 · Racing v14 首场计分
 
 Highland 第 3 发车、第 2 完赛。稍后 Crossover 在开局接触并出界。[首场复盘](../experiments/R02-haoran-crossover-wet-hairpin/review-20261210-v14.md)
+
+### 2026-12-15 · Racing Crossover 并线预判和湿地转向修正
+
+AGX v15 校验通过并生效。首场计分结果待记录。见[回放、离线检查与平台回执](../experiments/R02-haoran-crossover-merge/README.md)。
