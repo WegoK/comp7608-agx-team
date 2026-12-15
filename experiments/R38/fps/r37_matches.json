@@ -1,0 +1,97 @@
+{
+  "sha256": "6248b904a70d9901d8b341ebe96fcbc752630923e2f3335075d2744b0cf41308",
+  "matches": [
+    {
+      "map": "borgo-r3-v54",
+      "seed": 38101,
+      "seat": 2,
+      "complete": true,
+      "decisions": 46574,
+      "team_score": [
+        12,
+        12
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "map": "borgo-r3-v54",
+      "seed": 38102,
+      "seat": 7,
+      "complete": true,
+      "decisions": 29349,
+      "team_score": [
+        13,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "map": "molo-r3-v54",
+      "seed": 38103,
+      "seat": 2,
+      "complete": true,
+      "decisions": 17569,
+      "team_score": [
+        13,
+        0
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "map": "molo-r3-v54",
+      "seed": 38104,
+      "seat": 7,
+      "complete": true,
+      "decisions": 31319,
+      "team_score": [
+        10,
+        13
+      ],
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

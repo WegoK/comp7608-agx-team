@@ -1,0 +1,40 @@
+{
+  "competition_id": "1eb91364-950b-5725-aa4b-3501b16860ec",
+  "operator": "Wego",
+  "archive": "RACING_R35.zip",
+  "zip_sha256": "101d941418fc55145ede22c2ca0c6cb465056a4c0a7acf8771e7cd810fa5d0bd",
+  "git_sha": "645d7965b59b3a0bf3c7f24b507fee29c9113e02",
+  "bytes": 1514882,
+  "previous_version": "v5",
+  "previous_active_hash_prefix": "273c0afc9617",
+  "platform_version": "v6",
+  "validation": "passed",
+  "activation": "active",
+  "uploaded_at": "2026-12-11T14:40:50+08:00",
+  "last_verified_active": "v6 · 101d941418fc",
+  "receipt_evidence": {
+    "source": "AGX 赛车报名页提交名单及当前代码版本",
+    "submitted_file": "RACING_R35.zip",
+    "submitted_bytes": 1514882,
+    "validation_text": "校验通过，系统自动采用最新通过的版本参赛",
+    "current_version": "v6 · 101d941418fc"
+  },
+  "receipt_url": "https://agx.cool/#/competitions/1eb91364-950b-5725-aa4b-3501b16860ec/enter",
+  "prior_upload_checks": [
+    {
+      "checked_at": "2026-12-09T16:03:11+08:00",
+      "platform_version": null,
+      "validation": "unconfirmed",
+      "activation": "unconfirmed",
+      "uploaded_at": null,
+      "last_verified_active": "v5 · 273c0afc9617",
+      "receipt_evidence": {
+        "upload_feedback": "没收到服务器的回复，不确定有没有传上去。请原样再提交一次，不会重复。",
+        "confirmed_on_fresh_page": true
+      }
+    }
+  ],
+  "platform_hash_prefix": "101d941418fc",
+  "received_at": "2026-12-11T14:40:50+08:00",
+  "first_match_id": null
+}

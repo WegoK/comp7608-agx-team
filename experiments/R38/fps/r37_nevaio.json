@@ -1,0 +1,207 @@
+{
+  "policy_sha256": "6248b904a70d9901d8b341ebe96fcbc752630923e2f3335075d2744b0cf41308",
+  "stock_sha256": "9dad56674db9d8292997123220b2dbbdb9d67149481e63b51a564d9f8d1714c7",
+  "mirage_neutral_materials": true,
+  "matches": [
+    {
+      "map": "nevaio-r3-v54",
+      "seed": 38111,
+      "seat": 2,
+      "opponents": "starter",
+      "allies": "starter",
+      "team_score": [
+        13,
+        1
+      ],
+      "round_events": [
+        [
+          1,
+          "bomb_explode"
+        ],
+        [
+          2,
+          "elimination"
+        ],
+        [
+          3,
+          "elimination"
+        ],
+        [
+          4,
+          "elimination"
+        ],
+        [
+          5,
+          "elimination"
+        ],
+        [
+          6,
+          "bomb_explode"
+        ],
+        [
+          7,
+          "elimination"
+        ],
+        [
+          8,
+          "bomb_explode"
+        ],
+        [
+          9,
+          "bomb_explode"
+        ],
+        [
+          10,
+          "timeout"
+        ],
+        [
+          11,
+          "elimination"
+        ],
+        [
+          12,
+          "elimination"
+        ],
+        [
+          13,
+          "timeout"
+        ],
+        [
+          14,
+          "timeout"
+        ]
+      ],
+      "decisions": 25910,
+      "complete": true,
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "policy_sha256": "6248b904a70d9901d8b341ebe96fcbc752630923e2f3335075d2744b0cf41308"
+    },
+    {
+      "map": "nevaio-r3-v54",
+      "seed": 38112,
+      "seat": 7,
+      "opponents": "starter",
+      "allies": "starter",
+      "team_score": [
+        9,
+        13
+      ],
+      "round_events": [
+        [
+          1,
+          "elimination"
+        ],
+        [
+          2,
+          "elimination"
+        ],
+        [
+          3,
+          "timeout"
+        ],
+        [
+          4,
+          "timeout"
+        ],
+        [
+          5,
+          "bomb_explode"
+        ],
+        [
+          6,
+          "elimination"
+        ],
+        [
+          7,
+          "elimination"
+        ],
+        [
+          8,
+          "timeout"
+        ],
+        [
+          9,
+          "elimination"
+        ],
+        [
+          10,
+          "elimination"
+        ],
+        [
+          11,
+          "elimination"
+        ],
+        [
+          12,
+          "bomb_explode"
+        ],
+        [
+          13,
+          "elimination"
+        ],
+        [
+          14,
+          "elimination"
+        ],
+        [
+          15,
+          "elimination"
+        ],
+        [
+          16,
+          "elimination"
+        ],
+        [
+          17,
+          "bomb_explode"
+        ],
+        [
+          18,
+          "elimination"
+        ],
+        [
+          19,
+          "bomb_explode"
+        ],
+        [
+          20,
+          "timeout"
+        ],
+        [
+          21,
+          "elimination"
+        ],
+        [
+          22,
+          "bomb_explode"
+        ]
+      ],
+      "decisions": 40812,
+      "complete": true,
+      "faults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "policy_sha256": "6248b904a70d9901d8b341ebe96fcbc752630923e2f3335075d2744b0cf41308"
+    }
+  ]
+}

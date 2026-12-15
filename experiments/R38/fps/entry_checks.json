@@ -1,0 +1,40 @@
+{
+  "sha256": "e31152ae2cc77633c0ecc295a07de69b7c28e05d2999a9c60ecf2e0d7b8932cc",
+  "baseline_sha": "6248b904a70d9901d8b341ebe96fcbc752630923e2f3335075d2744b0cf41308",
+  "identical_rebuild": true,
+  "changed_from_R37": [
+    "site_state.py"
+  ],
+  "maps": {
+    "borgo-r3-v54": {
+      "calls": 185,
+      "live": 65,
+      "identical_R37_opening": 185,
+      "handoffs": 15
+    },
+    "dust2-cs2-v54": {
+      "calls": 185,
+      "live": 65,
+      "identical_R37_opening": 185,
+      "handoffs": 15
+    },
+    "molo-r3-v54": {
+      "calls": 185,
+      "live": 65,
+      "identical_R37_opening": 185,
+      "handoffs": 15
+    },
+    "nevaio-r3-v54": {
+      "calls": 185,
+      "live": 65,
+      "identical_R37_opening": 185,
+      "handoffs": 15
+    },
+    "mirage-cs2-v54": {
+      "calls": 185,
+      "live": 65,
+      "identical_R37_opening": 185,
+      "handoffs": 15
+    }
+  }
+}

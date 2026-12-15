@@ -1,0 +1,132 @@
+{
+  "source_file_sha256": {
+    "v5": {
+      "agent.py": "e1565956bebdbbd28336599515d72907150f1fefc839182b362d913d27d50f35",
+      "design.json": "e18e31487c5322c206dab4ef431556bde0bfc5ccb8d3514a83972ccfcb6faf0e",
+      "preview_driver.py": "da4c150e19527f50bc583b008952bbe570d85f0d6fea7bb2247cafa90c3d171c",
+      "weights/mechanics.npz": "af906af36c46fb08c8645db0c674c38e515366d57a84998820262f26ed23e26e",
+      "weights/plan.npz": "417c4730db6132e311438632d98b52cf6d109dc7a4824ccd976fadc763a683ed"
+    },
+    "candidate": {
+      "agent.py": "e1565956bebdbbd28336599515d72907150f1fefc839182b362d913d27d50f35",
+      "design.json": "e18e31487c5322c206dab4ef431556bde0bfc5ccb8d3514a83972ccfcb6faf0e",
+      "preview_driver.py": "615777e447fe780e193ad4ba1e712d7b4bdeec4bad97fb22ab6177d04a945c8f",
+      "weights/mechanics.npz": "af906af36c46fb08c8645db0c674c38e515366d57a84998820262f26ed23e26e",
+      "weights/plan.npz": "417c4730db6132e311438632d98b52cf6d109dc7a4824ccd976fadc763a683ed"
+    }
+  },
+  "baseline_release_sha256": "273c0afc961734d4f27f22e916dce15aa15aabdd1e6b8936c70ec06f8151d7d4",
+  "public_opening_input_gzip_sha256": "0799e3445bf1025a6750a56233f4e39fd836b04505a72235fe4fbd00c68268b4",
+  "normal_entry": "agent.init with weights_dir; agent.act per decision; separate Python process per driver",
+  "public_rival_fields": [
+    "seat",
+    "gap_m",
+    "dn",
+    "speed_mps",
+    "lap",
+    "status"
+  ],
+  "estimated_rival_lateral_speed": "Driver.observe_lateral_motion differences ego.n+rival.dn between successive callbacks, clips to +/-4 m/s. No public opponent velocity oracle.",
+  "opening": {
+    "pairs": 8,
+    "scenarios": "one Wego race, fixed trajectories of the other nine racers, takeover 0/7/9/10 s, nominal and weak point-car models, geometry-only overlaps",
+    "both_passed_620_without_edge_or_overlap": 8,
+    "median_lateral_range_m_v5": 3.4955,
+    "median_lateral_range_m_R35": 0.0455,
+    "max_time_saved_to_620_s": 0.5,
+    "min_time_saved_to_620_s": 0.0,
+    "lower_track_margin_scenarios": 6
+  },
+  "fixed_state_probes_200_to_380_m": {
+    "v5": {
+      "abs_steer": {
+        "frames": 119,
+        "mean": 0.3992,
+        "positive_frames": 119
+      },
+      "throttle_while_misaligned": {
+        "frames": 56,
+        "mean": 0.1429,
+        "positive_frames": 8
+      },
+      "boost_while_misaligned": {
+        "frames": 56,
+        "mean": 0.1429,
+        "positive_frames": 8
+      }
+    },
+    "candidate": {
+      "abs_steer": {
+        "frames": 119,
+        "mean": 0.4122,
+        "positive_frames": 119
+      },
+      "throttle_while_misaligned": {
+        "frames": 56,
+        "mean": 0.0,
+        "positive_frames": 0
+      },
+      "boost_while_misaligned": {
+        "frames": 56,
+        "mean": 0,
+        "positive_frames": 0
+      }
+    }
+  },
+  "four_lap_pairs": [
+    {
+      "track": "crossover",
+      "wetness": 0.0,
+      "v5": 553.333,
+      "R35": 553.333,
+      "completed_stops": 1
+    },
+    {
+      "track": "crossover",
+      "wetness": 0.7,
+      "v5": 596.1,
+      "R35": 596.1,
+      "completed_stops": 0
+    },
+    {
+      "track": "highland",
+      "wetness": 0.0,
+      "v5": 613.067,
+      "R35": 613.067,
+      "completed_stops": 1
+    },
+    {
+      "track": "highland",
+      "wetness": 0.7,
+      "v5": 681.767,
+      "R35": 681.767,
+      "completed_stops": 0
+    },
+    {
+      "track": "crossover",
+      "wetness": 0.9,
+      "cold_profile": "07084b2a",
+      "v5": 631.6,
+      "R35": 631.6,
+      "completed_stops": 0
+    },
+    {
+      "track": "crossover",
+      "wetness": 0.9,
+      "cold_profile": "0b44dab0",
+      "v5": 635.533,
+      "R35": 635.533,
+      "completed_stops": 0
+    }
+  ],
+  "parkland_action_parity": {
+    "qualifying": 3256,
+    "race": 13435,
+    "comparison": "SHA-256 of the ordered outputs, same for both drivers in each phase."
+  },
+  "historical_crossover_action_check": {
+    "valid_actions_each": 22244,
+    "qualifying_action_parity": true,
+    "race_actions_changed": true
+  }
+}

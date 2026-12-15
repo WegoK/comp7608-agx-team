@@ -1,0 +1,24 @@
+{
+  "competition_id": "2a97f94f-816a-52b7-b4b8-5925db160245",
+  "operator": "Wego",
+  "archive": "FPS_R38.zip",
+  "bytes": 98049,
+  "zip_sha256": "e31152ae2cc77633c0ecc295a07de69b7c28e05d2999a9c60ecf2e0d7b8932cc",
+  "received_at": "2026-12-11T14:19:53+08:00",
+  "platform_hash_prefix": "e31152ae2cc7",
+  "previous_version": "v14",
+  "previous_active_hash_prefix": "6248b904a70d",
+  "platform_version": "v15",
+  "validation": "passed",
+  "activation": "active",
+  "activation_time": null,
+  "first_match_id": null,
+  "receipt_url": "https://agx.cool/#/competitions/2a97f94f-816a-52b7-b4b8-5925db160245/enter",
+  "receipt_evidence": {
+    "source": "AGX FPS 本人报名页提交名单和当前代码版本",
+    "validation_text": "参赛包已通过验证",
+    "current_version_observed": "v15 · e31152ae2cc7",
+    "current_version_observed_at": "2026-12-11 14:21 左右（北京时间）"
+  },
+  "uploaded_at": "2026-12-11T14:19:53+08:00"
+}
