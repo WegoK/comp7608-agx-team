@@ -1,3 +1,7 @@
+> [12 月 15 日英文报告、Word 稿和实验依据](2026-12-15/README.md)
+
+以下为早期报告提纲。
+
 # AGX Assignment 持续报告
 
 这是建仓时的报告模板。小组已在[持续更新的报告](https://github.com/WegoK/comp7608-agx-team/blob/codex/r01-local-evaluation/report/REPORT.md)中记录策略和实验结果。

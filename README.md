@@ -1,4 +1,17 @@
-# COMP7608 · AGX 比赛
+# COMP7608A · 第 27 组 · Wego 的策略和报告
+
+[**报告交接说明**](report/2026-12-15/README.md) · [**Word 编辑稿**](report/2026-12-15/COMP7608A_Team27_AGX_Report.docx) · [**PDF 阅读版**](report/2026-12-15/COMP7608A_Team27_AGX_Report.pdf)
+
+这份分支对应报告中的两项正式版本。下方 11 月材料保留作历史参考。
+
+| 项目 | 完整源码 | 原始参赛包 | 验证记录 |
+|---|---|---|---|
+| Tactical FPS R38 · v15 | [40 个 Python 文件](strategies/fps/) | [FPS_R38.zip](releases/competition/fps/v15/FPS_R38.zip) | [五图测试](experiments/R38/fps/entry_checks.json) |
+| Formula Racing R35 · v6 | [控制器、车设与权重](strategies/racing/) | [RACING_R35.zip](releases/competition/racing/v6/RACING_R35.zip) | [八组复测](experiments/R35/racing/zip_replay_check.json) |
+
+12 月 14 日的 [Molo 和 Highland 补丁](experiments/2026-12-14-offline/) 保留在实验目录，未合入上面的参赛版本。
+
+## 11 月 20 日交接记录
 
 四人小组，每四天一轮策略实验。下表为 2026 年 11 月 20 日交接的版本。
 

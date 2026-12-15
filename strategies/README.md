@@ -1,5 +1,6 @@
-# 比赛源码
+# Wego 的参赛源码
 
-本分支的 `fps/` 和 `racing/` 保存建仓时的示例。11 月 20 日交接的开发源码见下方链接。
+- [Tactical FPS R38 · v15](fps/) 包含参赛包内的全部 40 个 Python 文件，入口为 [agent.py](fps/agent.py)。
+- [Formula Racing R35 · v6](racing/) 包含 [agent.py](racing/agent.py)、[preview_driver.py](racing/preview_driver.py)、车设和两份权重。
 
-[FPS R08](https://github.com/WegoK/comp7608-agx-team/tree/codex/r01-local-evaluation/strategies/fps/) · [赛车 R07](https://github.com/WegoK/comp7608-agx-team/tree/codex/r01-local-evaluation/strategies/racing/) · [本地实验版本](https://github.com/WegoK/comp7608-agx-team/tree/codex/r01-local-evaluation/strategies/local/) · [正式参赛包](../releases/README.md)
+[报告与版本核验](../report/2026-12-15/README.md) · [老师的原始示例](../sources/01_Official_Starter/)
