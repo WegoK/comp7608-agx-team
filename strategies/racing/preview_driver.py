@@ -55,8 +55,17 @@ def traffic_plan(o, target, offset, reserve=False):
     braking = 4.0 * (1.0 - 0.4 * o["weather"]["track_wetness"])
     for other in nearby:
         gap, lead_speed = other["gap_m"], other["speed_mps"]
-        if gap <= 0 or not low < n + other["dn"] < high:
+        if gap <= 0:
             continue
+        other_n = n + other["dn"]
+        if not low < other_n < high:
+            # During Crossover passing, account for a slower car drifting
+            # into our swept lane before its centre crosses the clearance.
+            if not (reserve and gap < 24.0 and speed > lead_speed):
+                continue
+            projected_n = other_n + 0.6 * other.get("lateral_speed_mps", 0.0)
+            if min(other_n, projected_n) >= high or max(other_n, projected_n) <= low:
+                continue
         # Leave one car length and allow control response when closing.
         space = gap - (9.0 if reserve else 6.0) - 0.5 * max(0.0, speed - lead_speed)
         if space >= 0:
