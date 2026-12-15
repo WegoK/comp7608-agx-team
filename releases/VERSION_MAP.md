@@ -36,7 +36,7 @@ Racing v4/v5 的平台显示上传时间分别为 11/23 10:36:05 和 10:36:08；
 
 | 长期分支 | 主要维护目录 | 当前该游戏源码 | 用途 |
 |---|---|---|---|
-| `codex/haoran-fps` | `strategies/fps/` | `83ffa37fb487`，Mirage 回防受阻时搜索另一点 | AGX v11 已生效，指纹 `9c206518ce45` |
+| `codex/haoran-fps` | `strategies/fps/` | `c420bc1d7659`，Nevaio 开局跟随持包队友选路 | AGX v12 已生效，指纹 `d353c2b910f1` |
 | `codex/haoran-racing` | `strategies/racing/` | `ee12c93d76f6`，个人 Racing v4/v5 | Racing 后续开发、实验和报告 |
 
 这两个分支从整理后的最新完整历史开始。Git 分支是**整份仓库**，因此两边都会看到 FPS、Racing 和报告；“两个开发分支”是工作分工，不是把文件拆成两个仓库。新实验主要改对应游戏目录，完成后再按团队审阅约定整合。`main` 保持原来的小组稳定交接状态，本次没有合入策略。
@@ -118,3 +118,5 @@ git -c core.autocrlf=false worktree add --detach ../agx-racing-v3 d6268a7f50ad
 2026-12-09：FPS v10 已校验并生效。见[实验和平台回执](../experiments/R02-haoran-nevaio-inner-site/README.md)。
 
 2026-12-10：FPS v11 已校验并生效。见[实验和平台回执](../experiments/R02-haoran-mirage-retake-retry/README.md)。
+
+2026-12-15 · FPS v12 已校验并生效。见[实验和平台回执](../experiments/R02-haoran-nevaio-carrier-support/README.md)。

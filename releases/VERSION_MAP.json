@@ -1,14 +1,14 @@
 {
   "schema": "agx-version-and-branch-index-v1",
-  "recorded_on_beijing": "2026-12-10",
+  "recorded_on_beijing": "2026-12-15",
   "remote": "https://github.com/WegoK/comp7608-agx-team.git",
   "long_term_branches": [
     {
       "name": "codex/haoran-fps",
       "game": "FPS",
-      "current_game_source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
-      "current_source_status": "agx_v11_active",
-      "latest_verified_platform_source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a"
+      "current_game_source_commit": "c420bc1d76599eef7f28dcf868d33fb43ba1bd3a",
+      "current_source_status": "agx_v12_active",
+      "latest_verified_platform_source_commit": "c420bc1d76599eef7f28dcf868d33fb43ba1bd3a"
     },
     {
       "name": "codex/haoran-racing",
@@ -560,6 +560,26 @@
       "upload_confirmed": true,
       "platform_validation": "passed",
       "activation_confirmed": true,
+      "active_when_review_finished": false
+    },
+    {
+      "account_scope": "haoran personal account",
+      "game": "FPS",
+      "agx_version": "v12",
+      "source_commit": "c420bc1d76599eef7f28dcf868d33fb43ba1bd3a",
+      "zip_sha256": "d353c2b910f1b296a2f2f604c53f90cce06ac16a9cf48bec613353cb839522ee",
+      "zip_path": "releases/personal/haoran/fps/c420bc1d7659/fps-c420bc1d7659.zip",
+      "manifest_path": "releases/personal/haoran/fps/c420bc1d7659/fps-c420bc1d7659.json",
+      "ordinal_mapping_status": "verified_by_live_platform_hash_prefix",
+      "verified_frozen_version_id": null,
+      "evidence": [
+        "experiments/R02-haoran-nevaio-carrier-support/platform-receipt.json"
+      ],
+      "displayed_hash_prefix": "d353c2b910f1",
+      "displayed_upload_timestamp": "2026/12/15 16:51:01",
+      "upload_confirmed": true,
+      "platform_validation": "passed",
+      "activation_confirmed": true,
       "active_when_review_finished": true
     }
   ],
@@ -647,6 +667,15 @@
       "source_commit": "83ffa37fb48773cfae522ab7a3abd4e92c4b516a",
       "zip_sha256": "9c206518ce45fd2c254604d615a969e606362a8371966834b927359587df8313",
       "platform_version": "v11",
+      "platform_validation": "passed",
+      "competition_activation": "previously_active"
+    },
+    {
+      "game": "FPS",
+      "development_name": "Nevaio 开局跟随持包队友选路",
+      "source_commit": "c420bc1d76599eef7f28dcf868d33fb43ba1bd3a",
+      "zip_sha256": "d353c2b910f1b296a2f2f604c53f90cce06ac16a9cf48bec613353cb839522ee",
+      "platform_version": "v12",
       "platform_validation": "passed",
       "competition_activation": "active"
     }
