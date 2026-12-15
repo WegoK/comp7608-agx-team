@@ -54,6 +54,7 @@ class Candidate(NavigationMixin, Player):
         self.map_id = None
         self.hold_task = None
         self.live_stage = self.first_live = None
+        self.support_carrier = self.support_site = None
         self.reset_motion()
         self.reset_retake()
         self.reset_aim()
@@ -227,6 +228,12 @@ class Candidate(NavigationMixin, Player):
             self.reset_motion()
             self.reset_retake()
             self.reset_aim()
+        bomb = obs["bomb"]
+        carrier = bomb.get("carrier") if bomb["state"] == "held" else None
+        if (self.first_live is None or carrier != self.support_carrier
+                or obs["phase"] != "live" or obs["me"]["carrying_bomb"]):
+            self.support_site = None
+            self.support_carrier = carrier
         if (obs['phase'] != 'live' or not obs['me']['alive']
                 or obs['me']['blind_ticks'] or not obs['me']['grounded']
                 or (self.aim_seen_tick is not None
@@ -272,6 +279,20 @@ class Candidate(NavigationMixin, Player):
             return scan_action
         if search_goal is not None:
             goal = search_goal
+        # Nevaio's two exits diverge early. Commit once per carrier only
+        # after the observed position clearly favours one site.
+        if (self.map_id == NEVAIO and observation["side"] == "attack"
+                and self.support_carrier is not None and not observation["me"]["carrying_bomb"]
+                and len(self.sites) == 2):
+            pos = observation["bomb"].get("position")
+            if (self.support_site is None and observation["match_tick"] - self.first_live < 720
+                    and isinstance(pos, (list, tuple)) and len(pos) == 3
+                    and all(type(v) in (int, float) and math.isfinite(v) for v in pos)):
+                distances = [math.dist(pos, site["center"]) for site in self.sites]
+                if abs(distances[0] - distances[1]) >= 12.0:
+                    self.support_site = 0 if distances[0] < distances[1] else 1
+            if self.support_site is not None:
+                goal = list(self.sites[self.support_site]["center"])
         recovery_goal = dropped_bomb_goal(observation)
         if recovery_goal is not None:
             # The arena picks up a nearby visible bomb automatically. Keep
