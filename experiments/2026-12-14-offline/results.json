@@ -1,0 +1,961 @@
+{
+  "archives": {
+    "fps": {
+      "zip_sha256": "e31152ae2cc77633c0ecc295a07de69b7c28e05d2999a9c60ecf2e0d7b8932cc",
+      "version": "v15"
+    },
+    "racing": {
+      "zip_sha256": "101d941418fc55145ede22c2ca0c6cb465056a4c0a7acf8771e7cd810fa5d0bd",
+      "version": "v6"
+    }
+  },
+  "molo": [
+    {
+      "match_id": "0160d010-f724-4bde-96aa-18049c6110c5",
+      "round": 14,
+      "group": "test",
+      "end": 38815,
+      "actual_frames_seen": 14,
+      "opp_frames_seen": 9,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": 38780,
+      "candidate_first_tick": 38780,
+      "lead_s": 0.583,
+      "yaw_at_first_or_end": 157.395
+    },
+    {
+      "match_id": "0160d010-f724-4bde-96aa-18049c6110c5",
+      "round": 16,
+      "group": "test",
+      "end": 47707,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 36,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 47633,
+      "lead_s": 1.233,
+      "yaw_at_first_or_end": 153.501
+    },
+    {
+      "match_id": "0160d010-f724-4bde-96aa-18049c6110c5",
+      "round": 22,
+      "group": "test",
+      "end": 73918,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 8,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 73898,
+      "lead_s": 0.333,
+      "yaw_at_first_or_end": 157.642
+    },
+    {
+      "match_id": "63f9d70b-0075-45c2-a3f1-2aabd7179b28",
+      "round": 15,
+      "group": "ref",
+      "end": 64030,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 6,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 64015,
+      "lead_s": 0.25,
+      "yaw_at_first_or_end": 157.643
+    },
+    {
+      "match_id": "63f9d70b-0075-45c2-a3f1-2aabd7179b28",
+      "round": 19,
+      "group": "ref",
+      "end": 77098,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 36,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 77023,
+      "lead_s": 1.25,
+      "yaw_at_first_or_end": 150.57
+    },
+    {
+      "match_id": "63f9d70b-0075-45c2-a3f1-2aabd7179b28",
+      "round": 21,
+      "group": "ref",
+      "end": 83941,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 22,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 83888,
+      "lead_s": 0.883,
+      "yaw_at_first_or_end": 157.642
+    },
+    {
+      "match_id": "74ffcd87-78e9-4a60-b72d-3dd1cee59ee2",
+      "round": 6,
+      "group": "ref",
+      "end": 20014,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 7,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 19993,
+      "lead_s": 0.35,
+      "yaw_at_first_or_end": 157.546
+    },
+    {
+      "match_id": "74ffcd87-78e9-4a60-b72d-3dd1cee59ee2",
+      "round": 8,
+      "group": "ref",
+      "end": 24931,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 22,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 24850,
+      "lead_s": 1.35,
+      "yaw_at_first_or_end": 133.381
+    },
+    {
+      "match_id": "74ffcd87-78e9-4a60-b72d-3dd1cee59ee2",
+      "round": 12,
+      "group": "ref",
+      "end": 39214,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 9,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 39193,
+      "lead_s": 0.35,
+      "yaw_at_first_or_end": 157.648
+    },
+    {
+      "match_id": "7519db11-d251-4424-9b29-986367c71596",
+      "round": 1,
+      "group": "test",
+      "end": 1843,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 36,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 1768,
+      "lead_s": 1.25,
+      "yaw_at_first_or_end": 150.575
+    },
+    {
+      "match_id": "7519db11-d251-4424-9b29-986367c71596",
+      "round": 5,
+      "group": "test",
+      "end": 20959,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 25,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 20898,
+      "lead_s": 1.017,
+      "yaw_at_first_or_end": 157.393
+    },
+    {
+      "match_id": "7519db11-d251-4424-9b29-986367c71596",
+      "round": 7,
+      "group": "test",
+      "end": 25660,
+      "actual_frames_seen": 17,
+      "opp_frames_seen": 15,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": 25618,
+      "candidate_first_tick": 25618,
+      "lead_s": 0.7,
+      "yaw_at_first_or_end": 157.361
+    },
+    {
+      "match_id": "7519db11-d251-4424-9b29-986367c71596",
+      "round": 9,
+      "group": "test",
+      "end": 38494,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 9,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 38470,
+      "lead_s": 0.4,
+      "yaw_at_first_or_end": 157.276
+    },
+    {
+      "match_id": "7519db11-d251-4424-9b29-986367c71596",
+      "round": 11,
+      "group": "test",
+      "end": 50299,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 36,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 50215,
+      "lead_s": 1.4,
+      "yaw_at_first_or_end": 124.787
+    },
+    {
+      "match_id": "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      "round": 2,
+      "group": "test",
+      "end": 6571,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 14,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 6488,
+      "lead_s": 1.383,
+      "yaw_at_first_or_end": 127.66
+    },
+    {
+      "match_id": "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      "round": 4,
+      "group": "test",
+      "end": 17233,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 17,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 17153,
+      "lead_s": 1.333,
+      "yaw_at_first_or_end": 136.269
+    },
+    {
+      "match_id": "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      "round": 6,
+      "group": "test",
+      "end": 23809,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 9,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 23785,
+      "lead_s": 0.4,
+      "yaw_at_first_or_end": 157.638
+    },
+    {
+      "match_id": "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      "round": 8,
+      "group": "test",
+      "end": 35458,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 10,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 35375,
+      "lead_s": 1.383,
+      "yaw_at_first_or_end": 127.658
+    },
+    {
+      "match_id": "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      "round": 10,
+      "group": "test",
+      "end": 46651,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 8,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 46568,
+      "lead_s": 1.383,
+      "yaw_at_first_or_end": 127.651
+    },
+    {
+      "match_id": "f41c9a1c-cafb-47f1-8f98-e24a478df856",
+      "round": 13,
+      "group": "test",
+      "end": 49033,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 36,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 48958,
+      "lead_s": 1.25,
+      "yaw_at_first_or_end": 150.573
+    },
+    {
+      "match_id": "f41c9a1c-cafb-47f1-8f98-e24a478df856",
+      "round": 15,
+      "group": "test",
+      "end": 57655,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 36,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 57580,
+      "lead_s": 1.25,
+      "yaw_at_first_or_end": 150.57
+    },
+    {
+      "match_id": "f41c9a1c-cafb-47f1-8f98-e24a478df856",
+      "round": 17,
+      "group": "test",
+      "end": 65347,
+      "actual_frames_seen": 0,
+      "opp_frames_seen": 21,
+      "agreement": 36,
+      "samples": 36,
+      "actual_first_tick": null,
+      "candidate_first_tick": 65265,
+      "lead_s": 1.367,
+      "yaw_at_first_or_end": 130.516
+    }
+  ],
+  "integration": [
+    [
+      "0160d010-f724-4bde-96aa-18049c6110c5",
+      14,
+      113.333,
+      157.395
+    ],
+    [
+      "0160d010-f724-4bde-96aa-18049c6110c5",
+      16,
+      113.394,
+      157.534
+    ],
+    [
+      "0160d010-f724-4bde-96aa-18049c6110c5",
+      22,
+      113.327,
+      157.642
+    ],
+    [
+      "63f9d70b-0075-45c2-a3f1-2aabd7179b28",
+      15,
+      113.328,
+      157.643
+    ],
+    [
+      "63f9d70b-0075-45c2-a3f1-2aabd7179b28",
+      19,
+      113.327,
+      157.641
+    ],
+    [
+      "63f9d70b-0075-45c2-a3f1-2aabd7179b28",
+      21,
+      113.327,
+      157.642
+    ],
+    [
+      "74ffcd87-78e9-4a60-b72d-3dd1cee59ee2",
+      6,
+      113.359,
+      157.546
+    ],
+    [
+      "74ffcd87-78e9-4a60-b72d-3dd1cee59ee2",
+      8,
+      113.327,
+      157.643
+    ],
+    [
+      "74ffcd87-78e9-4a60-b72d-3dd1cee59ee2",
+      12,
+      113.328,
+      157.648
+    ],
+    [
+      "7519db11-d251-4424-9b29-986367c71596",
+      1,
+      113.333,
+      157.396
+    ],
+    [
+      "7519db11-d251-4424-9b29-986367c71596",
+      5,
+      113.332,
+      157.393
+    ],
+    [
+      "7519db11-d251-4424-9b29-986367c71596",
+      7,
+      113.331,
+      157.361
+    ],
+    [
+      "7519db11-d251-4424-9b29-986367c71596",
+      9,
+      113.288,
+      157.276
+    ],
+    [
+      "7519db11-d251-4424-9b29-986367c71596",
+      11,
+      113.327,
+      157.642
+    ],
+    [
+      "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      2,
+      113.336,
+      157.676
+    ],
+    [
+      "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      4,
+      113.351,
+      157.502
+    ],
+    [
+      "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      6,
+      113.327,
+      157.638
+    ],
+    [
+      "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      8,
+      113.334,
+      157.671
+    ],
+    [
+      "db41678e-bddb-440a-bbef-a7d15d0b8163",
+      10,
+      113.327,
+      157.639
+    ],
+    [
+      "f41c9a1c-cafb-47f1-8f98-e24a478df856",
+      13,
+      113.33,
+      157.357
+    ],
+    [
+      "f41c9a1c-cafb-47f1-8f98-e24a478df856",
+      15,
+      113.327,
+      157.642
+    ],
+    [
+      "f41c9a1c-cafb-47f1-8f98-e24a478df856",
+      17,
+      113.327,
+      157.642
+    ]
+  ],
+  "controls": 8,
+  "race": [
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.0,
+      "scripted_leader": false,
+      "lap_crossings_s": [
+        150.267,
+        296.967,
+        452.467,
+        604.967
+      ],
+      "min_30s_progress_m": 1065.495,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.301,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 604.967,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": null,
+      "distance_m": 27999.7,
+      "step_hz": 30,
+      "case": "R35",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 2,
+          "t": 433.967
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 468.633
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.0,
+      "scripted_leader": true,
+      "lap_crossings_s": [
+        158.367,
+        305.067,
+        460.567,
+        613.067
+      ],
+      "min_30s_progress_m": 1065.502,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.302,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 613.067,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": 6.621,
+      "distance_m": 27999.7,
+      "step_hz": 30,
+      "case": "R35",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 2,
+          "t": 442.067
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 476.733
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.38,
+      "scripted_leader": false,
+      "lap_crossings_s": [
+        160.2,
+        316.667,
+        481.367,
+        642.933
+      ],
+      "min_30s_progress_m": 975.618,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.304,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 642.933,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": null,
+      "distance_m": 27997.9,
+      "step_hz": 30,
+      "case": "R35",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 2,
+          "t": 462.9
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 497.533
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.38,
+      "scripted_leader": true,
+      "lap_crossings_s": [
+        168.033,
+        324.533,
+        489.233,
+        650.8
+      ],
+      "min_30s_progress_m": 975.617,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.302,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 650.8,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": 6.939,
+      "distance_m": 27997.9,
+      "step_hz": 30,
+      "case": "R35",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 2,
+          "t": 470.767
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 505.4
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.7,
+      "scripted_leader": false,
+      "lap_crossings_s": [
+        170.967,
+        338.033,
+        505.733,
+        674.1
+      ],
+      "min_30s_progress_m": 904.658,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.288,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 674.1,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "soft"
+      ],
+      "completed_stops": 0,
+      "fuel_remaining_kg": 5.547,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": null,
+      "distance_m": 27998.0,
+      "step_hz": 30,
+      "case": "R35",
+      "pit_log": []
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.7,
+      "scripted_leader": true,
+      "lap_crossings_s": [
+        178.633,
+        345.7,
+        513.4,
+        681.767
+      ],
+      "min_30s_progress_m": 904.662,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.291,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 681.767,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "soft"
+      ],
+      "completed_stops": 0,
+      "fuel_remaining_kg": 5.547,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": 7.37,
+      "distance_m": 27998.0,
+      "step_hz": 30,
+      "case": "R35",
+      "pit_log": []
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.0,
+      "scripted_leader": false,
+      "lap_crossings_s": [
+        150.267,
+        305.267,
+        457.767,
+        604.433
+      ],
+      "min_30s_progress_m": 1071.26,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.301,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 604.433,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": null,
+      "distance_m": 27999.1,
+      "step_hz": 30,
+      "case": "test",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 1,
+          "t": 286.767
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 321.433
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.0,
+      "scripted_leader": true,
+      "lap_crossings_s": [
+        158.367,
+        313.367,
+        465.867,
+        612.533
+      ],
+      "min_30s_progress_m": 1071.316,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.302,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 612.533,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": 6.621,
+      "distance_m": 27999.1,
+      "step_hz": 30,
+      "case": "test",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 1,
+          "t": 294.867
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 329.533
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.38,
+      "scripted_leader": false,
+      "lap_crossings_s": [
+        160.2,
+        324.367,
+        485.933,
+        642.367
+      ],
+      "min_30s_progress_m": 979.898,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.304,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 642.367,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": null,
+      "distance_m": 27999.5,
+      "step_hz": 30,
+      "case": "test",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 1,
+          "t": 305.867
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 340.533
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.38,
+      "scripted_leader": true,
+      "lap_crossings_s": [
+        168.033,
+        332.233,
+        493.8,
+        650.233
+      ],
+      "min_30s_progress_m": 980.027,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.302,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 650.233,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "medium",
+        "soft"
+      ],
+      "completed_stops": 1,
+      "fuel_remaining_kg": 5.727,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": 6.939,
+      "distance_m": 27999.5,
+      "step_hz": 30,
+      "case": "test",
+      "pit_log": [
+        {
+          "event": "entry",
+          "completed_laps": 1,
+          "t": 313.733
+        },
+        {
+          "event": "exit",
+          "tyre": "medium",
+          "t": 348.4
+        }
+      ]
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.7,
+      "scripted_leader": false,
+      "lap_crossings_s": [
+        170.967,
+        338.033,
+        505.733,
+        674.1
+      ],
+      "min_30s_progress_m": 904.658,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.288,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 674.1,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "soft"
+      ],
+      "completed_stops": 0,
+      "fuel_remaining_kg": 5.547,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": null,
+      "distance_m": 27998.0,
+      "step_hz": 30,
+      "case": "test",
+      "pit_log": []
+    },
+    {
+      "track": "highland",
+      "slot": 8,
+      "wetness": 0.7,
+      "scripted_leader": true,
+      "lap_crossings_s": [
+        178.633,
+        345.7,
+        513.4,
+        681.767
+      ],
+      "min_30s_progress_m": 904.662,
+      "proxy_stalled_at": null,
+      "geometric_edge_cross": null,
+      "min_geometric_margin_m": 3.291,
+      "absolute_budget_s": 774.55,
+      "elapsed_s": 681.767,
+      "deadline_four_laps": true,
+      "tyre_compounds": [
+        "soft"
+      ],
+      "completed_stops": 0,
+      "fuel_remaining_kg": 5.547,
+      "traffic_overlap_proxy": null,
+      "minimum_same_line_gap_m": 7.37,
+      "distance_m": 27998.0,
+      "step_hz": 30,
+      "case": "test",
+      "pit_log": []
+    }
+  ],
+  "highland": [
+    {
+      "id": "3bfdc100-68e1-4313-ba99-eca66acc9ba3",
+      "before": {
+        "lap": 1,
+        "s": 6608.48,
+        "tyre": "soft",
+        "t": 300.45,
+        "wet": 0.229139
+      },
+      "entry": {
+        "lap": 1,
+        "s": 6609.556,
+        "tyre": "soft",
+        "t": 300.5,
+        "wet": 0.229056
+      },
+      "old": 455.383,
+      "champion_finish": 447.98,
+      "finish": 473.864,
+      "score": -40.307
+    },
+    {
+      "id": "dd73941b-3dcb-41c8-b542-376b21a148bd",
+      "before": {
+        "lap": 1,
+        "s": 6608.779,
+        "tyre": "soft",
+        "t": 292.067,
+        "wet": 0.169167
+      },
+      "entry": {
+        "lap": 1,
+        "s": 6609.861,
+        "tyre": "soft",
+        "t": 292.117,
+        "wet": 0.169375
+      },
+      "old": 444.6,
+      "champion_finish": 459.68,
+      "finish": 463.081,
+      "score": -43.426
+    }
+  ],
+  "pit_matrix": 1536,
+  "pit_changes": 2
+}

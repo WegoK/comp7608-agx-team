@@ -1,0 +1,14 @@
+--- a/strategies/racing/preview_driver.py
++++ b/strategies/racing/preview_driver.py
+@@ -103,7 +103,10 @@
+     if o["phase"] != "race" or car["pit_state"]:
+         return False, "medium"
+     # Schedule a soft-to-medium stop for the dry-compound rule.
+-    scheduled = not wet_waiver and car["pit_stops"] == 0 and car["lap"] >= 2
++    # Highland can finish a lap down at the pit timing line, before tyre service.
++    highland = abs(o["track_length_m"] - 6999.367) < 0.5
++    stop_after = 1 if highland and o["laps_total"] == 4 else 2
++    scheduled = not wet_waiver and car["pit_stops"] == 0 and car["lap"] >= stop_after
+     worn = max(car["tyre_wear"]) > 0.75
+     overheated = max(car["tyre_temp_c"]) > 130
+     laps_left = o["laps_total"] -car["lap"]

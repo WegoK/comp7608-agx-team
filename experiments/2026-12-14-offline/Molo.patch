@@ -1,0 +1,12 @@
+--- a/strategies/fps/site_state.py
++++ b/strategies/fps/site_state.py
+@@ -200,6 +200,9 @@
+         else:
+             self.wall_arrival = None
+         look = self.look if attack or self.holding else target
++        if game_map == "molo-r3-v54" and not attack and site_id == "B" and self.holding:
++            # Centre both approaches only after arrival. Visible contacts keep priority above.
++            look = (102.05, 44.75)
+         if game_map == "nevaio-r3-v54" and not attack and site_id == "B" and self.holding:
+             # From the site side of the B box, alternate between the ice approach and the rear door.
+             # A visible opponent takes priority above, including during either turn.
